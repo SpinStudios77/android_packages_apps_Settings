@@ -49,7 +49,8 @@ public class BatterySaverScheduleSeekBarController
         implements OnPreferenceChangeListener, OnSeekBarChangeListener {
 
     public static final int MAX_SEEKBAR_VALUE = 15;
-    public static final int MIN_SEEKBAR_VALUE = 4;
+    // Lowest schedule: 1 x LEVEL_UNIT_SCALE = 5% (AOSP: 4, i.e. 20%).
+    public static final int MIN_SEEKBAR_VALUE = 1;
     public static final String KEY_BATTERY_SAVER_SEEK_BAR = "battery_saver_seek_bar";
     private static final int LEVEL_UNIT_SCALE = 5;
 
