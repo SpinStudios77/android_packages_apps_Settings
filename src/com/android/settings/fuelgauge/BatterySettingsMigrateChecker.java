@@ -25,7 +25,7 @@ import android.util.Log;
 
 import androidx.annotation.VisibleForTesting;
 
-import com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleRadioButtonsController;
+import com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSeekBarController;
 import com.android.settingslib.fuelgauge.BatterySaverUtils;
 
 import java.util.List;
@@ -93,13 +93,16 @@ public final class BatterySettingsMigrateChecker extends BroadcastReceiver {
         final ContentResolver resolver = context.getContentResolver();
         final int threshold =
                 Settings.Global.getInt(resolver, Settings.Global.LOW_POWER_MODE_TRIGGER_LEVEL, 0);
-        // Force refine the invalid scheduled battery level.
-        if (threshold < BatterySaverScheduleRadioButtonsController.TRIGGER_LEVEL_MIN
+        // Force refine the invalid scheduled battery level. The schedule slider goes down to
+        // BatterySaverScheduleSeekBarController.MIN_TRIGGER_LEVEL (5%), so only values below
+        // that are invalid; checking against the radio button default (20%) reset a valid 15%
+        // back to 20% on every boot.
+        if (threshold < BatterySaverScheduleSeekBarController.MIN_TRIGGER_LEVEL
                 && threshold > 0) {
             Settings.Global.putInt(
                     resolver,
                     Settings.Global.LOW_POWER_MODE_TRIGGER_LEVEL,
-                    BatterySaverScheduleRadioButtonsController.TRIGGER_LEVEL_MIN);
+                    BatterySaverScheduleSeekBarController.MIN_TRIGGER_LEVEL);
             Log.w(TAG, "Reset invalid scheduled battery level from: " + threshold);
         }
         // Force removing the 'schedule by routine' state.

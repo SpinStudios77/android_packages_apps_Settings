@@ -33,7 +33,7 @@ import android.content.pm.PackageManager;
 import android.os.UserHandle;
 
 import com.android.settings.TestUtils;
-import com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleRadioButtonsController;
+import com.android.settings.fuelgauge.batterysaver.BatterySaverScheduleSeekBarController;
 
 import org.junit.After;
 import org.junit.Before;
@@ -87,18 +87,18 @@ public final class BatterySettingsMigrateCheckerTest {
 
     @Test
     public void onReceive_invalidScheduledLevel_resetScheduledValue() {
-        final int invalidScheduledLevel = 5;
+        final int invalidScheduledLevel = 3;
         setScheduledLevel(invalidScheduledLevel);
 
         mBatterySettingsMigrateChecker.onReceive(mContext, BOOT_COMPLETED_INTENT);
 
         assertThat(getScheduledLevel())
-                .isEqualTo(BatterySaverScheduleRadioButtonsController.TRIGGER_LEVEL_MIN);
+                .isEqualTo(BatterySaverScheduleSeekBarController.MIN_TRIGGER_LEVEL);
     }
 
     @Test
     public void onReceive_validScheduledLevel_notResetScheduledValue() {
-        final int validScheduledLevel = BatterySaverScheduleRadioButtonsController.TRIGGER_LEVEL_MIN;
+        final int validScheduledLevel = 15;
         setScheduledLevel(validScheduledLevel);
 
         mBatterySettingsMigrateChecker.onReceive(mContext, BOOT_COMPLETED_INTENT);

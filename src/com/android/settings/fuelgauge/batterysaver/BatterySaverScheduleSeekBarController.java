@@ -53,6 +53,8 @@ public class BatterySaverScheduleSeekBarController
     public static final int MIN_SEEKBAR_VALUE = 1;
     public static final String KEY_BATTERY_SAVER_SEEK_BAR = "battery_saver_seek_bar";
     private static final int LEVEL_UNIT_SCALE = 5;
+    /** Lowest battery percentage the schedule can be set to (5%). */
+    public static final int MIN_TRIGGER_LEVEL = MIN_SEEKBAR_VALUE * LEVEL_UNIT_SCALE;
 
     @VisibleForTesting public SeekBarPreference mSeekBarPreference;
     private Context mContext;
