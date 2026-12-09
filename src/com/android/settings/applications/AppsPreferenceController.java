@@ -21,6 +21,7 @@ import static com.android.settings.spa.app.appinfo.AppInfoSettingsProvider.start
 import android.app.Application;
 import android.app.usage.UsageStats;
 import android.content.Context;
+import android.graphics.drawable.Drawable;
 import android.icu.text.RelativeDateTimeFormatter;
 import android.text.TextUtils;
 import android.util.ArrayMap;
@@ -35,12 +36,17 @@ import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settings.R;
+import com.android.settings.applications.manageapplications.ManageApplications;
+import com.android.settings.applications.manageapplications.ManageApplicationsUtil;
 import com.android.settings.core.BasePreferenceController;
+import com.android.settings.spa.SpaActivity;
 import com.android.settingslib.Utils;
 import com.android.settingslib.applications.ApplicationsState;
 import com.android.settingslib.utils.StringUtil;
+import com.android.settingslib.utils.ThreadUtils;
 import com.android.settingslib.widget.AppPreference;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
@@ -65,7 +71,11 @@ public class AppsPreferenceController extends BasePreferenceController implement
     private final ApplicationsState mApplicationsState;
 
     @VisibleForTesting
-    List<RecentAppStatsMixin.UsageStatsWrapper> mRecentApps;
+    List<RecentAppStatsMixin.UsageStatsWrapper> mRecentApps = new ArrayList<>();
+    /** Installed app count for the "See all" title, or -1 until counted. */
+    private int mAppsCount = -1;
+    /** Incremented per refresh so a slow background load can't overwrite a newer one. */
+    private int mLoadGeneration;
     @VisibleForTesting
     PreferenceCategory mRecentAppsCategory;
     @VisibleForTesting
@@ -117,12 +127,42 @@ public class AppsPreferenceController extends BasePreferenceController implement
         mInitialLaunch = false;
     }
 
+    /**
+     * Reloads the recent apps and the installed app count, then updates the screen.
+     *
+     * The recent apps (usage stats query, plus the label and icon of every candidate app) are
+     * loaded on a background thread: done on the main thread, as before, they held up
+     * Settings > Apps for ~2 s on slow devices, since every label and icon means opening that
+     * app's APK resources. The preferences are updated on the main thread once loaded.
+     */
     @VisibleForTesting
     void refreshUi() {
         loadAllAppsCount();
-        mRecentApps = loadRecentApps();
+        final int generation = ++mLoadGeneration;
+        ThreadUtils.postOnBackgroundThread(() -> {
+            final List<RecentAppStatsMixin.UsageStatsWrapper> recentApps = loadRecentApps();
+            final Map<String, Drawable> icons = preloadRecentAppIcons(recentApps);
+            ThreadUtils.postOnMainThread(() -> {
+                if (generation != mLoadGeneration) {
+                    return;
+                }
+                mRecentApps = recentApps;
+                applyRecentApps(icons);
+            });
+        });
+    }
+
+    /**
+     * Shows the recent apps (or the "App info" entry when there are none) on the screen.
+     *
+     * @param icons badged icons per preference key, preloaded off the main thread
+     */
+    private void applyRecentApps(Map<String, Drawable> icons) {
+        if (mRecentAppsCategory == null) {
+            return;
+        }
         if (!mRecentApps.isEmpty()) {
-            displayRecentApps();
+            displayRecentApps(icons);
             mAllAppsInfoPref.setVisible(false);
             mRecentAppsCategory.setVisible(true);
             mGeneralCategory.setVisible(true);
@@ -133,6 +173,29 @@ public class AppsPreferenceController extends BasePreferenceController implement
             mGeneralCategory.setVisible(false);
             mSeeAllPref.setVisible(false);
         }
+        updateAppsCountText();
+    }
+
+    /**
+     * Loads the app entries (label included) and badged icons of the recent apps.
+     * Must run off the main thread.
+     *
+     * @param recentApps the recent apps to show
+     * @return badged icon per preference key (package name + user id)
+     */
+    private Map<String, Drawable> preloadRecentAppIcons(
+            List<RecentAppStatsMixin.UsageStatsWrapper> recentApps) {
+        final Map<String, Drawable> icons = new ArrayMap<>();
+        for (RecentAppStatsMixin.UsageStatsWrapper statsWrapper : recentApps) {
+            final String pkgName = statsWrapper.mUsageStats.getPackageName();
+            final ApplicationsState.AppEntry appEntry =
+                    mApplicationsState.getEntry(pkgName, statsWrapper.mUserId);
+            if (appEntry != null) {
+                icons.put(pkgName + statsWrapper.mUserId,
+                        Utils.getBadgedIcon(mContext, appEntry.info));
+            }
+        }
+        return icons;
     }
 
     @VisibleForTesting
@@ -142,14 +205,27 @@ public class AppsPreferenceController extends BasePreferenceController implement
                 mContext.getPackageManager()) {
             @Override
             protected void onCountComplete(int num) {
-                if (!mRecentApps.isEmpty()) {
-                    mSeeAllPref.setTitle(StringUtil.getIcuPluralsString(mContext, num,
-                            R.string.see_all_apps_title));
-                } else {
-                    mAllAppsInfoPref.setSummary(mContext.getString(R.string.apps_summary, num));
-                }
+                mAppsCount = num;
+                updateAppsCountText();
             }
         }.execute();
+    }
+
+    /**
+     * Puts the installed app count in the "See all" title, or in the "App info" summary when
+     * there are no recent apps. Does nothing until the count is known; called again once the
+     * recent apps are loaded, as either can finish first.
+     */
+    private void updateAppsCountText() {
+        if (mAppsCount < 0 || mSeeAllPref == null) {
+            return;
+        }
+        if (!mRecentApps.isEmpty()) {
+            mSeeAllPref.setTitle(StringUtil.getIcuPluralsString(mContext, mAppsCount,
+                    R.string.see_all_apps_title));
+        } else {
+            mAllAppsInfoPref.setSummary(mContext.getString(R.string.apps_summary, mAppsCount));
+        }
     }
 
     @VisibleForTesting
@@ -169,9 +245,33 @@ public class AppsPreferenceController extends BasePreferenceController implement
         mGeneralCategory.setVisible(false);
         mAllAppsInfoPref.setVisible(false);
         mSeeAllPref.setVisible(false);
+
+        // "See all apps" / "All apps" name the ManageApplications fragment, which, when the app
+        // list is an SPA page, only opens SpaActivity and finishes its SubSettings activity: two
+        // activity launches and transitions for one page. Open the SPA page directly instead.
+        final String spaDestination = ManageApplicationsUtil.getSpaDestination(mContext,
+                ManageApplications.LIST_TYPE_MAIN);
+        if (spaDestination != null) {
+            final Preference.OnPreferenceClickListener openSpaPage = preference -> {
+                final Context activity = mHost != null ? mHost.getActivity() : null;
+                if (activity == null) {
+                    return false; // fall back to the fragment launch
+                }
+                SpaActivity.startSpaActivity(activity, spaDestination);
+                return true;
+            };
+            mSeeAllPref.setOnPreferenceClickListener(openSpaPage);
+            mAllAppsInfoPref.setOnPreferenceClickListener(openSpaPage);
+        }
     }
 
-    private void displayRecentApps() {
+    /**
+     * Binds the recent apps to preferences in the recent apps category.
+     *
+     * @param icons badged icons per preference key, preloaded off the main thread; a missing
+     *              icon is loaded here as a fallback
+     */
+    private void displayRecentApps(Map<String, Drawable> icons) {
         if (mRecentAppsCategory != null) {
             final Map<String, Preference> existedAppPreferences = new ArrayMap<>();
             final int prefCount = mRecentAppsCategory.getPreferenceCount();
@@ -203,7 +303,8 @@ public class AppsPreferenceController extends BasePreferenceController implement
 
                 pref.setKey(key);
                 pref.setTitle(appEntry.label);
-                pref.setIcon(Utils.getBadgedIcon(mContext, appEntry.info));
+                final Drawable icon = icons.get(key);
+                pref.setIcon(icon != null ? icon : Utils.getBadgedIcon(mContext, appEntry.info));
                 pref.setSummary(StringUtil.formatRelativeTime(mContext,
                         System.currentTimeMillis() - stats.getLastTimeUsed(), false,
                         RelativeDateTimeFormatter.Style.LONG));
