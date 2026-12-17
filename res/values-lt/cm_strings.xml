@@ -29,4 +29,6 @@
     <string name="touchscreen_hovering_summary">Leidžia slankioti ekraną kaip pelę internetinėse naršyklėse, nuotoliniuose staliniuose kompiuteriuose ir kt.</string>
     <string name="wake_when_plugged_or_unplugged_title">Pažadinti, kai prijungiama</string>
     <string name="wake_when_plugged_or_unplugged_summary">Įjungti ekraną, kai prijungiamas ar atjungiamas maitinimo šaltinis</string>
+    <string name="three_finger_screenshot_title">Ekrano kopija trimis pirštais</string>
+    <string name="three_finger_screenshot_summary">Perbraukite žemyn trimis pirštais, kad padarytumėte ekrano kopiją</string>
 </resources>

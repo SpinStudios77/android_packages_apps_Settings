@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Максимальная емкость</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Скриншот тремя пальцами</string>
+    <string name="three_finger_screenshot_summary">Проведите тремя пальцами вниз, чтобы сделать скриншот</string>
 </resources>

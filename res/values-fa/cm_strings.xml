@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d میلی آمپر</string>
     <string name="battery_maximum_capacity">حداکثر ظرفیت</string>
     <string name="battery_maximum_capacity_summary">%1$d میلی آمپر (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">اسکرین‌شات با سه انگشت</string>
+    <string name="three_finger_screenshot_summary">برای گرفتن اسکرین‌شات، با سه انگشت به پایین بکشید</string>
 </resources>

@@ -54,4 +54,6 @@
     <string name="touchscreen_hovering_summary">Pohybovať sa nad obrazovkou podobne ako myš vo webovom prehliadači, vzdielaneých plochý, atď</string>
     <string name="wake_when_plugged_or_unplugged_title">Prebudiť po pripojení</string>
     <string name="wake_when_plugged_or_unplugged_summary">Zapnúť obrazovku pri pripojení alebo odpojení zdroja nabíjania</string>
+    <string name="three_finger_screenshot_title">Snímka obrazovky troma prstami</string>
+    <string name="three_finger_screenshot_summary">Potiahnutím troma prstami nadol vytvoríte snímku obrazovky</string>
 </resources>

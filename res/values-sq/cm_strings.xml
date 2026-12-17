@@ -100,4 +100,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Kapaciteti maksimal</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Pamje ekrani me tre gishta</string>
+    <string name="three_finger_screenshot_summary">Rrëshqit poshtë me tre gishta për të bërë një pamje ekrani</string>
 </resources>

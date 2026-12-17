@@ -57,4 +57,6 @@
     <string name="touchscreen_hovering_summary">Bheir seo comas dhut fantainn os cionn na sgrìn, mar luchag ann am brabhsairean-lìn, desktops cèin is msaa</string>
     <string name="wake_when_plugged_or_unplugged_title">Dùisg nuair a cheanglar ri bun-dealain</string>
     <string name="wake_when_plugged_or_unplugged_summary">Cuir an sgrìn air nuair a thèid tùs cumhachd a cheangal ris no a dhì-cheangal</string>
+    <string name="three_finger_screenshot_title">Glacadh-sgrìn le trì corragan</string>
+    <string name="three_finger_screenshot_summary">Grad-shlaighd sìos le trì corragan airson glacadh-sgrìn a dhèanamh</string>
 </resources>

@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">최대 용량</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">세 손가락 스크린샷</string>
+    <string name="three_finger_screenshot_summary">세 손가락으로 아래로 스와이프하여 스크린샷 찍기</string>
 </resources>

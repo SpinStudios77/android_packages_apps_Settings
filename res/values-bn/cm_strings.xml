@@ -57,4 +57,6 @@
     <string name="proximity_wake_title">আকস্মিক জেগে ওঠা প্রতিহত করুন</string>
     <string name="wake_when_plugged_or_unplugged_title">প্লাগইন অবস্থায় জেগে উঠা</string>
     <string name="wake_when_plugged_or_unplugged_summary">শক্তির উৎস যখন যুক্ত অথবা বিচ্ছিন্ন করা হচ্ছে তখন পর্দা সচল করুন</string>
+    <string name="three_finger_screenshot_title">তিন আঙুলে স্ক্রিনশট</string>
+    <string name="three_finger_screenshot_summary">স্ক্রিনশট নিতে তিন আঙুল দিয়ে নিচের দিকে সোয়াইপ করুন</string>
 </resources>

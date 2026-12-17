@@ -86,4 +86,6 @@
     <string name="storage_warning_internal">გაფრთხილება: ამ პარამეტრმა შეიძლება ვერ იმუშაოს სათანადოდ ან მონაცემთა დაკარგვა გამოიწვიოს, შესაბამისად არასასურველია!</string>
     <string name="assisted_gps">GPS ქსელის მიშველებით</string>
     <string name="assisted_gps_summary">დამხმარე თანამგზავრული მონაცემების ინტერნეტიდან ჩამოტვირთვა, რომ მეტად გაუმჯობესდეს შედეგიანობა GPS-ის ამუშავებისთანავე. გადაუდებელი ზარებისას GPS-ის დამხმარე მონაცემები მუდამ ნებადართულია.</string>
+    <string name="three_finger_screenshot_title">ეკრანის ანაბეჭდი სამი თითით</string>
+    <string name="three_finger_screenshot_summary">ეკრანის ანაბეჭდის გადასაღებად სამი თითით ჩამოუსვით ქვემოთ</string>
 </resources>

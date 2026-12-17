@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">最大容量</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">三指截屏</string>
+    <string name="three_finger_screenshot_summary">用三根手指向下滑动即可截屏</string>
 </resources>

@@ -29,4 +29,6 @@
     <string name="touchscreen_hovering_summary">వెబ్ బౌజర్లు, రిమోట్ డెస్క్‌టాప్‌లు, మొదలైన వాటిలో మౌస్ వలే తెరను హోవర్ చేయడానికి అనుమతిస్తుంది</string>
     <string name="wake_when_plugged_or_unplugged_title">మేల్కొలుపు ప్లగ్</string>
     <string name="wake_when_plugged_or_unplugged_summary">విద్యుత్ ఆధారాన్ని అనుసంధానం చేసేటప్పుడు లేదా తొలిగించేటప్పుడు స్క్రీనును ఆన్ చేయండి</string>
+    <string name="three_finger_screenshot_title">మూడు వేళ్ల స్క్రీన్‌షాట్</string>
+    <string name="three_finger_screenshot_summary">స్క్రీన్‌షాట్ తీయడానికి మూడు వేళ్లతో కిందికి స్వైప్ చేయండి</string>
 </resources>

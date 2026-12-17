@@ -44,4 +44,6 @@
     <string name="touchscreen_hovering_summary">Permite deslizarse por la pantalla como un ratón en navegadores, escritorios remotos, etc</string>
     <string name="wake_when_plugged_or_unplugged_title">Encender al conectar el cargador</string>
     <string name="wake_when_plugged_or_unplugged_summary">Encender la pantalla al conectar o desconectar el cargador</string>
+    <string name="three_finger_screenshot_title">Captura de pantalla con tres dedos</string>
+    <string name="three_finger_screenshot_summary">Desliza hacia abajo con tres dedos para tomar una captura de pantalla</string>
 </resources>

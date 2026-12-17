@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d میلی ئەمپێر کاتژمێر (mAh)</string>
     <string name="battery_maximum_capacity">زۆرترین توانست</string>
     <string name="battery_maximum_capacity_summary">%1$d میلی ئەمپێر کاتژمێر (mAh) (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">وێنەگرتنی شاشە بە سێ پەنجە</string>
+    <string name="three_finger_screenshot_summary">بە سێ پەنجە بۆ خوارەوە ڕابکێشە بۆ گرتنی وێنەی شاشە</string>
 </resources>

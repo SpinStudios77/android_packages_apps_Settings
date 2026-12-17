@@ -29,4 +29,6 @@
     <string name="touchscreen_hovering_summary">Erméiglecht et, mam Fanger iwwer dem Schierm ze schwieren an den Zeiger wéi mat enger Maus ze beweegen</string>
     <string name="wake_when_plugged_or_unplugged_title">Beim Astieche waakreg maachen</string>
     <string name="wake_when_plugged_or_unplugged_summary">De Schierm uschalte wann eng Stroumquell ugeschloss oder getrennt gëtt</string>
+    <string name="three_finger_screenshot_title">Screenshot mat dräi Fanger</string>
+    <string name="three_finger_screenshot_summary">Mat dräi Fanger erof wëschen, fir e Screenshot ze maachen</string>
 </resources>

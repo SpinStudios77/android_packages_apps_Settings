@@ -57,4 +57,6 @@
     <string name="touchscreen_hovering_summary">Permítelle utilizar o dedo coma un rato ao deslizalo en navegadores web, escritorios remotos, etc.</string>
     <string name="wake_when_plugged_or_unplugged_title">Acender ao enchufar</string>
     <string name="wake_when_plugged_or_unplugged_summary">Acende a pantalla ao contectarse e desconectarse dunha fonte de enerxía</string>
+    <string name="three_finger_screenshot_title">Captura de pantalla con tres dedos</string>
+    <string name="three_finger_screenshot_summary">Pasa tres dedos cara abaixo para facer unha captura de pantalla</string>
 </resources>

@@ -54,4 +54,6 @@
     <string name="touchscreen_hovering_summary">Sallii näytön leijuttamisen kuten hiiri selaimessa, etätyöpöytäyhteyksissä, jne.</string>
     <string name="wake_when_plugged_or_unplugged_title">Herää laturista</string>
     <string name="wake_when_plugged_or_unplugged_summary">Käynnistä näyttö kun virtalähde liitetään tai irrotetaan</string>
+    <string name="three_finger_screenshot_title">Kuvakaappaus kolmella sormella</string>
+    <string name="three_finger_screenshot_summary">Ota kuvakaappaus pyyhkäisemällä alas kolmella sormella</string>
 </resources>

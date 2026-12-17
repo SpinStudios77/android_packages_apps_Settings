@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Maksimum kapasite</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Üç parmakla ekran görüntüsü</string>
+    <string name="three_finger_screenshot_summary">Ekran görüntüsü almak için üç parmakla aşağı kaydırın</string>
 </resources>

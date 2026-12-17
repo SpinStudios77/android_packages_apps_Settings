@@ -23,4 +23,6 @@
     <string name="proximity_wake_title">Novērsiet nejaušu pamodināšanu</string>
     <string name="wake_when_plugged_or_unplugged_title">Pamodināt, iespraužot vadu</string>
     <string name="wake_when_plugged_or_unplugged_summary">Pievienojot, vai atvienojot no barošanas avota, ieslēgt ekrānu</string>
+    <string name="three_finger_screenshot_title">Ekrānuzņēmums ar trim pirkstiem</string>
+    <string name="three_finger_screenshot_summary">Velciet uz leju ar trim pirkstiem, lai uzņemtu ekrānuzņēmumu</string>
 </resources>

@@ -76,4 +76,6 @@
     <string name="wake_when_plugged_or_unplugged_title">Vågn ved tilslutning</string>
     <string name="wake_when_plugged_or_unplugged_summary">Tænd for skærmen, ved tilslutning til, eller afbrydelse fra en strømkilde</string>
     <string name="assisted_gps_summary">Download satellit-hjælpedata fra internettet, som i høj grad kan forbedre GPS opstartsfunktionen. Til nødopkald er assisteret GPS altid tilladt.</string>
+    <string name="three_finger_screenshot_title">Skærmbillede med tre fingre</string>
+    <string name="three_finger_screenshot_summary">Stryg nedad med tre fingre for at tage et skærmbillede</string>
 </resources>

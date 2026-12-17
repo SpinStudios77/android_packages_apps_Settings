@@ -16,4 +16,6 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="assisted_gps_summary">အင်တာနက်ပေါ်မှ GPS ဝန်ဆောင်မှု ပိုမိုကောင်းမွန်စေနိုင်သည့် ဂြိုဟ်တုအကူအညီကို ဒေါင်းလုပ်ရယူပါ။ အ‌ရေးပေါ်ခေါ်ဆိုမှုများအတွက်  GPS အကူအညီကို အမြဲသုံးခွင့်ပြုထားပါမည်။</string>
+    <string name="three_finger_screenshot_title">လက်ချောင်းသုံးချောင်းဖြင့် ဖန်သားပြင်ဓာတ်ပုံ</string>
+    <string name="three_finger_screenshot_summary">ဖန်သားပြင်ဓာတ်ပုံ ရိုက်ရန် လက်ချောင်းသုံးချောင်းဖြင့် အောက်သို့ ပွတ်ဆွဲပါ</string>
 </resources>

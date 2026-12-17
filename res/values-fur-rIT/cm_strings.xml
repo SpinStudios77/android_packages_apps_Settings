@@ -100,4 +100,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Capacitât massime</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Cature di schermi cun trê dêts</string>
+    <string name="three_finger_screenshot_summary">Scor in jù cun trê dêts par cjapâ une cature di schermi</string>
 </resources>

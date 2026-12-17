@@ -55,4 +55,6 @@
     <string name="touchscreen_hovering_summary">Дозволяє виділяти елементи інтерфейсу при зависанні над ними без дотику</string>
     <string name="wake_when_plugged_or_unplugged_title">Екран прокидається при підключені</string>
     <string name="wake_when_plugged_or_unplugged_summary">Екран прокидається при підключені до зарядного пристрою</string>
+    <string name="three_finger_screenshot_title">Знімок екрана трьома пальцями</string>
+    <string name="three_finger_screenshot_summary">Проведіть трьома пальцями вниз, щоб зробити знімок екрана</string>
 </resources>

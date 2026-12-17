@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">உச்ச கொள்ளளவு</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">மூன்று விரல் ஸ்கிரீன்ஷாட்</string>
+    <string name="three_finger_screenshot_summary">ஸ்கிரீன்ஷாட் எடுக்க மூன்று விரல்களால் கீழே ஸ்வைப் செய்யவும்</string>
 </resources>

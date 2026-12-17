@@ -34,4 +34,6 @@
     <string name="data_usage_app_restrict_all_summary">Rmed aseqdec n uẓeṭṭa</string>
     <string name="data_usage_app_restrict_mobile">Isefka izirazen</string>
     <string name="data_usage_app_restrict_wifi">Isefka Wi\u2011Fi</string>
+    <string name="three_finger_screenshot_title">Tuṭṭfa n ugdil s kraḍ n yiḍudan</string>
+    <string name="three_finger_screenshot_summary">Zuɣer d akessar s kraḍ n yiḍudan akken ad d-tṭṭfeḍ agdil</string>
 </resources>

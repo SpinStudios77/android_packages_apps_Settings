@@ -39,4 +39,6 @@
     <string name="touchscreen_hovering_summary">Sagua bailitzan pantailaren gainetik pasatzea ahalbidetzen dizu, nabigatzaileetan, urruneko mahaigainetan, eta abar</string>
     <string name="wake_when_plugged_or_unplugged_title">Esnatu kargadorearekin</string>
     <string name="wake_when_plugged_or_unplugged_summary">Piztu pantaila kargadorea konektatu edo deskonektatzean</string>
+    <string name="three_finger_screenshot_title">Hiru hatzeko pantaila-argazkia</string>
+    <string name="three_finger_screenshot_summary">Pasatu hiru hatz behera pantaila-argazki bat ateratzeko</string>
 </resources>

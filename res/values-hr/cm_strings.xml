@@ -40,4 +40,6 @@
     <string name="touchscreen_hovering_summary">Dopušta vam da lebdite zaslonom kao miš u web pretraživaču, udaljenom desktopu, itd</string>
     <string name="wake_when_plugged_or_unplugged_title">Buđenje pri priključivanju</string>
     <string name="wake_when_plugged_or_unplugged_summary">Uključite zaslon prilikom spajanja ili odspajanja izvora napajanja</string>
+    <string name="three_finger_screenshot_title">Snimka zaslona s tri prsta</string>
+    <string name="three_finger_screenshot_summary">Prijeđite prema dolje s tri prsta za snimku zaslona</string>
 </resources>

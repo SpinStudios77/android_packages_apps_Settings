@@ -91,4 +91,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Capatzidade màssima</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Cattura de ischermu cun tres pòddighes</string>
+    <string name="three_finger_screenshot_summary">Iscurre a bàsciu cun tres pòddighes pro fàghere una cattura de ischermu</string>
 </resources>

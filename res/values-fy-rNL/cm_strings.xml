@@ -41,4 +41,6 @@
     <string name="touchscreen_hovering_summary">Mei jo finger boppe it skerm sweve, lykas in mûs yn browsers, buroblêd op ôfstân, ensfh.</string>
     <string name="wake_when_plugged_or_unplugged_title">Wekker meitsjen troch lader</string>
     <string name="wake_when_plugged_or_unplugged_summary">Skerm oan by it oansluten of loskeppeljen fan in lader</string>
+    <string name="three_finger_screenshot_title">Skermôfbylding mei trije fingers</string>
+    <string name="three_finger_screenshot_summary">Fei mei trije fingers nei ûnderen om in skermôfbylding te meitsjen</string>
 </resources>

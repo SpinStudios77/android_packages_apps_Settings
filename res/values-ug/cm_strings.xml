@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">ئەڭ چوڭ سىغىمى</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">ئۈچ بارماقلىق ئېكران رەسىمى</string>
+    <string name="three_finger_screenshot_summary">ئېكران رەسىمى تارتىش ئۈچۈن ئۈچ بارماق بىلەن تۆۋەنگە سىيرىڭ</string>
 </resources>

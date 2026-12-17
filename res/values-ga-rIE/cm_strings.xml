@@ -105,4 +105,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Cumas uasta</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Gabháil scáileáin le trí mhéar</string>
+    <string name="three_finger_screenshot_summary">Svaidhpeáil síos le trí mhéar chun gabháil scáileáin a dhéanamh</string>
 </resources>

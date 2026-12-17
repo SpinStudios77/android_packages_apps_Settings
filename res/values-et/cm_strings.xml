@@ -51,4 +51,6 @@
     <string name="touchscreen_hovering_summary">Lubab hõljuda ekraani kohal nagu hiirega veebilehitsejas, kaugtöölaual jne</string>
     <string name="wake_when_plugged_or_unplugged_title">Ärka laadija ühendamisel</string>
     <string name="wake_when_plugged_or_unplugged_summary">Lülita ekraan sisse kui ühendatakse või eemaldatakse toite allikas</string>
+    <string name="three_finger_screenshot_title">Kolme sõrmega ekraanipilt</string>
+    <string name="three_finger_screenshot_summary">Ekraanipildi jäädvustamiseks pühkige kolme sõrmega alla</string>
 </resources>

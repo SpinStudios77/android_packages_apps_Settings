@@ -84,4 +84,6 @@
     <string name="storage_warning_internal">Aðvörun: Þessi valkostur gæti virkað ekki sem skyldi eða gæti leitt til gagnataps og er því ekki mælt með að þetta sé notað!</string>
     <string name="assisted_gps">Nota GPS með stuðningi</string>
     <string name="assisted_gps_summary">Sæktu gögn af netinu fyrir stuðning við gervihnattastaðsetningu sem geta bætt verulega afköst í ræsingu á GPS-tækjum. Í neyðarsímtölum er stuðningur við GPS alltaf leyfður.</string>
+    <string name="three_finger_screenshot_title">Skjámynd með þremur fingrum</string>
+    <string name="three_finger_screenshot_summary">Strjúktu niður með þremur fingrum til að taka skjámynd</string>
 </resources>

@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Največja zmogljivost</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Posnetek zaslona s tremi prsti</string>
+    <string name="three_finger_screenshot_summary">Povlecite navzdol s tremi prsti, da naredite posnetek zaslona</string>
 </resources>

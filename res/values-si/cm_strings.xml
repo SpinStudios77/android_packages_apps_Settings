@@ -23,4 +23,6 @@
     <string name="proximity_wake_title">අහඹු අවදි වීම් වළක්වන්න</string>
     <string name="wake_when_plugged_or_unplugged_title">පේණුගත කලවිට ඇහැරවන්න</string>
     <string name="wake_when_plugged_or_unplugged_summary">බල මූලාශ්‍රය සම්බන්ධ කිරීමේදී හෝ විසන්ධි කිරීමේදී තිරය ඇහැරවන්න</string>
+    <string name="three_finger_screenshot_title">ඇඟිලි තුනේ තිර රුවක්</string>
+    <string name="three_finger_screenshot_summary">තිර රුවක් ගැනීමට ඇඟිලි තුනකින් පහළට ස්වයිප් කරන්න</string>
 </resources>

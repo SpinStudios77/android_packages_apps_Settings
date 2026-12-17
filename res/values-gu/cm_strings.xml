@@ -29,4 +29,6 @@
     <string name="touchscreen_hovering_summary">વેબ બ્રાઉઝરો, રિમોટ ડેસ્કટૉપ વગેરેમાં માઉસ હોય તે પ્રમાણે તમને સ્ક્રીન પર ભમતાં રહેવાની છૂટ આપે છે</string>
     <string name="wake_when_plugged_or_unplugged_title">વેક ઑન પ્લગ</string>
     <string name="wake_when_plugged_or_unplugged_summary">પાવર સ્ત્રોત જોડો અથવા પરવાનગીું પાડો ત્યારે સ્ક્રીન ચાલુ કરો</string>
+    <string name="three_finger_screenshot_title">ત્રણ આંગળીથી સ્ક્રીનશૉટ</string>
+    <string name="three_finger_screenshot_summary">સ્ક્રીનશૉટ લેવા માટે ત્રણ આંગળીઓ વડે નીચે સ્વાઇપ કરો</string>
 </resources>

@@ -32,4 +32,6 @@
     <string name="touchscreen_hovering_summary">Laat toe om bo die skerm te sweef soos \'n muis in web blaaiers, \"remote desktops\", ens</string>
     <string name="wake_when_plugged_or_unplugged_title">Word wakker op in/uit prop</string>
     <string name="wake_when_plugged_or_unplugged_summary">Skakel die skerm aan met die koppeling of ontkoppeling van \'n kragbron</string>
+    <string name="three_finger_screenshot_title">Drievinger-skermkiekie</string>
+    <string name="three_finger_screenshot_summary">Swiep af met drie vingers om \'n skermkiekie te neem</string>
 </resources>

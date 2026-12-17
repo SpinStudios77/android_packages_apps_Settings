@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Maksimal kapasitet</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d %%)</string>
+    <string name="three_finger_screenshot_title">Skjermbilete med tre fingrar</string>
+    <string name="three_finger_screenshot_summary">Sveip ned med tre fingrar for å ta eit skjermbilete</string>
 </resources>

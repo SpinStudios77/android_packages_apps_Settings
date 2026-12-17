@@ -90,4 +90,6 @@
     <string name="battery_voltage">Foltedd</string>
     <string name="battery_charge_counter_summary">%1$d mAh</string>
     <string name="battery_design_capacity">Capasiti dylunio</string>
+    <string name="three_finger_screenshot_title">Sgrinlun tri bys</string>
+    <string name="three_finger_screenshot_summary">Llusgwch i lawr gyda thri bys i dynnu sgrinlun</string>
 </resources>

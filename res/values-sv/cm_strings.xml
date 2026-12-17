@@ -48,4 +48,6 @@
     <string name="wake_when_plugged_or_unplugged_title">Vakna vid koppling</string>
     <string name="wake_when_plugged_or_unplugged_summary">Starta skärmen vid anslutning till eller frånkoppling från strömkälla</string>
     <string name="assisted_gps_summary">Ladda ner satellitdata från internet som avsevärt kan förbättra GPS:ens startprestanda. För nödsamtal är assisterad GPS alltid tillåten.</string>
+    <string name="three_finger_screenshot_title">Skärmbild med tre fingrar</string>
+    <string name="three_finger_screenshot_summary">Svep nedåt med tre fingrar för att ta en skärmbild</string>
 </resources>

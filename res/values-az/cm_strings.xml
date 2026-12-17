@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Maksimum tutum</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Üç barmaqla ekran şəkli</string>
+    <string name="three_finger_screenshot_summary">Ekran şəkli çəkmək üçün üç barmaqla aşağı sürüşdürün</string>
 </resources>

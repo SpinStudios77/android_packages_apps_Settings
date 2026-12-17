@@ -102,4 +102,6 @@
     <string name="battery_design_capacity_summary">%1$d mAh</string>
     <string name="battery_maximum_capacity">Capacità massima</string>
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
+    <string name="three_finger_screenshot_title">Screenshot con tre dita</string>
+    <string name="three_finger_screenshot_summary">Scorri verso il basso con tre dita per acquisire uno screenshot</string>
 </resources>
