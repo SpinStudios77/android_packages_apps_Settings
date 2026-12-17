@@ -1384,13 +1384,18 @@ public final class DataProcessor {
                 // We should not get the empty list since we have at least one fake data to record
                 // the battery level and status in each time slot, the empty list is used to
                 // represent there is no enough data to apply interpolation arithmetic.
+                // The per-app battery usage of this slot is unknown then, but its screen-on time
+                // comes from the app usage events alone and is still right: keep it. Reporting 0
+                // here made "Screen time since last full charge" lose whole 2-hour slots around
+                // every reboot, every missed hourly job and the locked time after a reboot, often
+                // showing 0 minutes after real use.
                 return new BatteryDiffData(
                         context,
                         startTimestamp,
                         endTimestamp,
                         startBatteryLevel,
                         endBatteryLevel,
-                        /* screenOnTime= */ 0L,
+                        slotScreenOnTime,
                         appEntries,
                         systemEntries,
                         systemAppsPackageNames,
