@@ -189,6 +189,12 @@ android_app {
     optimize: {
         proguard_flags_files: ["proguard.flags"],
     },
+    // Compile what opening Settings and its pages uses. Without a profile, Settings runs interpreted
+    // after every OTA until the nightly optimisation has seen it used.
+    dex_preopt: {
+        app_image: true,
+        profile: "art-profile",
+    },
     flags_packages: [
         "android.app.flags-aconfig",
     ],
