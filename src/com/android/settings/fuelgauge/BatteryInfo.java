@@ -21,7 +21,6 @@ import android.content.res.Resources;
 import android.os.AsyncTask;
 import android.os.BatteryManager;
 import android.os.BatteryStats.HistoryItem;
-import android.os.BatteryStatsManager;
 import android.os.BatteryUsageStats;
 import android.os.SystemClock;
 import android.provider.Settings;
@@ -187,12 +186,11 @@ public class BatteryInfo {
                     stats = batteryUsageStats;
                 } else {
                     try {
-                        stats =
-                                context.getSystemService(BatteryStatsManager.class)
-                                        .getBatteryUsageStats();
+                        // The remaining time is all that is needed of the statistics.
+                        stats = BatteryUtils.getTimesRemaining();
                         shouldCloseBatteryUsageStats = true;
                     } catch (RuntimeException e) {
-                        Log.e(TAG, "getBatteryInfo() from getBatteryUsageStats()", e);
+                        Log.e(TAG, "getBatteryInfo() from getTimesRemaining()", e);
                         // Use default BatteryUsageStats.
                         stats = new BatteryUsageStats.Builder(new String[0]).build();
                     }

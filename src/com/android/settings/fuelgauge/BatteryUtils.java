@@ -25,10 +25,10 @@ import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
 import android.os.BatteryManager;
 import android.os.BatteryStats;
-import android.os.BatteryStatsManager;
 import android.os.BatteryUsageStats;
-import android.os.BatteryUsageStatsQuery;
 import android.os.Build;
+import android.os.RemoteException;
+import android.os.ServiceManager;
 import android.os.SystemClock;
 import android.os.UidBatteryConsumer;
 import android.provider.Settings;
@@ -42,6 +42,7 @@ import androidx.annotation.Nullable;
 import androidx.annotation.VisibleForTesting;
 import androidx.annotation.WorkerThread;
 
+import com.android.internal.app.IBatteryStats;
 import com.android.internal.util.ArrayUtils;
 import com.android.settings.R;
 import com.android.settings.fuelgauge.batterytip.AnomalyDatabaseHelper;
@@ -438,22 +439,47 @@ public class BatteryUtils {
         }
     }
 
+    /**
+     * Asks for the two times that a {@link BatteryInfo} needs: how long the battery will last, and
+     * how long it will take until it is full.
+     *
+     * <p>BatteryStatsManager.getBatteryUsageStats() delivers them as well, but it works out the
+     * power use of every app from the whole battery history first. That kept one core of a slow
+     * phone busy for half a second each time the first page of Settings was opened, and longer for
+     * the battery page.
+     *
+     * @return statistics without any app and without history, that only carry these two times in
+     *     milliseconds (-1 if one is not known); to be closed by the caller
+     * @throws RuntimeException if the system server cannot be reached
+     */
+    @WorkerThread
+    static BatteryUsageStats getTimesRemaining() {
+        final IBatteryStats batteryStats =
+                IBatteryStats.Stub.asInterface(
+                        ServiceManager.getService(BatteryStats.SERVICE_NAME));
+        try {
+            return new BatteryUsageStats.Builder(new String[0])
+                    .setBatteryTimeRemainingMs(batteryStats.computeBatteryTimeRemaining())
+                    .setChargeTimeRemainingMs(batteryStats.computeChargeTimeRemaining())
+                    .build();
+        } catch (RemoteException e) {
+            throw e.rethrowFromSystemServer();
+        }
+    }
+
+    /**
+     * Collects what the battery page shows about the battery.
+     *
+     * @param tag name for the log lines about how long it took
+     * @return level, state and remaining time
+     */
     @WorkerThread
     public BatteryInfo getBatteryInfo(final String tag) {
-        final BatteryStatsManager systemService =
-                mContext.getSystemService(BatteryStatsManager.class);
         BatteryUsageStats batteryUsageStats;
         try {
-            batteryUsageStats =
-                    systemService.getBatteryUsageStats(
-                            new BatteryUsageStatsQuery
-                                    .Builder()
-                                    .includeBatteryHistory()
-                                    .accumulated()
-                                    .build()
-                    );
+            batteryUsageStats = getTimesRemaining();
         } catch (RuntimeException e) {
-            Log.e(TAG, "getBatteryInfo() error from getBatteryUsageStats()", e);
+            Log.e(TAG, "getBatteryInfo() error from getTimesRemaining()", e);
             // Use default BatteryUsageStats.
             batteryUsageStats = new BatteryUsageStats.Builder(new String[0]).build();
         }
