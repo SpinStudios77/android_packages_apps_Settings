@@ -22,7 +22,9 @@ import android.app.Application;
 import android.app.usage.UsageStats;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
+import android.graphics.drawable.GradientDrawable;
 import android.icu.text.RelativeDateTimeFormatter;
+import android.os.PowerManager;
 import android.text.TextUtils;
 import android.util.ArrayMap;
 
@@ -33,7 +35,9 @@ import androidx.lifecycle.LifecycleObserver;
 import androidx.lifecycle.OnLifecycleEvent;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.PreferenceScreen;
+import androidx.recyclerview.widget.RecyclerView;
 
 import com.android.settings.R;
 import com.android.settings.applications.manageapplications.ManageApplications;
@@ -67,6 +71,8 @@ public class AppsPreferenceController extends BasePreferenceController implement
     static final String KEY_ALL_APP_INFO = "all_app_infos";
     @VisibleForTesting
     static final String KEY_SEE_ALL = "see_all_apps";
+    /** Beginning of the keys of the empty rows that wait for the recent apps. */
+    private static final String KEY_PLACEHOLDER = "recent_app_placeholder_";
 
     private final ApplicationsState mApplicationsState;
 
@@ -161,6 +167,13 @@ public class AppsPreferenceController extends BasePreferenceController implement
         if (mRecentAppsCategory == null) {
             return;
         }
+        // Rows can still appear or go above what is visible. A list that wasn't scrolled has to
+        // stay at its top then, instead of holding on to the row that was the first one.
+        final RecyclerView list = mHost instanceof PreferenceFragmentCompat fragment
+                ? fragment.getListView() : null;
+        if (list != null && !list.canScrollVertically(-1)) {
+            list.post(() -> list.scrollToPosition(0));
+        }
         if (!mRecentApps.isEmpty()) {
             displayRecentApps(icons);
             mAllAppsInfoPref.setVisible(false);
@@ -241,10 +254,16 @@ public class AppsPreferenceController extends BasePreferenceController implement
         mGeneralCategory = screen.findPreference(KEY_GENERAL_CATEGORY);
         mAllAppsInfoPref = screen.findPreference(KEY_ALL_APP_INFO);
         mSeeAllPref = screen.findPreference(KEY_SEE_ALL);
-        mRecentAppsCategory.setVisible(false);
-        mGeneralCategory.setVisible(false);
-        mAllAppsInfoPref.setVisible(false);
-        mSeeAllPref.setVisible(false);
+        // Without recent apps (always the case with the battery saver) there is one entry instead.
+        final boolean expectRecentApps =
+                !mContext.getSystemService(PowerManager.class).isPowerSaveMode();
+        if (expectRecentApps) {
+            addPlaceholders();
+        }
+        mRecentAppsCategory.setVisible(expectRecentApps);
+        mGeneralCategory.setVisible(expectRecentApps);
+        mAllAppsInfoPref.setVisible(!expectRecentApps);
+        mSeeAllPref.setVisible(expectRecentApps);
 
         // "See all apps" / "All apps" name the ManageApplications fragment, which, when the app
         // list is an SPA page, only opens SpaActivity and finishes its SubSettings activity: two
@@ -262,6 +281,31 @@ public class AppsPreferenceController extends BasePreferenceController implement
             };
             mSeeAllPref.setOnPreferenceClickListener(openSpaPage);
             mAllAppsInfoPref.setOnPreferenceClickListener(openSpaPage);
+        }
+    }
+
+    /**
+     * Adds empty rows with the size of the recent apps, which take their place once loaded, so
+     * that the page has its final layout from the beginning.
+     */
+    private void addPlaceholders() {
+        final int size = mContext.getResources().getDimensionPixelSize(
+                com.android.settingslib.widget.theme.R.dimen.secondary_app_icon_size);
+        for (int i = 0; i < SHOW_RECENT_APP_COUNT; i++) {
+            final String key = KEY_PLACEHOLDER + i;
+            if (mRecentAppsCategory.findPreference(key) != null) {
+                continue;
+            }
+            final GradientDrawable noIcon = new GradientDrawable();
+            noIcon.setSize(size, size);
+            final Preference pref = new AppPreference(mContext);
+            pref.setKey(key);
+            pref.setIcon(noIcon);
+            pref.setTitle("\u00a0");
+            pref.setSummary("\u00a0");
+            pref.setOrder(i);
+            pref.setSelectable(false);
+            mRecentAppsCategory.addPreference(pref);
         }
     }
 
@@ -297,11 +341,15 @@ public class AppsPreferenceController extends BasePreferenceController implement
                 boolean rebindPref = true;
                 Preference pref = existedAppPreferences.remove(key);
                 if (pref == null) {
+                    pref = existedAppPreferences.remove(KEY_PLACEHOLDER + showAppsCount);
+                }
+                if (pref == null) {
                     pref = new AppPreference(mContext);
                     rebindPref = false;
                 }
 
                 pref.setKey(key);
+                pref.setSelectable(true);
                 pref.setTitle(appEntry.label);
                 final Drawable icon = icons.get(key);
                 pref.setIcon(icon != null ? icon : Utils.getBadgedIcon(mContext, appEntry.info));

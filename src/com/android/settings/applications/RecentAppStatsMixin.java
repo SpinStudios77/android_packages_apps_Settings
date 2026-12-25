@@ -139,7 +139,7 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
             }
 
             List<UsageStats> profileStats = usageStatsManager
-                    .map(statsManager -> getRecentAppsStats(statsManager, userId))
+                    .map(statsManager -> getRecentAppsStats(statsManager, userId, limit))
                     .orElse(new ArrayList<>());
             usageStatsAllUsers.addAll(profileStats.stream()
                         .map(usageStats-> new UsageStatsWrapper(usageStats, userId))
@@ -152,7 +152,20 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
         mRecentApps.addAll(usageStatsAllUsers.stream().limit(limit).collect(Collectors.toList()));
     }
 
-    private List<UsageStats> getRecentAppsStats(UsageStatsManager usageStatsManager, int userId) {
+    /**
+     * Returns the apps of a user that were used last, the newest first.
+     *
+     * Whether an app may be shown is only checked until enough are found: the check loads its
+     * label, which means opening its APK. Checking everything that was used within a day took
+     * most of the time that Settings > Apps needed on slow devices.
+     *
+     * @param usageStatsManager usage stats of the user
+     * @param userId the user
+     * @param limit how many apps are needed at most
+     * @return usage of up to {@code limit} apps that can be shown
+     */
+    private List<UsageStats> getRecentAppsStats(UsageStatsManager usageStatsManager, int userId,
+            int limit) {
         final List<UsageStats> recentAppStats = mPowerManager.isPowerSaveMode()
                 ? new ArrayList<>()
                 : usageStatsManager.queryUsageStats(
@@ -161,10 +174,12 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
 
         final Map<String, UsageStats> map = new ArrayMap<>();
         for (final UsageStats pkgStats : recentAppStats) {
-            if (!shouldIncludePkgInRecents(pkgStats, userId)) {
+            final String pkgName = pkgStats.getPackageName();
+            if (pkgStats.getLastTimeUsed() < mCalendar.getTimeInMillis()) {
+                Log.d(TAG, "Invalid timestamp (usage time is more than 24 hours ago), skipping "
+                        + pkgName);
                 continue;
             }
-            final String pkgName = pkgStats.getPackageName();
             final UsageStats existingStats = map.get(pkgName);
             if (existingStats == null) {
                 map.put(pkgName, pkgStats);
@@ -174,20 +189,26 @@ public class RecentAppStatsMixin implements LifecycleObserver, OnStart {
         }
         final List<UsageStats> packageStats = new ArrayList<>(map.values());
         packageStats.sort(Comparator.comparingLong(UsageStats::getLastTimeUsed).reversed());
-        return packageStats;
+        final List<UsageStats> shownStats = new ArrayList<>();
+        for (final UsageStats pkgStats : packageStats) {
+            if (shownStats.size() >= limit) {
+                break;
+            }
+            if (shouldIncludePkgInRecents(pkgStats.getPackageName(), userId)) {
+                shownStats.add(pkgStats);
+            }
+        }
+        return shownStats;
     }
 
     /**
      * Whether or not the app should be included in recent list.
+     *
+     * @param pkgName the app
+     * @param userId user it is installed for
+     * @return true if it is an app that the user can open
      */
-    private boolean shouldIncludePkgInRecents(UsageStats stat, int userId) {
-        final String pkgName = stat.getPackageName();
-        if (stat.getLastTimeUsed() < mCalendar.getTimeInMillis()) {
-            Log.d(TAG, "Invalid timestamp (usage time is more than 24 hours ago), skipping "
-                    + pkgName);
-            return false;
-        }
-
+    private boolean shouldIncludePkgInRecents(String pkgName, int userId) {
         if (SKIP_SYSTEM_PACKAGES.contains(pkgName)) {
             Log.d(TAG, "System package, skipping " + pkgName);
             return false;
