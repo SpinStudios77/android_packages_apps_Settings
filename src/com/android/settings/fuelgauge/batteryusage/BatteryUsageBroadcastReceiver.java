@@ -49,7 +49,12 @@ public final class BatteryUsageBroadcastReceiver extends BroadcastReceiver {
     public static final String ACTION_BATTERY_UNPLUGGING =
             "com.android.settings.battery.action.ACTION_BATTERY_UNPLUGGING";
 
-    @VisibleForTesting static long sBroadcastDelayFromBoot = Duration.ofMinutes(40).toMillis();
+    /**
+     * How long after booting a full battery is ignored. The first level report comes right after
+     * booting, when there is enough to do already. 40 minutes, as before, meant that the report
+     * went on with the old data after charging a phone that had been restarted meanwhile.
+     */
+    @VisibleForTesting static long sBroadcastDelayFromBoot = Duration.ofMinutes(3).toMillis();
     @VisibleForTesting static boolean sIsDebugMode = Build.TYPE.equals("userdebug");
 
     @VisibleForTesting boolean mFetchBatteryUsageData = false;
