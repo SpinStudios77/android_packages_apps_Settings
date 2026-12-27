@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dialog for the scale of animations: a number that can be typed in, and a slider -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="24dp"
+    android:paddingTop="16dp">
+
+    <EditText
+        android:id="@+id/animation_scale_number"
+        android:layout_width="96dp"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:digits="0123456789.,"
+        android:gravity="center"
+        android:importantForAutofill="no"
+        android:inputType="numberDecimal"
+        android:maxLength="5"
+        android:selectAllOnFocus="true"
+        android:singleLine="true"
+        android:textSize="24sp" />
+
+    <SeekBar
+        android:id="@+id/animation_scale_slider"
+        android:layout_width="match_parent"
+        android:layout_height="48dp" />
+</LinearLayout>

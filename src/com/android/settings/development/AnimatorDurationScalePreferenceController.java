@@ -22,7 +22,6 @@ import android.os.ServiceManager;
 import android.view.IWindowManager;
 
 import androidx.annotation.VisibleForTesting;
-import androidx.preference.ListPreference;
 import androidx.preference.Preference;
 
 import com.android.settings.core.PreferenceControllerMixin;
@@ -39,7 +38,6 @@ public class AnimatorDurationScalePreferenceController extends DeveloperOptionsP
     static final float DEFAULT_VALUE = 1;
 
     private final IWindowManager mWindowManager;
-    private final String[] mListValues;
     private final String[] mListSummaries;
 
     public AnimatorDurationScalePreferenceController(Context context) {
@@ -47,8 +45,6 @@ public class AnimatorDurationScalePreferenceController extends DeveloperOptionsP
 
         mWindowManager = IWindowManager.Stub.asInterface(
                 ServiceManager.getService(Context.WINDOW_SERVICE));
-        mListValues = context.getResources()
-                .getStringArray(com.android.settingslib.R.array.animator_duration_scale_values);
         mListSummaries = context.getResources().getStringArray(
                 com.android.settingslib.R.array.animator_duration_scale_entries);
     }
@@ -88,17 +84,7 @@ public class AnimatorDurationScalePreferenceController extends DeveloperOptionsP
     private void updateAnimationScaleValue() {
         try {
             final float scale = mWindowManager.getAnimationScale(ANIMATOR_DURATION_SCALE_SELECTOR);
-            int index = 0; // default
-            for (int i = 0; i < mListValues.length; i++) {
-                float val = Float.parseFloat(mListValues[i]);
-                if (scale <= val) {
-                    index = i;
-                    break;
-                }
-            }
-            final ListPreference listPreference = (ListPreference) mPreference;
-            listPreference.setValue(mListValues[index]);
-            listPreference.setSummary(mListSummaries[index]);
+            ((AnimationScalePreference) mPreference).setScale(scale, mListSummaries[0]);
         } catch (RemoteException e) {
             // intentional no-op
         }
