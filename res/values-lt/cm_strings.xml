@@ -24,6 +24,8 @@
     <string name="lockpattern_settings_enable_dots_title">Rodyti modelio taškus</string>
     <string name="unlock_scramble_pin_layout_title">Sumaišyti išdėstymą</string>
     <string name="unlock_scramble_pin_layout_summary">Atrakinant įrenginį sumaišyti PIN išdėstymą</string>
+    <string name="unlock_pin_round_dots_title">Apvalūs taškai</string>
+    <string name="unlock_pin_round_dots_summary">Įvedant PIN kodą vietoj figūrų rodyti paprastus taškus</string>
     <string name="proximity_wake_title">Išvengti atsitiktinio pažadinimo</string>
     <string name="touchscreen_hovering_title">Jutiklinio ekrano slankiojimas</string>
     <string name="touchscreen_hovering_summary">Leidžia slankioti ekraną kaip pelę internetinėse naršyklėse, nuotoliniuose staliniuose kompiuteriuose ir kt.</string>

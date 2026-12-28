@@ -77,6 +77,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Wi\u2011Fi データ使用量を有効化します</string>
     <string name="unlock_scramble_pin_layout_title">スクランブルレイアウト</string>
     <string name="unlock_scramble_pin_layout_summary">端末のロック解除時にPINレイアウトをランダムにする</string>
+    <string name="unlock_pin_round_dots_title">丸いドット</string>
+    <string name="unlock_pin_round_dots_summary">PIN の入力時に図形の代わりにシンプルなドットを表示します</string>
     <string name="proximity_wake_title">誤作動を防止</string>
     <string name="proximity_wake_summary">スリープ解除する前に接近センサーで確認する</string>
     <string name="touchscreen_hovering_title">タッチ画面のホバリング</string>

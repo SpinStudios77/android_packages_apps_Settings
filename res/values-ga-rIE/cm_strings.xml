@@ -80,6 +80,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Cumasaigh úsáid sonraí Wi\u2011Fi</string>
     <string name="unlock_scramble_pin_layout_title">Scrobh laíodán</string>
     <string name="unlock_scramble_pin_layout_summary">Scrobh  leagan amach PIN agus an gléas á dhíghlasáil</string>
+    <string name="unlock_pin_round_dots_title">Poncanna cruinne</string>
+    <string name="unlock_pin_round_dots_summary">Taispeáin poncanna simplí in ionad cruthanna agus an UAP á iontráil</string>
     <string name="proximity_wake_title">Cosc a chur ar dhúiseacht thaisme</string>
     <string name="proximity_wake_summary">Seiceáil an braiteoir gaireachta roimh an scáileán a dhúiseacht</string>
     <string name="touchscreen_hovering_title">Scáileán tadhaill ar foluain</string>

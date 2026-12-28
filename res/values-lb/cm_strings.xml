@@ -24,6 +24,8 @@
     <string name="lockpattern_settings_enable_dots_title">Musterpunkten uweisen</string>
     <string name="unlock_scramble_pin_layout_title">Zoufälleg Unuerdnung</string>
     <string name="unlock_scramble_pin_layout_summary">Bei all Entspärversuch d\'Zifferereiefolleg zoufälleg nei wielen</string>
+    <string name="unlock_pin_round_dots_title">Ronn Punkten</string>
+    <string name="unlock_pin_round_dots_summary">Einfach Punkten amplaz vu Formen weisen, wann de PIN aginn gëtt</string>
     <string name="proximity_wake_title">Onbeofsiichtegt waakreg maache verhënneren</string>
     <string name="touchscreen_hovering_title">Iwwerschwiewe vum Touchscreen</string>
     <string name="touchscreen_hovering_summary">Erméiglecht et, mam Fanger iwwer dem Schierm ze schwieren an den Zeiger wéi mat enger Maus ze beweegen</string>

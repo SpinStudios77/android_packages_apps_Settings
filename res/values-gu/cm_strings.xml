@@ -24,6 +24,8 @@
     <string name="lockpattern_settings_enable_dots_title">પૅટર્ન ડોટ્સ દર્શાવો</string>
     <string name="unlock_scramble_pin_layout_title">લેઆઉટ આમતેમ કરો</string>
     <string name="unlock_scramble_pin_layout_summary">ડિવાઇસ અનલૉક કરો ત્યારે PIN લેઆઉટ આમતેમ કરો</string>
+    <string name="unlock_pin_round_dots_title">ગોળ ટપકાં</string>
+    <string name="unlock_pin_round_dots_summary">પિન દાખલ કરતી વખતે આકારોને બદલે સાદાં ટપકાં બતાવો</string>
     <string name="proximity_wake_title">આકસ્મિક વેક અપ રોકો</string>
     <string name="touchscreen_hovering_title">ટચસ્ક્રીન ભમવું</string>
     <string name="touchscreen_hovering_summary">વેબ બ્રાઉઝરો, રિમોટ ડેસ્કટૉપ વગેરેમાં માઉસ હોય તે પ્રમાણે તમને સ્ક્રીન પર ભમતાં રહેવાની છૂટ આપે છે</string>

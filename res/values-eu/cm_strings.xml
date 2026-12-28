@@ -33,6 +33,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Gaitu of Wi\u2011Fi datuen erabilera</string>
     <string name="unlock_scramble_pin_layout_title">Zorizko diseinua</string>
     <string name="unlock_scramble_pin_layout_summary">PIN zenbakiaren antolaketa nahastu gailua desblokeatzean</string>
+    <string name="unlock_pin_round_dots_title">Puntu biribilak</string>
+    <string name="unlock_pin_round_dots_summary">Erakutsi puntu soilak formen ordez PINa idaztean</string>
     <string name="proximity_wake_title">Eragotzi ustekabeko esnatzea</string>
     <string name="proximity_wake_summary">Kontsultatu gertutasun sentsorea pantaila piztu baino lehen</string>
     <string name="touchscreen_hovering_title">Pantailaren gainetik pasatu</string>

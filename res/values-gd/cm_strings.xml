@@ -51,6 +51,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Cuir an comas cleachdadh dàta WiFi</string>
     <string name="unlock_scramble_pin_layout_title">Cuir a’ cho-dhealbhachd tro chèile</string>
     <string name="unlock_scramble_pin_layout_summary">Cuir co-dhealbhachd a’ PIN tro chèile nuair a bheirear a’ ghlas far an uidheim</string>
+    <string name="unlock_pin_round_dots_title">Dotagan cruinne</string>
+    <string name="unlock_pin_round_dots_summary">Seall dotagan sìmplidh an àite chumaidhean nuair a chuirear a-steach am PIN</string>
     <string name="proximity_wake_title">Caisg dùsgadh air mhearachd</string>
     <string name="proximity_wake_summary">Dearbh le mothaichear na fagasachd mus dèid an sgrìn a dhùsgadh</string>
     <string name="touchscreen_hovering_title">Fantainn os cionn na sgrìn</string>

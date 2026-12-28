@@ -77,6 +77,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Slå på bruk av Wi-Fi-data</string>
     <string name="unlock_scramble_pin_layout_title">Bland knappeoppsettet</string>
     <string name="unlock_scramble_pin_layout_summary">Bland PIN-oppsettet ved opplåsing</string>
+    <string name="unlock_pin_round_dots_title">Runde prikkar</string>
+    <string name="unlock_pin_round_dots_summary">Vis enkle prikkar i staden for figurar når PIN-koden blir skriven inn</string>
     <string name="proximity_wake_title">Hindra utilsikta oppvaking</string>
     <string name="proximity_wake_summary">Sjekk avstandssensoren før skjermen vert slått på</string>
     <string name="touchscreen_hovering_title">Sveving over skjermen</string>

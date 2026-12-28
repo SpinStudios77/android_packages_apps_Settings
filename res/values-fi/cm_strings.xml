@@ -48,6 +48,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Ota Wi\u2011Fi data käyttöön</string>
     <string name="unlock_scramble_pin_layout_title">Sekoitettu asettelu</string>
     <string name="unlock_scramble_pin_layout_summary">Sekoita PIN-numerot poistettaessa lukitusta</string>
+    <string name="unlock_pin_round_dots_title">Pyöreät pisteet</string>
+    <string name="unlock_pin_round_dots_summary">Näytä PIN-koodia syötettäessä tavalliset pisteet kuvioiden sijaan</string>
     <string name="proximity_wake_title">Estä herätys vahingossa</string>
     <string name="proximity_wake_summary">Tarkista lähesyysanturi ennen laitteen herättämistä</string>
     <string name="touchscreen_hovering_title">Kosketusnäytön leijunta</string>

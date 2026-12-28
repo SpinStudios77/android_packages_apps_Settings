@@ -24,6 +24,8 @@
     <string name="lockpattern_settings_enable_dots_title">पॅटर्न डॉट्स दर्शवा</string>
     <string name="unlock_scramble_pin_layout_title">मांडणी स्क्रॅम्बल करा</string>
     <string name="unlock_scramble_pin_layout_summary">डिव्हाइस अनलॉक करताना पिन मांडणी स्क्रॅम्बल करा</string>
+    <string name="unlock_pin_round_dots_title">गोल ठिपके</string>
+    <string name="unlock_pin_round_dots_summary">पिन एंटर करताना आकारांऐवजी साधे ठिपके दाखवा</string>
     <string name="proximity_wake_title">अपघाताने जागे करण्यास प्रतिबंध करा</string>
     <string name="touchscreen_hovering_title">टचस्क्रीन हॉवरिंग</string>
     <string name="touchscreen_hovering_summary">वेब ब्राउझर्स, दूरस्थ डेस्कटॉप्स इ. मध्ये तुम्हाला माउसप्रमाणे स्क्रीनवर हॉवर करू देते</string>

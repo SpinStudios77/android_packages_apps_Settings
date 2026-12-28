@@ -20,6 +20,8 @@
     <string name="high_touch_sensitivity_summary">Palielināt skārienekrāna jutību, lai to varētu lietot, valkājot cimdus</string>
     <string name="unlock_scramble_pin_layout_title">Samaisīt izkārtojumu</string>
     <string name="unlock_scramble_pin_layout_summary">Atslēdzot iekārtu, samaisīt PIN izkārtojumu</string>
+    <string name="unlock_pin_round_dots_title">Apaļi punkti</string>
+    <string name="unlock_pin_round_dots_summary">Ievadot PIN, figūru vietā rādīt vienkāršus punktus</string>
     <string name="proximity_wake_title">Novērsiet nejaušu pamodināšanu</string>
     <string name="wake_when_plugged_or_unplugged_title">Pamodināt, iespraužot vadu</string>
     <string name="wake_when_plugged_or_unplugged_summary">Pievienojot, vai atvienojot no barošanas avota, ieslēgt ekrānu</string>

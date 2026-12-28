@@ -34,4 +34,6 @@
     <string name="wake_when_plugged_or_unplugged_summary">Уключаць экран пры падключэнні або адключэнні крыніцы сілкавання</string>
     <string name="three_finger_screenshot_title">Здымак экрана трыма пальцамі</string>
     <string name="three_finger_screenshot_summary">Правядзіце трыма пальцамі ўніз, каб зрабіць здымак экрана</string>
+    <string name="unlock_pin_round_dots_title">Круглыя кропкі</string>
+    <string name="unlock_pin_round_dots_summary">Паказваць простыя кропкі замест фігур пры ўводзе PIN-кода</string>
 </resources>

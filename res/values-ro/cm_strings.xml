@@ -78,6 +78,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Permite utilizarea datelor Wi\u2011Fi</string>
     <string name="unlock_scramble_pin_layout_title">Amestecă așezarea în pagină</string>
     <string name="unlock_scramble_pin_layout_summary">Amestecă așezarea în pagină a ecranului de PIN atunci când se deblochează aparatul</string>
+    <string name="unlock_pin_round_dots_title">Puncte rotunde</string>
+    <string name="unlock_pin_round_dots_summary">Afișează puncte simple în loc de forme la introducerea codului PIN</string>
     <string name="proximity_wake_title">Previne trezirea accidentală</string>
     <string name="proximity_wake_summary">Verificaţi senzorul de proximitate înainte de a trezi ecranul</string>
     <string name="touchscreen_hovering_title">Plutire peste ecran</string>

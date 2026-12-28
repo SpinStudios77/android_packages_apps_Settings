@@ -27,6 +27,8 @@
     <string name="lockpattern_settings_enable_dots_title">Vis mønster prikker</string>
     <string name="unlock_scramble_pin_layout_title">Endre layout</string>
     <string name="unlock_scramble_pin_layout_summary">Endre PIN layout når enheten låses opp</string>
+    <string name="unlock_pin_round_dots_title">Runde prikker</string>
+    <string name="unlock_pin_round_dots_summary">Vis enkle prikker i stedet for figurer når PIN-koden skrives inn</string>
     <string name="proximity_wake_title">Hindre utilsiktet vekking</string>
     <string name="touchscreen_hovering_title">Berøringsskjerm hovring</string>
     <string name="touchscreen_hovering_summary">Lar deg hovre over skjermen som en mus på en nettleser, eksternt skrivebord osv</string>

@@ -27,6 +27,8 @@
     <string name="lockpattern_settings_enable_dots_title">Wys patroon kolle</string>
     <string name="unlock_scramble_pin_layout_title">Skommel uitleg</string>
     <string name="unlock_scramble_pin_layout_summary">Skommel PIN uitleg wanneer die toestel ontsluit word</string>
+    <string name="unlock_pin_round_dots_title">Ronde kolletjies</string>
+    <string name="unlock_pin_round_dots_summary">Wys eenvoudige kolletjies in plaas van vorms wanneer die PIN ingevoer word</string>
     <string name="proximity_wake_title">Voorkom toevallige wakker word</string>
     <string name="touchscreen_hovering_title">Raakskerm swewing</string>
     <string name="touchscreen_hovering_summary">Laat toe om bo die skerm te sweef soos \'n muis in web blaaiers, \"remote desktops\", ens</string>

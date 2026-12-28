@@ -77,6 +77,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Abilita l\'uso dei dati Wi\u2011Fi</string>
     <string name="unlock_scramble_pin_layout_title">Mescola disposizione</string>
     <string name="unlock_scramble_pin_layout_summary">Mescola la disposizione del tastierino PIN per lo sblocco del dispositivo</string>
+    <string name="unlock_pin_round_dots_title">Punti rotondi</string>
+    <string name="unlock_pin_round_dots_summary">Mostra semplici punti al posto delle forme quando inserisci il PIN</string>
     <string name="proximity_wake_title">Previeni risvegli accidentali</string>
     <string name="proximity_wake_summary">Controlla il sensore di prossimità prima di accendere lo schermo</string>
     <string name="touchscreen_hovering_title">Touch a puntamento</string>

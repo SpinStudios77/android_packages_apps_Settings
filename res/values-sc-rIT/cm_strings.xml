@@ -70,6 +70,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Abìlita s\'impreu de sos datos Wi\u2011Fi</string>
     <string name="unlock_scramble_pin_layout_title">Dispositzione aleatòria</string>
     <string name="unlock_scramble_pin_layout_summary">Dispone is teclas de su PIN in manera aleatòria a s\'isblocu de su dispositivu</string>
+    <string name="unlock_pin_round_dots_title">Puntos tundos</string>
+    <string name="unlock_pin_round_dots_summary">Ammustra puntos simpres imbetzes de formas cando insertas su PIN</string>
     <string name="proximity_wake_title">Impedi s\'ativatzione atzidentale</string>
     <string name="proximity_wake_summary">Controlla su sensore de prossimidade in antis de allùghere s\'ischermu</string>
     <string name="wake_when_plugged_or_unplugged_title">Allughe cando ddu connetes</string>

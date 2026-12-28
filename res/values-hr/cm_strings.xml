@@ -34,6 +34,8 @@
     <string name="data_usage_app_restrict_mobile_summary">Omogući upotrebu mobilnih podataka</string>
     <string name="unlock_scramble_pin_layout_title">Nasumičan raspored</string>
     <string name="unlock_scramble_pin_layout_summary">Nasumičan PIN raspored pri otključavanju uređaja</string>
+    <string name="unlock_pin_round_dots_title">Okrugle točke</string>
+    <string name="unlock_pin_round_dots_summary">Prikaži jednostavne točke umjesto oblika pri unosu PIN-a</string>
     <string name="proximity_wake_title">Sprječavanje slučajnog buđenja</string>
     <string name="proximity_wake_summary">Provjera senzora blizine prije buđenja zaslona</string>
     <string name="touchscreen_hovering_title">Lebdenje zaslonom</string>

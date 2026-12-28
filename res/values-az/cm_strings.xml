@@ -77,6 +77,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Wi\u2011Fi veri istifadəsini fəallaşdır</string>
     <string name="unlock_scramble_pin_layout_title">Düzümü qarışdır</string>
     <string name="unlock_scramble_pin_layout_summary">Cihaz kilidini açarkən PIN düzümünü qarışdır</string>
+    <string name="unlock_pin_round_dots_title">Dairəvi nöqtələr</string>
+    <string name="unlock_pin_round_dots_summary">PIN daxil edilərkən fiqurlar əvəzinə sadə nöqtələr göstərilsin</string>
     <string name="proximity_wake_title">Təsadüfi oyanmaların qarşısını al</string>
     <string name="proximity_wake_summary">Ekranı oyandırmamışdan qabaq yaxınlıq sensorunu yoxlayın</string>
     <string name="touchscreen_hovering_title">Toxunuşlu ekranda toxunmadan hərəkət</string>

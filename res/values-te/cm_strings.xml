@@ -24,6 +24,8 @@
     <string name="lockpattern_settings_enable_dots_title">నమూనా చుక్కలను చూపుము</string>
     <string name="unlock_scramble_pin_layout_title">క్రమరాహిత్య లేఅవుట్</string>
     <string name="unlock_scramble_pin_layout_summary">పరికరాన్ని అన్లాక్ చేసేటప్పుడు PIN లేఅవుట్ ను క్రమరాహిత్యం చేయండి</string>
+    <string name="unlock_pin_round_dots_title">గుండ్రని చుక్కలు</string>
+    <string name="unlock_pin_round_dots_summary">పిన్ ఎంటర్ చేసేటప్పుడు ఆకారాలకు బదులుగా సాధారణ చుక్కలను చూపించండి</string>
     <string name="proximity_wake_title">అప్రయత్నంగా మేల్కొల్పబడటాన్ని నివారించండి</string>
     <string name="touchscreen_hovering_title">టచ్ స్క్రీన్ యొక్క హోవరింగ్ స్వభావం</string>
     <string name="touchscreen_hovering_summary">వెబ్ బౌజర్లు, రిమోట్ డెస్క్‌టాప్‌లు, మొదలైన వాటిలో మౌస్ వలే తెరను హోవర్ చేయడానికి అనుమతిస్తుంది</string>

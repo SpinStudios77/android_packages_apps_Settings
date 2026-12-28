@@ -24,6 +24,8 @@
     <string name="lockpattern_settings_enable_dots_title">পেটাৰ্ণৰ ডটবোৰ প্ৰদৰ্শন কৰক</string>
     <string name="unlock_scramble_pin_layout_title">স্ক্ৰেম্বল লেআউট</string>
     <string name="unlock_scramble_pin_layout_summary">ডিভাইচ আনলকিং কৰোতে PIN লেআউট স্ক্ৰেম্বল কৰক</string>
+    <string name="unlock_pin_round_dots_title">গোলাকাৰ বিন্দু</string>
+    <string name="unlock_pin_round_dots_summary">পিন দিয়াৰ সময়ত আকৃতিৰ সলনি সাধাৰণ বিন্দু দেখুৱাওক</string>
     <string name="proximity_wake_title">দুৰ্ঘটনাক্ৰমে ৱেক-আপ হোৱাটো প্ৰতিৰোধ কৰক</string>
     <string name="touchscreen_hovering_title">টাচ্চস্ক্ৰীণ ভাসমান কৰাৰ</string>
     <string name="touchscreen_hovering_summary">আপোনাক স্ক্ৰীণৰ ওপৰত ৱেব ব্ৰাউজাৰ, ৰিম\'ট ডেস্কটপ আদিৰ দৰে মাউচ ভাসমান কৰাৰ অনুমতি দিয়ে</string>

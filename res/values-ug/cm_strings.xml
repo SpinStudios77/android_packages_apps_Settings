@@ -77,6 +77,8 @@
     <string name="data_usage_app_restrict_wifi_summary">WiFi سانلىق مەلۇماتى ئىشلىتىشنى قوزغىتىدۇ</string>
     <string name="unlock_scramble_pin_layout_title">قالايمىقان جايلاشتۇرۇش</string>
     <string name="unlock_scramble_pin_layout_summary">ئۈسكۈنە قۇلۇپىنى ئاچقاندا قالايمىقان تەرتىپتىكى PIN جايلاشتۇرۇشنى ئىشلىتىدۇ</string>
+    <string name="unlock_pin_round_dots_title">يۇمىلاق چېكىتلەر</string>
+    <string name="unlock_pin_round_dots_summary">PIN كىرگۈزگەندە شەكىل ئورنىغا ئاددىي چېكىت كۆرسىتىدۇ</string>
     <string name="proximity_wake_title">تاسادىپىي ئويغىتىشنىڭ ئالدىنى ئېلىش</string>
     <string name="proximity_wake_summary">ئېكراننىڭ ئويغىتىشتىن ئىلگىرى ئارىلىق سەزگۈچنى تەكشۈرىدۇ</string>
     <string name="touchscreen_hovering_title">لەيلىتىش مەشغۇلاتى</string>

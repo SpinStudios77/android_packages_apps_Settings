@@ -77,6 +77,8 @@
     <string name="data_usage_app_restrict_wifi_summary">استفاده از داده وای\u2011فای را فعال کنید</string>
     <string name="unlock_scramble_pin_layout_title">چینش درهم</string>
     <string name="unlock_scramble_pin_layout_summary">چینش درهم پین هنگام باز کردن قفل دستگاه</string>
+    <string name="unlock_pin_round_dots_title">نقطه‌های گرد</string>
+    <string name="unlock_pin_round_dots_summary">هنگام وارد کردن پین، به‌جای شکل‌ها نقطه‌های ساده نشان داده شود</string>
     <string name="proximity_wake_title">جلوگیری از بیدار شدن تصادفی</string>
     <string name="proximity_wake_summary">بررسی سنسور مجاورت قبل از بیداری صفحه نمایش</string>
     <string name="touchscreen_hovering_title">لمس شناور صفحه</string>

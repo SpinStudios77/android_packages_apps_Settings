@@ -49,6 +49,8 @@
     <string name="data_usage_app_restrict_wifi_summary">تمكين استخدام بيانات WiFi</string>
     <string name="unlock_scramble_pin_layout_title">تخطيط الترميز</string>
     <string name="unlock_scramble_pin_layout_summary">تخطيط رقم PIN المرمز عند إلغاء تأمين الجهاز</string>
+    <string name="unlock_pin_round_dots_title">نقاط دائرية</string>
+    <string name="unlock_pin_round_dots_summary">عرض نقاط بسيطة بدلاً من الأشكال عند إدخال رقم التعريف الشخصي</string>
     <string name="proximity_wake_title">منع الاستيقاظ العشوائي</string>
     <string name="proximity_wake_summary">التحقق من مستشعر القرب قبل إيقاظ الشاشة</string>
     <string name="touchscreen_hovering_title">المرور فوق الشاشة اللمسية</string>

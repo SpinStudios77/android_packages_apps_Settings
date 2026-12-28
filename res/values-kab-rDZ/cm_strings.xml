@@ -36,4 +36,6 @@
     <string name="data_usage_app_restrict_wifi">Isefka Wi\u2011Fi</string>
     <string name="three_finger_screenshot_title">Tuṭṭfa n ugdil s kraḍ n yiḍudan</string>
     <string name="three_finger_screenshot_summary">Zuɣer d akessar s kraḍ n yiḍudan akken ad d-tṭṭfeḍ agdil</string>
+    <string name="unlock_pin_round_dots_title">Tineqqiḍin tuddirin</string>
+    <string name="unlock_pin_round_dots_summary">Sken tineqqiḍin tiḥerfiyin deg umḍiq n talɣiwin mi ara tessekcmeḍ PIN</string>
 </resources>

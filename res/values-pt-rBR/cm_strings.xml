@@ -77,6 +77,8 @@
     <string name="data_usage_app_restrict_wifi_summary">Permitir o uso de dados via Wi\u2011Fi</string>
     <string name="unlock_scramble_pin_layout_title">Embaralhar PIN</string>
     <string name="unlock_scramble_pin_layout_summary">Embaralhar PIN ao desbloquear o dispositivo</string>
+    <string name="unlock_pin_round_dots_title">Pontos redondos</string>
+    <string name="unlock_pin_round_dots_summary">Mostrar pontos simples em vez de formas ao digitar o PIN</string>
     <string name="proximity_wake_title">Evitar ativação da tela acidental</string>
     <string name="proximity_wake_summary">Conferir o sensor de proximidade antes de ligar a tela</string>
     <string name="touchscreen_hovering_title">Flutuar o dedo na tela</string>
