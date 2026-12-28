@@ -71,6 +71,8 @@
     <string name="unlock_scramble_pin_layout_summary">Omvælt PIN-opsætning, ved oplåsning af enhed</string>
     <string name="unlock_pin_round_dots_title">Runde prikker</string>
     <string name="unlock_pin_round_dots_summary">Vis enkle prikker i stedet for figurer, når pinkoden indtastes</string>
+    <string name="screenshot_secure_windows_title">Skærmbilleder af beskyttede apps</string>
+    <string name="screenshot_secure_windows_summary">Dine egne skærmbilleder viser også apps, der blokerer dem. Optagelser og andre apps ser stadig sort.</string>
     <string name="proximity_wake_title">Forhindr utilsigtet vækning</string>
     <string name="proximity_wake_summary">Tjek nærheds sensoren før skærmen vækkes</string>
     <string name="touchscreen_hovering_title">Berøringsfølsom skærm-svævning</string>

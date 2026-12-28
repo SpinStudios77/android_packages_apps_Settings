@@ -77,6 +77,8 @@
     <string name="unlock_scramble_pin_layout_summary">Përzieni paraqitjen e kodit PIN kur zhbllokoni pajisjen</string>
     <string name="unlock_pin_round_dots_title">Pika të rrumbullakëta</string>
     <string name="unlock_pin_round_dots_summary">Shfaq pika të thjeshta në vend të formave gjatë futjes së PIN-it</string>
+    <string name="screenshot_secure_windows_title">Pamjet e ekranit të aplikacioneve të mbrojtura</string>
+    <string name="screenshot_secure_windows_summary">Pamjet që merrni vetë tregojnë edhe aplikacionet që i bllokojnë. Regjistrimet dhe aplikacionet e tjera shohin ende të zezë.</string>
     <string name="proximity_wake_title">Parandalo zgjimin aksidental</string>
     <string name="proximity_wake_summary">Kontrollo sensorin e afërsisë para se të ndezësh ekranin</string>
     <string name="touchscreen_hovering_title">Ekrani me prekje qëndron pezull</string>

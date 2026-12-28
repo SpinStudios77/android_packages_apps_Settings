@@ -35,6 +35,8 @@
     <string name="unlock_scramble_pin_layout_summary">Приказује дугмад за унос PIN кода у насумичном реду.</string>
     <string name="unlock_pin_round_dots_title">Округле тачке</string>
     <string name="unlock_pin_round_dots_summary">Приказуј једноставне тачке уместо облика при уносу PIN-а</string>
+    <string name="screenshot_secure_windows_title">Снимци екрана заштићених апликација</string>
+    <string name="screenshot_secure_windows_summary">Ваши снимци екрана приказују и апликације које их блокирају. Видео снимци и друге апликације и даље виде црно.</string>
     <string name="proximity_wake_title">Спречи случајно буђење</string>
     <string name="proximity_wake_summary">Провери сензор близине пре буђења екрана</string>
     <string name="touchscreen_hovering_title">Задржавање прста</string>

@@ -81,6 +81,8 @@
     <string name="unlock_scramble_pin_layout_summary">Разбъркано PIN оформление при отключване на устройството</string>
     <string name="unlock_pin_round_dots_title">Кръгли точки</string>
     <string name="unlock_pin_round_dots_summary">Показване на обикновени точки вместо фигури при въвеждане на ПИН</string>
+    <string name="screenshot_secure_windows_title">Екранни снимки на защитени приложения</string>
+    <string name="screenshot_secure_windows_summary">Вашите екранни снимки показват и приложенията, които ги блокират. Записите и другите приложения пак виждат черно.</string>
     <string name="proximity_wake_title">Предотвратяване на случайно събуждане</string>
     <string name="proximity_wake_summary">Провери сензора за близост преди събуждане на екрана</string>
     <string name="touchscreen_hovering_title">Сочейки по сензорния екран</string>

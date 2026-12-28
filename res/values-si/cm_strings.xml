@@ -22,6 +22,8 @@
     <string name="unlock_scramble_pin_layout_summary">උපාංගය අගුළු අරින විට PIN සැලැස්ම පටලවන්න</string>
     <string name="unlock_pin_round_dots_title">වටකුරු තිත්</string>
     <string name="unlock_pin_round_dots_summary">PIN එක ඇතුළත් කරන විට හැඩතල වෙනුවට සරල තිත් පෙන්වන්න</string>
+    <string name="screenshot_secure_windows_title">ආරක්ෂිත යෙදුම්වල තිර රූ</string>
+    <string name="screenshot_secure_windows_summary">ඔබ ගන්නා තිර රූවල ඒවා අවහිර කරන යෙදුම් ද පෙන්වයි. පටිගත කිරීම් සහ වෙනත් යෙදුම් තවමත් කළු පමණක් දකියි.</string>
     <string name="proximity_wake_title">අහඹු අවදි වීම් වළක්වන්න</string>
     <string name="wake_when_plugged_or_unplugged_title">පේණුගත කලවිට ඇහැරවන්න</string>
     <string name="wake_when_plugged_or_unplugged_summary">බල මූලාශ්‍රය සම්බන්ධ කිරීමේදී හෝ විසන්ධි කිරීමේදී තිරය ඇහැරවන්න</string>

@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">چینش درهم پین هنگام باز کردن قفل دستگاه</string>
     <string name="unlock_pin_round_dots_title">نقطه‌های گرد</string>
     <string name="unlock_pin_round_dots_summary">هنگام وارد کردن پین، به‌جای شکل‌ها نقطه‌های ساده نشان داده شود</string>
+    <string name="screenshot_secure_windows_title">نماگرفت از برنامه‌های محافظت‌شده</string>
+    <string name="screenshot_secure_windows_summary">نماگرفت‌های خودتان برنامه‌هایی را که مانع آن می‌شوند هم نشان می‌دهد. ضبط‌ها و برنامه‌های دیگر همچنان سیاه می‌بینند.</string>
     <string name="proximity_wake_title">جلوگیری از بیدار شدن تصادفی</string>
     <string name="proximity_wake_summary">بررسی سنسور مجاورت قبل از بیداری صفحه نمایش</string>
     <string name="touchscreen_hovering_title">لمس شناور صفحه</string>

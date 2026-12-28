@@ -160,4 +160,10 @@
         android:summary="@string/show_clip_access_notification_summary"
         settings:controller="com.android.settings.privacy.ShowClipAccessNotificationPreferenceController"/>
 
+    <SwitchPreferenceCompat
+        android:key="screenshot_secure_windows"
+        android:title="@string/screenshot_secure_windows_title"
+        android:summary="@string/screenshot_secure_windows_summary"
+        settings:controller="com.android.settings.privacy.ScreenshotSecureWindowsPreferenceController"/>
+
 </PreferenceScreen>

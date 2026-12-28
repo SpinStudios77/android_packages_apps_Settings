@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">장치를 잠금 해제할 때 PIN 레이아웃 섞기</string>
     <string name="unlock_pin_round_dots_title">둥근 점</string>
     <string name="unlock_pin_round_dots_summary">PIN을 입력할 때 도형 대신 단순한 점 표시</string>
+    <string name="screenshot_secure_windows_title">보호된 앱의 스크린샷</string>
+    <string name="screenshot_secure_windows_summary">내가 찍은 스크린샷에는 스크린샷을 차단하는 앱도 표시됩니다. 녹화와 다른 앱에는 계속 검은색으로 보입니다.</string>
     <string name="proximity_wake_title">실수로 화면 켜기 방지</string>
     <string name="proximity_wake_summary">화면을 켜기 전에 근접 센서 확인</string>
     <string name="touchscreen_hovering_title">터치스크린 호버링</string>

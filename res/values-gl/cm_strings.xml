@@ -53,6 +53,8 @@
     <string name="unlock_scramble_pin_layout_summary">Cambiar a disposición dos números do PIN para desbloquear o dispositivo</string>
     <string name="unlock_pin_round_dots_title">Puntos redondos</string>
     <string name="unlock_pin_round_dots_summary">Mostrar puntos simples en lugar de formas ao introducir o PIN</string>
+    <string name="screenshot_secure_windows_title">Capturas de aplicacións protexidas</string>
+    <string name="screenshot_secure_windows_summary">As túas propias capturas tamén mostran as aplicacións que as bloquean. As gravacións e outras aplicacións seguen vendo negro.</string>
     <string name="proximity_wake_title">Previr acender de forma accidental</string>
     <string name="proximity_wake_summary">Comprobar o sensor de proximidade antes de acender a pantalla</string>
     <string name="touchscreen_hovering_title">Pantalla táctil deslizante</string>

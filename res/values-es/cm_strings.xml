@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">Cambiar aleatoriamente la disposición de los números del PIN para desbloquear el dispositivo</string>
     <string name="unlock_pin_round_dots_title">Puntos redondos</string>
     <string name="unlock_pin_round_dots_summary">Mostrar puntos simples en lugar de formas al introducir el PIN</string>
+    <string name="screenshot_secure_windows_title">Capturas de aplicaciones protegidas</string>
+    <string name="screenshot_secure_windows_summary">Tus propias capturas también muestran las aplicaciones que las bloquean. Las grabaciones y otras aplicaciones siguen viendo negro.</string>
     <string name="proximity_wake_title">Prevenir encendido accidental</string>
     <string name="proximity_wake_summary">Comprobar el sensor de proximidad antes de encender la pantalla</string>
     <string name="touchscreen_hovering_title">Pantalla táctil deslizante</string>

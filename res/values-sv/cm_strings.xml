@@ -44,6 +44,8 @@
     <string name="unlock_scramble_pin_layout_summary">Kasta om PIN-layout vid upplåsning av enheten</string>
     <string name="unlock_pin_round_dots_title">Runda prickar</string>
     <string name="unlock_pin_round_dots_summary">Visa enkla prickar i stället för former när pinkoden anges</string>
+    <string name="screenshot_secure_windows_title">Skärmbilder av skyddade appar</string>
+    <string name="screenshot_secure_windows_summary">Dina egna skärmbilder visar även appar som blockerar dem. Inspelningar och andra appar ser fortfarande svart.</string>
     <string name="proximity_wake_title">Förhindra oavsiktlig väckning</string>
     <string name="touchscreen_hovering_title">Tryckskärm-hovring</string>
     <string name="touchscreen_hovering_summary">Låter dig hovra över skärmen som en mus i webbläsare, fjärrskrivbord, etc</string>

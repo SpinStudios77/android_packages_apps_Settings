@@ -53,6 +53,8 @@
     <string name="unlock_scramble_pin_layout_summary">Cuir co-dhealbhachd a’ PIN tro chèile nuair a bheirear a’ ghlas far an uidheim</string>
     <string name="unlock_pin_round_dots_title">Dotagan cruinne</string>
     <string name="unlock_pin_round_dots_summary">Seall dotagan sìmplidh an àite chumaidhean nuair a chuirear a-steach am PIN</string>
+    <string name="screenshot_secure_windows_title">Glacaidhean-sgrìn de dh\'aplacaidean dìonta</string>
+    <string name="screenshot_secure_windows_summary">Seallaidh na glacaidhean-sgrìn agad fhèin aplacaidean a bhacas iad cuideachd. Chì clàraidhean is aplacaidean eile dubh fhathast.</string>
     <string name="proximity_wake_title">Caisg dùsgadh air mhearachd</string>
     <string name="proximity_wake_summary">Dearbh le mothaichear na fagasachd mus dèid an sgrìn a dhùsgadh</string>
     <string name="touchscreen_hovering_title">Fantainn os cionn na sgrìn</string>

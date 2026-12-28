@@ -26,6 +26,8 @@
     <string name="unlock_scramble_pin_layout_summary">ডিভাইচ আনলকিং কৰোতে PIN লেআউট স্ক্ৰেম্বল কৰক</string>
     <string name="unlock_pin_round_dots_title">গোলাকাৰ বিন্দু</string>
     <string name="unlock_pin_round_dots_summary">পিন দিয়াৰ সময়ত আকৃতিৰ সলনি সাধাৰণ বিন্দু দেখুৱাওক</string>
+    <string name="screenshot_secure_windows_title">সুৰক্ষিত এপৰ স্ক্ৰীনশ্বট</string>
+    <string name="screenshot_secure_windows_summary">আপুনি নিজে লোৱা স্ক্ৰীনশ্বটত সেইবোৰ এপো দেখা যায় যিয়ে ইয়াক অৱৰোধ কৰে। ৰেকৰ্ডিং আৰু অন্য এপে তথাপি ক’লা দেখে।</string>
     <string name="proximity_wake_title">দুৰ্ঘটনাক্ৰমে ৱেক-আপ হোৱাটো প্ৰতিৰোধ কৰক</string>
     <string name="touchscreen_hovering_title">টাচ্চস্ক্ৰীণ ভাসমান কৰাৰ</string>
     <string name="touchscreen_hovering_summary">আপোনাক স্ক্ৰীণৰ ওপৰত ৱেব ব্ৰাউজাৰ, ৰিম\'ট ডেস্কটপ আদিৰ দৰে মাউচ ভাসমান কৰাৰ অনুমতি দিয়ে</string>

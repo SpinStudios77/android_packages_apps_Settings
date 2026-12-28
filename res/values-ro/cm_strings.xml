@@ -80,6 +80,8 @@
     <string name="unlock_scramble_pin_layout_summary">Amestecă așezarea în pagină a ecranului de PIN atunci când se deblochează aparatul</string>
     <string name="unlock_pin_round_dots_title">Puncte rotunde</string>
     <string name="unlock_pin_round_dots_summary">Afișează puncte simple în loc de forme la introducerea codului PIN</string>
+    <string name="screenshot_secure_windows_title">Capturi de ecran ale aplicațiilor protejate</string>
+    <string name="screenshot_secure_windows_summary">Propriile capturi arată și aplicațiile care le blochează. Înregistrările și celelalte aplicații văd în continuare negru.</string>
     <string name="proximity_wake_title">Previne trezirea accidentală</string>
     <string name="proximity_wake_summary">Verificaţi senzorul de proximitate înainte de a trezi ecranul</string>
     <string name="touchscreen_hovering_title">Plutire peste ecran</string>

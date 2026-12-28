@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">Premešaj razporeditev PIN ob odklepanju naprave</string>
     <string name="unlock_pin_round_dots_title">Okrogle pike</string>
     <string name="unlock_pin_round_dots_summary">Pri vnosu kode PIN pokaži preproste pike namesto oblik</string>
+    <string name="screenshot_secure_windows_title">Posnetki zaslona zaščitenih aplikacij</string>
+    <string name="screenshot_secure_windows_summary">Vaši posnetki zaslona prikazujejo tudi aplikacije, ki jih blokirajo. Videoposnetki in druge aplikacije še vedno vidijo črno.</string>
     <string name="proximity_wake_title">Prepreči nenamerno bujenje</string>
     <string name="proximity_wake_summary">Pred bujenjem zaslona preveri tipalo bližine</string>
     <string name="touchscreen_hovering_title">Prehod zaslona na dotik</string>

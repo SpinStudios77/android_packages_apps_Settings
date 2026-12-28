@@ -77,6 +77,8 @@
     <string name="unlock_scramble_pin_layout_summary">Messede la disposizion de tastiere PIN pal sbloc dal dispositîf</string>
     <string name="unlock_pin_round_dots_title">Ponts taronts</string>
     <string name="unlock_pin_round_dots_summary">Mostre ponts semplics invezit di formis cuant che si inserìs il PIN</string>
+    <string name="screenshot_secure_windows_title">Videadis des aplicazions protetis</string>
+    <string name="screenshot_secure_windows_summary">Lis tôs videadis a mostrin ancje lis aplicazions che lis blochin. Lis regjistrazions e lis altris aplicazions a continuin a viodi neri.</string>
     <string name="proximity_wake_title">Preven il disveâsi acidentâl</string>
     <string name="proximity_wake_summary">Controle il sensôr di prossimitât prime di impiâ il schermi</string>
     <string name="touchscreen_hovering_title">Schermi tatil a pontadôr</string>

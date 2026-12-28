@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">تێکەڵکردنی تەختەکلیلی PIN لەکاتی کردنەوەی ئامێرەکەدا</string>
     <string name="unlock_pin_round_dots_title">خاڵی بازنەیی</string>
     <string name="unlock_pin_round_dots_summary">پیشاندانی خاڵی سادە لە جیاتی شێوەکان لە کاتی نووسینی PIN</string>
+    <string name="screenshot_secure_windows_title">وێنەی شاشەی ئەپە پارێزراوەکان</string>
+    <string name="screenshot_secure_windows_summary">وێنەی شاشەکانی خۆت ئەو ئەپانەش پیشان دەدەن کە ڕێگری لێ دەکەن. تۆمارکردن و ئەپەکانی تر هێشتا ڕەش دەبینن.</string>
     <string name="proximity_wake_title">ڕێگریکردن لە هەڵسانی ڕێکەوت</string>
     <string name="proximity_wake_summary">پشکنینی هەستەوەری نزیکی پێش داگیرساندنی ڕوونما</string>
     <string name="touchscreen_hovering_title">فڕینی دەست بەسەر ڕوونما (Hovering)</string>

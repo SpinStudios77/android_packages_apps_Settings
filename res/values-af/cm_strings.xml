@@ -29,6 +29,8 @@
     <string name="unlock_scramble_pin_layout_summary">Skommel PIN uitleg wanneer die toestel ontsluit word</string>
     <string name="unlock_pin_round_dots_title">Ronde kolletjies</string>
     <string name="unlock_pin_round_dots_summary">Wys eenvoudige kolletjies in plaas van vorms wanneer die PIN ingevoer word</string>
+    <string name="screenshot_secure_windows_title">Skermkiekies van beskermde programme</string>
+    <string name="screenshot_secure_windows_summary">Jou eie skermkiekies wys ook programme wat dit blokkeer. Opnames en ander programme sien steeds swart.</string>
     <string name="proximity_wake_title">Voorkom toevallige wakker word</string>
     <string name="touchscreen_hovering_title">Raakskerm swewing</string>
     <string name="touchscreen_hovering_summary">Laat toe om bo die skerm te sweef soos \'n muis in web blaaiers, \"remote desktops\", ens</string>

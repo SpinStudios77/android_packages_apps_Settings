@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">Cihaz kilidini açarken PIN düzenini karıştırır</string>
     <string name="unlock_pin_round_dots_title">Yuvarlak noktalar</string>
     <string name="unlock_pin_round_dots_summary">PIN girilirken şekiller yerine basit noktalar göster</string>
+    <string name="screenshot_secure_windows_title">Korunan uygulamaların ekran görüntüleri</string>
+    <string name="screenshot_secure_windows_summary">Kendi aldığınız ekran görüntüleri, bunu engelleyen uygulamaları da gösterir. Kayıtlar ve diğer uygulamalar yine siyah görür.</string>
     <string name="proximity_wake_title">Yanlış uyandırmaları önle</string>
     <string name="proximity_wake_summary">Ekranı uyandırmadan önce yakınlık sensörünü kontrol et</string>
     <string name="touchscreen_hovering_title">Dokunmatik ekrana dokunmadan gezinme</string>

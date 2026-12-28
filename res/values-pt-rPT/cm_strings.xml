@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">Apresentar aleatoriamente a disposição do teclado numérico, quando desbloquear com PIN</string>
     <string name="unlock_pin_round_dots_title">Pontos redondos</string>
     <string name="unlock_pin_round_dots_summary">Mostrar pontos simples em vez de formas ao introduzir o PIN</string>
+    <string name="screenshot_secure_windows_title">Capturas de ecrã de apps protegidas</string>
+    <string name="screenshot_secure_windows_summary">As suas próprias capturas também mostram as apps que as bloqueiam. As gravações e as outras apps continuam a ver preto.</string>
     <string name="proximity_wake_title">Impedir que o ecrã se ligue acidentalmente</string>
     <string name="proximity_wake_summary">Verificar o sensor de proximidade antes de ligar o ecrã</string>
     <string name="touchscreen_hovering_title">Flutuar sobre o ecrã</string>

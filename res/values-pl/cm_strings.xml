@@ -81,6 +81,8 @@
     <string name="unlock_scramble_pin_layout_summary">Pomieszany układ cyfr przy odblokowywaniu urządzenia kodem PIN</string>
     <string name="unlock_pin_round_dots_title">Okrągłe kropki</string>
     <string name="unlock_pin_round_dots_summary">Pokazuj zwykłe kropki zamiast kształtów podczas wpisywania kodu PIN</string>
+    <string name="screenshot_secure_windows_title">Zrzuty ekranu chronionych aplikacji</string>
+    <string name="screenshot_secure_windows_summary">Twoje zrzuty ekranu pokazują też aplikacje, które je blokują. Nagrania i inne aplikacje nadal widzą czerń.</string>
     <string name="proximity_wake_title">Zapobiega przypadkowemu wybudzeniu</string>
     <string name="proximity_wake_summary">Sprawdź czujnik zbliżeniowy przed wybudzeniem ekranu</string>
     <string name="touchscreen_hovering_title">Wskazywanie ekranu dotykowego</string>

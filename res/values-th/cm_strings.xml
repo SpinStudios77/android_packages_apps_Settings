@@ -43,6 +43,8 @@
     <string name="unlock_scramble_pin_layout_summary">สุ่มสลับรหัสเมื่อปลดล็อคอุปกรณ์</string>
     <string name="unlock_pin_round_dots_title">จุดกลม</string>
     <string name="unlock_pin_round_dots_summary">แสดงจุดธรรมดาแทนรูปทรงเมื่อป้อน PIN</string>
+    <string name="screenshot_secure_windows_title">ภาพหน้าจอของแอปที่ป้องกันไว้</string>
+    <string name="screenshot_secure_windows_summary">ภาพหน้าจอที่คุณถ่ายเองจะแสดงแอปที่บล็อกการถ่ายด้วย ส่วนการบันทึกหน้าจอและแอปอื่นๆ จะยังเห็นเป็นสีดำ</string>
     <string name="proximity_wake_title">ป้องกันการเปิดหน้าจอโดยไม่เจตนา</string>
     <string name="proximity_wake_summary">ตรวจสอบด้วยเซ็นเซอร์ก่อนปลุกหน้าจอ</string>
     <string name="touchscreen_hovering_title">วางนิ้วเหนือจอ</string>

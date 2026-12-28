@@ -77,6 +77,8 @@
     <string name="unlock_scramble_pin_layout_summary">PIN-lay-out door elkaar husselen bij apparaat ontgrendelen</string>
     <string name="unlock_pin_round_dots_title">Ronde stippen</string>
     <string name="unlock_pin_round_dots_summary">Eenvoudige stippen in plaats van vormen tonen bij het invoeren van de pincode</string>
+    <string name="screenshot_secure_windows_title">Screenshots van beveiligde apps</string>
+    <string name="screenshot_secure_windows_summary">Je eigen screenshots tonen ook apps die ze blokkeren. Opnamen en andere apps zien nog steeds zwart.</string>
     <string name="proximity_wake_title">Per ongeluk ontwaken voorkomen</string>
     <string name="proximity_wake_summary">Nabijheidssensor gebruiken voorafgaand aan ontwaken van scherm</string>
     <string name="touchscreen_hovering_title">Zweven boven scherm</string>

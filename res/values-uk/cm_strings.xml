@@ -52,6 +52,8 @@
     <string name="unlock_scramble_pin_layout_summary">Перемішувати розкладку PIN-коду під час розблокування пристрою</string>
     <string name="unlock_pin_round_dots_title">Круглі крапки</string>
     <string name="unlock_pin_round_dots_summary">Показувати прості крапки замість фігур під час введення PIN-коду</string>
+    <string name="screenshot_secure_windows_title">Знімки екрана захищених додатків</string>
+    <string name="screenshot_secure_windows_summary">На ваших знімках екрана видно й додатки, які їх блокують. Записи екрана та інші додатки й далі бачать чорний екран.</string>
     <string name="proximity_wake_title">Запобігання випадкового пробудження</string>
     <string name="touchscreen_hovering_title">Зависання над сенсорним екраном</string>
     <string name="touchscreen_hovering_summary">Дозволяє виділяти елементи інтерфейсу при зависанні над ними без дотику</string>

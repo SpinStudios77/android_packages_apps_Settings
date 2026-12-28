@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">解鎖裝置時使用亂序 PIN 碼佈局</string>
     <string name="unlock_pin_round_dots_title">圓點</string>
     <string name="unlock_pin_round_dots_summary">輸入 PIN 碼時顯示簡單圓點，而不是各種形狀</string>
+    <string name="screenshot_secure_windows_title">受保護應用程式的螢幕擷取畫面</string>
+    <string name="screenshot_secure_windows_summary">您自己擷取的畫面也會顯示禁止擷取的應用程式。螢幕錄影和其他應用程式看到的仍是黑色畫面。</string>
     <string name="proximity_wake_title">防止意外喚醒</string>
     <string name="proximity_wake_summary">喚醒螢幕前檢查接近感應器</string>
     <string name="touchscreen_hovering_title">懸浮操作</string>

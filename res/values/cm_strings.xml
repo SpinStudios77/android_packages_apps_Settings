@@ -134,6 +134,8 @@
     <string name="unlock_scramble_pin_layout_summary">Scramble PIN layout when unlocking device</string>
     <string name="unlock_pin_round_dots_title">Round dots</string>
     <string name="unlock_pin_round_dots_summary">Show simple dots instead of shapes when entering the PIN</string>
+    <string name="screenshot_secure_windows_title">Screenshots of protected apps</string>
+    <string name="screenshot_secure_windows_summary">Your own screenshots also show apps that block them. Recordings and other apps still see black.</string>
 
     <!-- Proximity wake -->
     <string name="proximity_wake_title">Prevent accidental wake-up</string>

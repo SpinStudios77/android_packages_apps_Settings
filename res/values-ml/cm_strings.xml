@@ -26,6 +26,8 @@
     <string name="unlock_scramble_pin_layout_summary">ഉപകരണം അൺലോക്ക് ചെയ്യുമ്പോൾ PIN ലേയൌട്ട് സ്ക്രാമ്പിള്‍ ചെയ്യുക</string>
     <string name="unlock_pin_round_dots_title">വൃത്താകൃതിയിലുള്ള ഡോട്ടുകൾ</string>
     <string name="unlock_pin_round_dots_summary">പിൻ നൽകുമ്പോൾ ആകൃതികൾക്ക് പകരം ലളിതമായ ഡോട്ടുകൾ കാണിക്കുക</string>
+    <string name="screenshot_secure_windows_title">പരിരക്ഷിത ആപ്പുകളുടെ സ്ക്രീൻഷോട്ടുകൾ</string>
+    <string name="screenshot_secure_windows_summary">നിങ്ങളുടെ സ്ക്രീൻഷോട്ടുകളിൽ അവ തടയുന്ന ആപ്പുകളും കാണാം. റെക്കോർഡിംഗുകളും മറ്റ് ആപ്പുകളും ഇപ്പോഴും കറുപ്പ് മാത്രം കാണും.</string>
     <string name="proximity_wake_title">യാദൃച്ഛികമായി സജീവമാകുന്നത് തടയുക</string>
     <string name="touchscreen_hovering_title">ടച്ച്സ്ക്രീൻ ഹോവറിംഗ്</string>
     <string name="touchscreen_hovering_summary">വെബ് ബ്രൌസറുകള്‍, റിമോട്ട് ഡെസ്ക്ടോപ്പുകള്‍ തുടങ്ങിയവയിലെ മൌസ് എന്നപോലെ സ്ക്രീന്‍ ഹോവര്‍ ചെയ്യാന്‍ നിങ്ങളെ അനുവദിക്കുന്നു.</string>

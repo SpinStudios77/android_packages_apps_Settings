@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">端末のロック解除時にPINレイアウトをランダムにする</string>
     <string name="unlock_pin_round_dots_title">丸いドット</string>
     <string name="unlock_pin_round_dots_summary">PIN の入力時に図形の代わりにシンプルなドットを表示します</string>
+    <string name="screenshot_secure_windows_title">保護されたアプリのスクリーンショット</string>
+    <string name="screenshot_secure_windows_summary">自分で撮ったスクリーンショットには、撮影を禁止しているアプリも写ります。録画や他のアプリからは引き続き黒く見えます。</string>
     <string name="proximity_wake_title">誤作動を防止</string>
     <string name="proximity_wake_summary">スリープ解除する前に接近センサーで確認する</string>
     <string name="touchscreen_hovering_title">タッチ画面のホバリング</string>

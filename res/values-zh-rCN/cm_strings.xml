@@ -79,6 +79,8 @@
     <string name="unlock_scramble_pin_layout_summary">当解锁设备时使用乱序 PIN 布局</string>
     <string name="unlock_pin_round_dots_title">圆点</string>
     <string name="unlock_pin_round_dots_summary">输入 PIN 码时显示简单的圆点，而不是各种形状</string>
+    <string name="screenshot_secure_windows_title">受保护应用的屏幕截图</string>
+    <string name="screenshot_secure_windows_summary">您自己截取的屏幕截图也会显示禁止截图的应用。屏幕录制和其他应用看到的仍是黑屏。</string>
     <string name="proximity_wake_title">防止意外唤醒</string>
     <string name="proximity_wake_summary">唤醒屏幕前检查距离传感器</string>
     <string name="touchscreen_hovering_title">悬空操作</string>

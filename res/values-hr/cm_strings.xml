@@ -36,6 +36,8 @@
     <string name="unlock_scramble_pin_layout_summary">Nasumičan PIN raspored pri otključavanju uređaja</string>
     <string name="unlock_pin_round_dots_title">Okrugle točke</string>
     <string name="unlock_pin_round_dots_summary">Prikaži jednostavne točke umjesto oblika pri unosu PIN-a</string>
+    <string name="screenshot_secure_windows_title">Snimke zaslona zaštićenih aplikacija</string>
+    <string name="screenshot_secure_windows_summary">Vaše vlastite snimke zaslona prikazuju i aplikacije koje ih blokiraju. Videosnimke i druge aplikacije i dalje vide crno.</string>
     <string name="proximity_wake_title">Sprječavanje slučajnog buđenja</string>
     <string name="proximity_wake_summary">Provjera senzora blizine prije buđenja zaslona</string>
     <string name="touchscreen_hovering_title">Lebdenje zaslonom</string>

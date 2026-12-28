@@ -26,6 +26,8 @@
     <string name="unlock_scramble_pin_layout_summary">Atrakinant įrenginį sumaišyti PIN išdėstymą</string>
     <string name="unlock_pin_round_dots_title">Apvalūs taškai</string>
     <string name="unlock_pin_round_dots_summary">Įvedant PIN kodą vietoj figūrų rodyti paprastus taškus</string>
+    <string name="screenshot_secure_windows_title">Apsaugotų programų ekrano kopijos</string>
+    <string name="screenshot_secure_windows_summary">Jūsų ekrano kopijose matomos ir jas blokuojančios programos. Įrašai ir kitos programos vis tiek mato juodą ekraną.</string>
     <string name="proximity_wake_title">Išvengti atsitiktinio pažadinimo</string>
     <string name="touchscreen_hovering_title">Jutiklinio ekrano slankiojimas</string>
     <string name="touchscreen_hovering_summary">Leidžia slankioti ekraną kaip pelę internetinėse naršyklėse, nuotoliniuose staliniuose kompiuteriuose ir kt.</string>

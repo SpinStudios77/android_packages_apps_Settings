@@ -26,6 +26,8 @@
     <string name="unlock_scramble_pin_layout_summary">ડિવાઇસ અનલૉક કરો ત્યારે PIN લેઆઉટ આમતેમ કરો</string>
     <string name="unlock_pin_round_dots_title">ગોળ ટપકાં</string>
     <string name="unlock_pin_round_dots_summary">પિન દાખલ કરતી વખતે આકારોને બદલે સાદાં ટપકાં બતાવો</string>
+    <string name="screenshot_secure_windows_title">સુરક્ષિત ઍપના સ્ક્રીનશૉટ</string>
+    <string name="screenshot_secure_windows_summary">તમારા પોતાના સ્ક્રીનશૉટમાં તેને બ્લૉક કરતી ઍપ પણ દેખાય છે. રેકોર્ડિંગ અને અન્ય ઍપને હજી પણ કાળું દેખાય છે.</string>
     <string name="proximity_wake_title">આકસ્મિક વેક અપ રોકો</string>
     <string name="touchscreen_hovering_title">ટચસ્ક્રીન ભમવું</string>
     <string name="touchscreen_hovering_summary">વેબ બ્રાઉઝરો, રિમોટ ડેસ્કટૉપ વગેરેમાં માઉસ હોય તે પ્રમાણે તમને સ્ક્રીન પર ભમતાં રહેવાની છૂટ આપે છે</string>

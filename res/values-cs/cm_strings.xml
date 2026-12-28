@@ -80,6 +80,8 @@
     <string name="unlock_scramble_pin_layout_summary">Přeházet rozložení pro zadání PIN při odemykání zařízení</string>
     <string name="unlock_pin_round_dots_title">Kulaté tečky</string>
     <string name="unlock_pin_round_dots_summary">Při zadávání kódu PIN zobrazovat jednoduché tečky místo tvarů</string>
+    <string name="screenshot_secure_windows_title">Snímky obrazovky chráněných aplikací</string>
+    <string name="screenshot_secure_windows_summary">Na vašich snímcích budou i aplikace, které je blokují. Záznamy obrazovky a ostatní aplikace uvidí dál jen černou.</string>
     <string name="proximity_wake_title">Zabránit nechtěnému probuzení</string>
     <string name="proximity_wake_summary">Kontrolovat senzor přiblížení pro zabránění nechtěného probuzení</string>
     <string name="touchscreen_hovering_title">Detekce nad obrazovkou</string>
