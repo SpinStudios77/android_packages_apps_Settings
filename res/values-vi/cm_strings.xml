@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">Hiện dấu chấm đơn giản thay cho các hình khi nhập mã PIN</string>
     <string name="screenshot_secure_windows_title">Ảnh chụp màn hình ứng dụng được bảo vệ</string>
     <string name="screenshot_secure_windows_summary">Ảnh chụp màn hình của bạn cũng hiện các ứng dụng chặn chụp. Bản ghi màn hình và ứng dụng khác vẫn chỉ thấy màu đen.</string>
+    <string name="screenshot_secure_windows_ask_title">Hỏi trước khi lưu</string>
+    <string name="screenshot_secure_windows_ask_summary">Ảnh chụp màn hình của ứng dụng được bảo vệ chỉ được lưu sau khi bạn nhập mã PIN, hình mở khóa hoặc mật khẩu.</string>
     <string name="proximity_wake_title">Ngăn ngừa tình cờ mở màn hình</string>
     <string name="proximity_wake_summary">Kiểm tra cảm biến tiệm cận trước khi mở màn hình</string>
     <string name="touchscreen_hovering_title">Di trên màn hình cảm ứng</string>

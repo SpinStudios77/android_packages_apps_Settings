@@ -74,6 +74,8 @@
     <string name="unlock_pin_round_dots_summary">Ammustra puntos simpres imbetzes de formas cando insertas su PIN</string>
     <string name="screenshot_secure_windows_title">Caturas de ischermu de aplicatziones amparadas</string>
     <string name="screenshot_secure_windows_summary">Is caturas tuas ammustrant fintzas is aplicatziones chi ddas blocant. Is registratziones e is àteras aplicatziones sighint a bìdere nieddu.</string>
+    <string name="screenshot_secure_windows_ask_title">Pregunta in antis de sarvare</string>
+    <string name="screenshot_secure_windows_ask_summary">Sa caturada de ischermu de un’aplicatzione amparada si sarvat isceti a pustis de àere insertadu su PIN, sa secuèntzia o sa crae.</string>
     <string name="proximity_wake_title">Impedi s\'ativatzione atzidentale</string>
     <string name="proximity_wake_summary">Controlla su sensore de prossimidade in antis de allùghere s\'ischermu</string>
     <string name="wake_when_plugged_or_unplugged_title">Allughe cando ddu connetes</string>

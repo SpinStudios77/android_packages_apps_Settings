@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">Afficher de simples points au lieu de formes lors de la saisie du code PIN</string>
     <string name="screenshot_secure_windows_title">Captures des applis protégées</string>
     <string name="screenshot_secure_windows_summary">Vos propres captures montrent aussi les applis qui les bloquent. Les enregistrements et les autres applis voient toujours du noir.</string>
+    <string name="screenshot_secure_windows_ask_title">Demander avant d’enregistrer</string>
+    <string name="screenshot_secure_windows_ask_summary">La capture d’une appli protégée n’est enregistrée qu’après la saisie de votre code, schéma ou mot de passe.</string>
     <string name="proximity_wake_title">Empêcher un réveil accidentel</string>
     <string name="proximity_wake_summary">Vérifier le capteur de proximité avant d\'allumer l\'écran</string>
     <string name="touchscreen_hovering_title">Survol de l\'écran tactile</string>

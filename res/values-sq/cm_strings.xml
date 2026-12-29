@@ -79,6 +79,8 @@
     <string name="unlock_pin_round_dots_summary">Shfaq pika të thjeshta në vend të formave gjatë futjes së PIN-it</string>
     <string name="screenshot_secure_windows_title">Pamjet e ekranit të aplikacioneve të mbrojtura</string>
     <string name="screenshot_secure_windows_summary">Pamjet që merrni vetë tregojnë edhe aplikacionet që i bllokojnë. Regjistrimet dhe aplikacionet e tjera shohin ende të zezë.</string>
+    <string name="screenshot_secure_windows_ask_title">Pyet para ruajtjes</string>
+    <string name="screenshot_secure_windows_ask_summary">Pamja e ekranit e një aplikacioni të mbrojtur ruhet vetëm pasi të vendosni kodin PIN, motivin ose fjalëkalimin.</string>
     <string name="proximity_wake_title">Parandalo zgjimin aksidental</string>
     <string name="proximity_wake_summary">Kontrollo sensorin e afërsisë para se të ndezësh ekranin</string>
     <string name="touchscreen_hovering_title">Ekrani me prekje qëndron pezull</string>

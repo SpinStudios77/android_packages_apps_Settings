@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">Mostrar pontos simples em vez de formas ao digitar o PIN</string>
     <string name="screenshot_secure_windows_title">Capturas de tela de apps protegidos</string>
     <string name="screenshot_secure_windows_summary">Suas próprias capturas também mostram os apps que as bloqueiam. Gravações e outros apps continuam vendo preto.</string>
+    <string name="screenshot_secure_windows_ask_title">Perguntar antes de salvar</string>
+    <string name="screenshot_secure_windows_ask_summary">A captura de tela de um app protegido só é salva depois que você digita o PIN, o padrão ou a senha.</string>
     <string name="proximity_wake_title">Evitar ativação da tela acidental</string>
     <string name="proximity_wake_summary">Conferir o sensor de proximidade antes de ligar a tela</string>
     <string name="touchscreen_hovering_title">Flutuar o dedo na tela</string>

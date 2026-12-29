@@ -79,6 +79,8 @@
     <string name="unlock_pin_round_dots_summary">Sýna einfalda punkta í stað forma þegar PIN-númer er slegið inn</string>
     <string name="screenshot_secure_windows_title">Skjámyndir af vernduðum forritum</string>
     <string name="screenshot_secure_windows_summary">Þínar eigin skjámyndir sýna líka forrit sem loka á þær. Upptökur og önnur forrit sjá áfram svart.</string>
+    <string name="screenshot_secure_windows_ask_title">Spyrja áður en vistað er</string>
+    <string name="screenshot_secure_windows_ask_summary">Skjámynd af vernduðu forriti er aðeins vistuð eftir að þú slærð inn PIN-númer, mynstur eða aðgangsorð.</string>
     <string name="proximity_wake_title">Koma í veg fyrir slysalega vöknun</string>
     <string name="proximity_wake_summary">Athuga nálægðarskynjara áður en skjár er vakinn</string>
     <string name="touchscreen_hovering_title">Svif yfir snertiskjá</string>

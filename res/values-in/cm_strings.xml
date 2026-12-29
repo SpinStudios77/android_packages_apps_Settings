@@ -74,6 +74,8 @@
     <string name="unlock_pin_round_dots_summary">Tampilkan titik biasa, bukan bentuk, saat memasukkan PIN</string>
     <string name="screenshot_secure_windows_title">Screenshot aplikasi yang dilindungi</string>
     <string name="screenshot_secure_windows_summary">Screenshot Anda sendiri juga menampilkan aplikasi yang memblokirnya. Rekaman dan aplikasi lain tetap melihat layar hitam.</string>
+    <string name="screenshot_secure_windows_ask_title">Tanya sebelum menyimpan</string>
+    <string name="screenshot_secure_windows_ask_summary">Screenshot aplikasi yang dilindungi baru disimpan setelah Anda memasukkan PIN, pola, atau sandi.</string>
     <string name="proximity_wake_title">Mencegah bangun yang tidak disengaja</string>
     <string name="proximity_wake_summary">Periksa sensor proximity sebelum membangunkan layar</string>
     <string name="touchscreen_hovering_title">Ambang jari di layar sentuh</string>

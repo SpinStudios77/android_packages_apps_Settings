@@ -84,6 +84,8 @@
     <string name="unlock_pin_round_dots_summary">Taispeáin poncanna simplí in ionad cruthanna agus an UAP á iontráil</string>
     <string name="screenshot_secure_windows_title">Seatanna scáileáin d\'aipeanna cosanta</string>
     <string name="screenshot_secure_windows_summary">Taispeánann do chuid seatanna scáileáin féin aipeanna a chuireann bac orthu freisin. Feiceann taifeadtaí agus aipeanna eile dubh fós.</string>
+    <string name="screenshot_secure_windows_ask_title">Fiafraigh roimh shábháil</string>
+    <string name="screenshot_secure_windows_ask_summary">Ní shábhálfar seat scáileáin d’aip chosanta go dtí go gcuirfidh tú d’UAP, do phatrún nó do phasfhocal isteach.</string>
     <string name="proximity_wake_title">Cosc a chur ar dhúiseacht thaisme</string>
     <string name="proximity_wake_summary">Seiceáil an braiteoir gaireachta roimh an scáileán a dhúiseacht</string>
     <string name="touchscreen_hovering_title">Scáileán tadhaill ar foluain</string>

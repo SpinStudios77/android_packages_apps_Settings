@@ -77,6 +77,8 @@
     <string name="unlock_pin_round_dots_summary">Amuesa puntos cenciellos en cuentes de formes al introducir el PIN</string>
     <string name="screenshot_secure_windows_title">Captures de pantalla d\'aplicaciones protexíes</string>
     <string name="screenshot_secure_windows_summary">Les tos captures tamién amuesen les aplicaciones que les bloquien. Les grabaciones y otres aplicaciones siguen viendo negro.</string>
+    <string name="screenshot_secure_windows_ask_title">Entrugar enantes de guardar</string>
+    <string name="screenshot_secure_windows_ask_summary">La captura d’una aplicación protexida namás se guarda depués d’introducir el PIN, el patrón o la contraseña.</string>
     <string name="proximity_wake_title">Evitar l\'esconsueñu accidental</string>
     <string name="proximity_wake_summary">Revisa\'l sensor de proximidá enantes de prender la pantalla</string>
     <string name="wake_when_plugged_or_unplugged_title">Esconsoñar al espatar</string>

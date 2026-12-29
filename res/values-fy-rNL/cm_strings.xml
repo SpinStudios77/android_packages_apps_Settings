@@ -39,6 +39,8 @@
     <string name="unlock_pin_round_dots_summary">Ienfâldige stippen toane yn stee fan foarmen by it ynfieren fan de PIN</string>
     <string name="screenshot_secure_windows_title">Skermôfbyldingen fan beskerme apps</string>
     <string name="screenshot_secure_windows_summary">Jo eigen skermôfbyldingen toane ek apps dy\'t se blokkearje. Opnamen en oare apps sjogge noch hieltyd swart.</string>
+    <string name="screenshot_secure_windows_ask_title">Freegje foar it bewarjen</string>
+    <string name="screenshot_secure_windows_ask_summary">In skermôfbylding fan in beskerme app wurdt pas bewarre neidat jo jo pinkoade, patroan of wachtwurd ynfierd hawwe.</string>
     <string name="proximity_wake_title">Troch fersin wekker meitsje opkeare</string>
     <string name="proximity_wake_summary">Tichtebysensor brûke foarôfgeand oan ûntweitsjen fan skerm</string>
     <string name="touchscreen_hovering_title">Sweve boppe skerm</string>

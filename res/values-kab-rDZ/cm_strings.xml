@@ -40,4 +40,6 @@
     <string name="unlock_pin_round_dots_summary">Sken tineqqiḍin tiḥerfiyin deg umḍiq n talɣiwin mi ara tessekcmeḍ PIN</string>
     <string name="screenshot_secure_windows_title">Tuṭṭfiwin n ugdil n yisnasen yettwammestnen</string>
     <string name="screenshot_secure_windows_summary">Tuṭṭfiwin-ik n ugdil ad sskanent daɣen isnasen i tent-yessewḥalen. Iseklasen d yisnasen nniḍen mazal ttwalin taberkant.</string>
+    <string name="screenshot_secure_windows_ask_title">Suter uqbel asekles</string>
+    <string name="screenshot_secure_windows_ask_summary">Tuṭṭfa n ugdil n usnas yettwaḥerzen ad tettwasekles kan ticki teskecmeḍ PIN, azenziɣ neɣ awal uffir.</string>
 </resources>

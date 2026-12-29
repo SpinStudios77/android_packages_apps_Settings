@@ -37,6 +37,8 @@
     <string name="unlock_pin_round_dots_summary">Erakutsi puntu soilak formen ordez PINa idaztean</string>
     <string name="screenshot_secure_windows_title">Babestutako aplikazioen pantaila-argazkiak</string>
     <string name="screenshot_secure_windows_summary">Zuk egindako pantaila-argazkietan haiek blokeatzen dituzten aplikazioak ere ikusten dira. Grabazioek eta beste aplikazioek beltza ikusten jarraitzen dute.</string>
+    <string name="screenshot_secure_windows_ask_title">Galdetu gorde aurretik</string>
+    <string name="screenshot_secure_windows_ask_summary">Babestutako aplikazio baten pantaila-argazkia PINa, eredua edo pasahitza idatzi ondoren bakarrik gordetzen da.</string>
     <string name="proximity_wake_title">Eragotzi ustekabeko esnatzea</string>
     <string name="proximity_wake_summary">Kontsultatu gertutasun sentsorea pantaila piztu baino lehen</string>
     <string name="touchscreen_hovering_title">Pantailaren gainetik pasatu</string>

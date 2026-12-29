@@ -75,6 +75,8 @@
     <string name="unlock_pin_round_dots_summary">Dangos dotiau syml yn lle siapiau wrth roi\'r PIN</string>
     <string name="screenshot_secure_windows_title">Sgrinluniau o apiau gwarchodedig</string>
     <string name="screenshot_secure_windows_summary">Bydd eich sgrinluniau eich hun hefyd yn dangos apiau sy\'n eu rhwystro. Bydd recordiadau ac apiau eraill yn dal i weld du.</string>
+    <string name="screenshot_secure_windows_ask_title">Gofyn cyn cadw</string>
+    <string name="screenshot_secure_windows_ask_summary">Dim ond ar ôl i chi roi eich PIN, patrwm neu gyfrinair y caiff sgrinlun o ap gwarchodedig ei gadw.</string>
     <string name="proximity_wake_title">Rhwystro deffro ar gam</string>
     <string name="proximity_wake_summary">Gwirio\'r synhwyrydd agosrwydd cyn deffro\'r sgrin</string>
     <string name="touchscreen_hovering_title">Hofran sgrin gyffwrdd</string>

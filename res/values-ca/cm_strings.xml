@@ -82,6 +82,8 @@
     <string name="unlock_pin_round_dots_summary">Mostra punts simples en lloc de formes en introduir el PIN</string>
     <string name="screenshot_secure_windows_title">Captures de pantalla d\'aplicacions protegides</string>
     <string name="screenshot_secure_windows_summary">Les teves captures també mostren les aplicacions que les bloquegen. Els enregistraments i les altres aplicacions continuen veient negre.</string>
+    <string name="screenshot_secure_windows_ask_title">Pregunta abans de desar</string>
+    <string name="screenshot_secure_windows_ask_summary">La captura de pantalla d’una aplicació protegida només es desa després que introdueixis el PIN, el patró o la contrasenya.</string>
     <string name="proximity_wake_title">Evita l\'encesa accidental</string>
     <string name="proximity_wake_summary">Comprova el sensor de proximitat abans d\'encendre la pantalla</string>
     <string name="touchscreen_hovering_title">Sura per sobre la pantalla tàctil</string>

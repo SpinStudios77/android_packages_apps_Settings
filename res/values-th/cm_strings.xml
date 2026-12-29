@@ -45,6 +45,8 @@
     <string name="unlock_pin_round_dots_summary">แสดงจุดธรรมดาแทนรูปทรงเมื่อป้อน PIN</string>
     <string name="screenshot_secure_windows_title">ภาพหน้าจอของแอปที่ป้องกันไว้</string>
     <string name="screenshot_secure_windows_summary">ภาพหน้าจอที่คุณถ่ายเองจะแสดงแอปที่บล็อกการถ่ายด้วย ส่วนการบันทึกหน้าจอและแอปอื่นๆ จะยังเห็นเป็นสีดำ</string>
+    <string name="screenshot_secure_windows_ask_title">ถามก่อนบันทึก</string>
+    <string name="screenshot_secure_windows_ask_summary">ระบบจะบันทึกภาพหน้าจอของแอปที่ได้รับการป้องกันหลังจากที่คุณป้อน PIN, รูปแบบ หรือรหัสผ่านแล้วเท่านั้น</string>
     <string name="proximity_wake_title">ป้องกันการเปิดหน้าจอโดยไม่เจตนา</string>
     <string name="proximity_wake_summary">ตรวจสอบด้วยเซ็นเซอร์ก่อนปลุกหน้าจอ</string>
     <string name="touchscreen_hovering_title">วางนิ้วเหนือจอ</string>

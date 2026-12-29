@@ -28,6 +28,8 @@
     <string name="unlock_pin_round_dots_summary">పిన్ ఎంటర్ చేసేటప్పుడు ఆకారాలకు బదులుగా సాధారణ చుక్కలను చూపించండి</string>
     <string name="screenshot_secure_windows_title">రక్షిత యాప్‌ల స్క్రీన్‌షాట్‌లు</string>
     <string name="screenshot_secure_windows_summary">మీరు తీసే స్క్రీన్‌షాట్‌లలో వాటిని బ్లాక్ చేసే యాప్‌లు కూడా కనిపిస్తాయి. రికార్డింగ్‌లకు, ఇతర యాప్‌లకు ఇప్పటికీ నలుపే కనిపిస్తుంది.</string>
+    <string name="screenshot_secure_windows_ask_title">సేవ్ చేసే ముందు అడగండి</string>
+    <string name="screenshot_secure_windows_ask_summary">రక్షిత యాప్ స్క్రీన్‌షాట్, మీరు మీ పిన్, ఆకృతి లేదా పాస్‌వర్డ్‌ను ఎంటర్ చేసిన తర్వాత మాత్రమే సేవ్ అవుతుంది.</string>
     <string name="proximity_wake_title">అప్రయత్నంగా మేల్కొల్పబడటాన్ని నివారించండి</string>
     <string name="touchscreen_hovering_title">టచ్ స్క్రీన్ యొక్క హోవరింగ్ స్వభావం</string>
     <string name="touchscreen_hovering_summary">వెబ్ బౌజర్లు, రిమోట్ డెస్క్‌టాప్‌లు, మొదలైన వాటిలో మౌస్ వలే తెరను హోవర్ చేయడానికి అనుమతిస్తుంది</string>

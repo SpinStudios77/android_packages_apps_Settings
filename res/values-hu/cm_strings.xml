@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">Egyszerű pontok megjelenítése alakzatok helyett a PIN-kód megadásakor</string>
     <string name="screenshot_secure_windows_title">Képernyőképek védett alkalmazásokról</string>
     <string name="screenshot_secure_windows_summary">A saját képernyőképeiden az azokat letiltó alkalmazások is látszanak. A felvételek és más alkalmazások továbbra is feketét látnak.</string>
+    <string name="screenshot_secure_windows_ask_title">Kérdezzen mentés előtt</string>
+    <string name="screenshot_secure_windows_ask_summary">A védett alkalmazásról készült képernyőkép csak a PIN-kód, a minta vagy a jelszó megadása után kerül mentésre.</string>
     <string name="proximity_wake_title">Véletlen ébresztés megakadályozása</string>
     <string name="proximity_wake_summary">Közelségérzékelő ellenőrzése a képernyő felébresztése előtt</string>
     <string name="touchscreen_hovering_title">Lebegő érintés</string>

@@ -166,4 +166,10 @@
         android:summary="@string/screenshot_secure_windows_summary"
         settings:controller="com.android.settings.privacy.ScreenshotSecureWindowsPreferenceController"/>
 
+    <SwitchPreferenceCompat
+        android:key="screenshot_secure_windows_ask"
+        android:title="@string/screenshot_secure_windows_ask_title"
+        android:summary="@string/screenshot_secure_windows_ask_summary"
+        settings:controller="com.android.settings.privacy.ScreenshotSecureWindowsAskPreferenceController"/>
+
 </PreferenceScreen>

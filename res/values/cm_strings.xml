@@ -136,6 +136,8 @@
     <string name="unlock_pin_round_dots_summary">Show simple dots instead of shapes when entering the PIN</string>
     <string name="screenshot_secure_windows_title">Screenshots of protected apps</string>
     <string name="screenshot_secure_windows_summary">Your own screenshots also show apps that block them. Recordings and other apps still see black.</string>
+    <string name="screenshot_secure_windows_ask_title">Ask before saving</string>
+    <string name="screenshot_secure_windows_ask_summary">A screenshot of a protected app is only saved after you enter your PIN, pattern or password.</string>
 
     <!-- Proximity wake -->
     <string name="proximity_wake_title">Prevent accidental wake-up</string>

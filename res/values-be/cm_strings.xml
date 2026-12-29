@@ -38,4 +38,6 @@
     <string name="unlock_pin_round_dots_summary">Паказваць простыя кропкі замест фігур пры ўводзе PIN-кода</string>
     <string name="screenshot_secure_windows_title">Здымкі экрана абароненых праграм</string>
     <string name="screenshot_secure_windows_summary">На вашых здымках экрана відаць і праграмы, якія іх блакіруюць. Запісы экрана і іншыя праграмы па-ранейшаму бачаць чорны экран.</string>
+    <string name="screenshot_secure_windows_ask_title">Пытацца перад захаваннем</string>
+    <string name="screenshot_secure_windows_ask_summary">Здымак экрана абароненай праграмы захоўваецца толькі пасля ўводу PIN-кода, узору разблакіроўкі або пароля.</string>
 </resources>

@@ -54,6 +54,8 @@
     <string name="unlock_pin_round_dots_summary">Показувати прості крапки замість фігур під час введення PIN-коду</string>
     <string name="screenshot_secure_windows_title">Знімки екрана захищених додатків</string>
     <string name="screenshot_secure_windows_summary">На ваших знімках екрана видно й додатки, які їх блокують. Записи екрана та інші додатки й далі бачать чорний екран.</string>
+    <string name="screenshot_secure_windows_ask_title">Запитувати перед збереженням</string>
+    <string name="screenshot_secure_windows_ask_summary">Знімок екрана захищеного додатка зберігається лише після введення PIN-коду, ключа або пароля.</string>
     <string name="proximity_wake_title">Запобігання випадкового пробудження</string>
     <string name="touchscreen_hovering_title">Зависання над сенсорним екраном</string>
     <string name="touchscreen_hovering_summary">Дозволяє виділяти елементи інтерфейсу при зависанні над ними без дотику</string>

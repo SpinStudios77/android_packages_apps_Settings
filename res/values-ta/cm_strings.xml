@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">பின்னை உள்ளிடும்போது வடிவங்களுக்குப் பதிலாக எளிய புள்ளிகளைக் காட்டு</string>
     <string name="screenshot_secure_windows_title">பாதுகாக்கப்பட்ட ஆப்ஸின் ஸ்கிரீன்ஷாட்கள்</string>
     <string name="screenshot_secure_windows_summary">நீங்கள் எடுக்கும் ஸ்கிரீன்ஷாட்களில் அவற்றைத் தடுக்கும் ஆப்ஸும் தெரியும். ரெக்கார்டிங்குகளுக்கும் பிற ஆப்ஸுக்கும் கருப்பாகவே தெரியும்.</string>
+    <string name="screenshot_secure_windows_ask_title">சேமிப்பதற்கு முன் கேள்</string>
+    <string name="screenshot_secure_windows_ask_summary">பாதுகாக்கப்பட்ட ஆப்ஸின் ஸ்கிரீன்ஷாட், உங்கள் பின், பேட்டர்ன் அல்லது கடவுச்சொல்லை உள்ளிட்ட பின்னரே சேமிக்கப்படும்.</string>
     <string name="proximity_wake_title">தற்செயலான விழித்தலை தடுக்க</string>
     <string name="proximity_wake_summary">திரையை எழுப்புவதற்கு முன், நெருங்கமை உணரியைச் சரிபார்க்க</string>
     <string name="touchscreen_hovering_title">தொடுதிரைத் தொலைத் தொடுதல்</string>

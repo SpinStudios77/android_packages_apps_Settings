@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">הצגת נקודות פשוטות במקום צורות בעת הזנת קוד ה-PIN</string>
     <string name="screenshot_secure_windows_title">צילומי מסך של אפליקציות מוגנות</string>
     <string name="screenshot_secure_windows_summary">צילומי המסך שלך יציגו גם אפליקציות שחוסמות אותם. הקלטות ואפליקציות אחרות עדיין יראו שחור.</string>
+    <string name="screenshot_secure_windows_ask_title">לשאול לפני השמירה</string>
+    <string name="screenshot_secure_windows_ask_summary">צילום מסך של אפליקציה מוגנת נשמר רק אחרי הזנת קוד האימות, קו ביטול הנעילה או הסיסמה.</string>
     <string name="proximity_wake_title">מנע התעוררות מקרית</string>
     <string name="proximity_wake_summary">בדוק את חיישן הקירבה לפני הפעלת המסך</string>
     <string name="touchscreen_hovering_title">מגע בריחוף</string>

@@ -22,4 +22,6 @@
     <string name="unlock_pin_round_dots_summary">ပင်နံပါတ် ထည့်သည့်အခါ ပုံသဏ္ဌာန်များအစား ရိုးရိုးအစက်များ ပြရန်</string>
     <string name="screenshot_secure_windows_title">ကာကွယ်ထားသော အက်ပ်များ၏ ဖန်သားပြင်ဓာတ်ပုံများ</string>
     <string name="screenshot_secure_windows_summary">သင်ကိုယ်တိုင်ရိုက်သော ဖန်သားပြင်ဓာတ်ပုံများတွင် ၎င်းတို့ကို ပိတ်ထားသည့် အက်ပ်များကိုလည်း မြင်ရမည်။ ရိုက်ကူးမှုများနှင့် အခြားအက်ပ်များသည် အမည်းရောင်သာ မြင်ရဆဲဖြစ်သည်။</string>
+    <string name="screenshot_secure_windows_ask_title">မသိမ်းမီ မေးရန်</string>
+    <string name="screenshot_secure_windows_ask_summary">ကာကွယ်ထားသော အက်ပ်၏ ဖန်သားပြင်ဓာတ်ပုံကို သင်၏ ပင်နံပါတ်၊ ပုံစံ သို့မဟုတ် စကားဝှက် ထည့်ပြီးမှသာ သိမ်းပါသည်။</string>
 </resources>

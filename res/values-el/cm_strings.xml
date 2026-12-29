@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">Εμφάνιση απλών κουκκίδων αντί για σχήματα κατά την εισαγωγή του PIN</string>
     <string name="screenshot_secure_windows_title">Στιγμιότυπα προστατευμένων εφαρμογών</string>
     <string name="screenshot_secure_windows_summary">Τα δικά σας στιγμιότυπα δείχνουν και εφαρμογές που τα αποκλείουν. Οι εγγραφές και οι άλλες εφαρμογές εξακολουθούν να βλέπουν μαύρο.</string>
+    <string name="screenshot_secure_windows_ask_title">Ερώτηση πριν από την αποθήκευση</string>
+    <string name="screenshot_secure_windows_ask_summary">Ένα στιγμιότυπο οθόνης προστατευμένης εφαρμογής αποθηκεύεται μόνο αφού εισαγάγετε το PIN, το μοτίβο ή τον κωδικό πρόσβασής σας.</string>
     <string name="proximity_wake_title">Πρόληψη ακούσιας αφύπνισης</string>
     <string name="proximity_wake_summary">Έλεγχος του αισθητήρα εγγύτητας πριν την αφύπνιση της οθόνης</string>
     <string name="touchscreen_hovering_title">Αιώρηση οθόνης αφής</string>

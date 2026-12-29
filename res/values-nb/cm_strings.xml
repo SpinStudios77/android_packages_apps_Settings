@@ -31,6 +31,8 @@
     <string name="unlock_pin_round_dots_summary">Vis enkle prikker i stedet for figurer når PIN-koden skrives inn</string>
     <string name="screenshot_secure_windows_title">Skjermbilder av beskyttede apper</string>
     <string name="screenshot_secure_windows_summary">Dine egne skjermbilder viser også apper som blokkerer dem. Opptak og andre apper ser fortsatt svart.</string>
+    <string name="screenshot_secure_windows_ask_title">Spør før lagring</string>
+    <string name="screenshot_secure_windows_ask_summary">Et skjermbilde av en beskyttet app lagres først når du har skrevet inn PIN-koden, mønsteret eller passordet.</string>
     <string name="proximity_wake_title">Hindre utilsiktet vekking</string>
     <string name="touchscreen_hovering_title">Berøringsskjerm hovring</string>
     <string name="touchscreen_hovering_summary">Lar deg hovre over skjermen som en mus på en nettleser, eksternt skrivebord osv</string>

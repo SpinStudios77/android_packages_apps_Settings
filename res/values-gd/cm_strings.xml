@@ -55,6 +55,8 @@
     <string name="unlock_pin_round_dots_summary">Seall dotagan sìmplidh an àite chumaidhean nuair a chuirear a-steach am PIN</string>
     <string name="screenshot_secure_windows_title">Glacaidhean-sgrìn de dh\'aplacaidean dìonta</string>
     <string name="screenshot_secure_windows_summary">Seallaidh na glacaidhean-sgrìn agad fhèin aplacaidean a bhacas iad cuideachd. Chì clàraidhean is aplacaidean eile dubh fhathast.</string>
+    <string name="screenshot_secure_windows_ask_title">Faighnich mus sàbhailear</string>
+    <string name="screenshot_secure_windows_ask_summary">Cha tèid glacadh-sgrìn de dh’aplacaid dhìonta a shàbhaladh ach nuair a chuireas tu a-steach am PIN, am pàtran no am facal-faire agad.</string>
     <string name="proximity_wake_title">Caisg dùsgadh air mhearachd</string>
     <string name="proximity_wake_summary">Dearbh le mothaichear na fagasachd mus dèid an sgrìn a dhùsgadh</string>
     <string name="touchscreen_hovering_title">Fantainn os cionn na sgrìn</string>

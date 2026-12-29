@@ -49,6 +49,8 @@
     <string name="unlock_pin_round_dots_summary">PIN-koodi sisestamisel kuvatakse kujundite asemel lihtsad täpid</string>
     <string name="screenshot_secure_windows_title">Kaitstud rakenduste ekraanipildid</string>
     <string name="screenshot_secure_windows_summary">Sinu ekraanipiltidel on näha ka rakendused, mis neid blokeerivad. Salvestised ja teised rakendused näevad endiselt musta.</string>
+    <string name="screenshot_secure_windows_ask_title">Küsi enne salvestamist</string>
+    <string name="screenshot_secure_windows_ask_summary">Kaitstud rakenduse ekraanipilt salvestatakse alles pärast PIN-koodi, mustri või parooli sisestamist.</string>
     <string name="proximity_wake_title">Väldi juhuslikku ärkamist</string>
     <string name="proximity_wake_summary">Kontrolli lähedussensorit enne ekraani äratamist</string>
     <string name="touchscreen_hovering_title">Puuteekraani hõljumine</string>

@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">پیشاندانی خاڵی سادە لە جیاتی شێوەکان لە کاتی نووسینی PIN</string>
     <string name="screenshot_secure_windows_title">وێنەی شاشەی ئەپە پارێزراوەکان</string>
     <string name="screenshot_secure_windows_summary">وێنەی شاشەکانی خۆت ئەو ئەپانەش پیشان دەدەن کە ڕێگری لێ دەکەن. تۆمارکردن و ئەپەکانی تر هێشتا ڕەش دەبینن.</string>
+    <string name="screenshot_secure_windows_ask_title">پێش پاشەکەوتکردن بپرسە</string>
+    <string name="screenshot_secure_windows_ask_summary">وێنەی شاشەی ئەپێکی پارێزراو تەنها دوای نووسینی PIN، نەخش یان وشەی نهێنی پاشەکەوت دەکرێت.</string>
     <string name="proximity_wake_title">ڕێگریکردن لە هەڵسانی ڕێکەوت</string>
     <string name="proximity_wake_summary">پشکنینی هەستەوەری نزیکی پێش داگیرساندنی ڕوونما</string>
     <string name="touchscreen_hovering_title">فڕینی دەست بەسەر ڕوونما (Hovering)</string>

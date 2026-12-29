@@ -83,6 +83,8 @@
     <string name="unlock_pin_round_dots_summary">Pokazuj zwykłe kropki zamiast kształtów podczas wpisywania kodu PIN</string>
     <string name="screenshot_secure_windows_title">Zrzuty ekranu chronionych aplikacji</string>
     <string name="screenshot_secure_windows_summary">Twoje zrzuty ekranu pokazują też aplikacje, które je blokują. Nagrania i inne aplikacje nadal widzą czerń.</string>
+    <string name="screenshot_secure_windows_ask_title">Pytaj przed zapisaniem</string>
+    <string name="screenshot_secure_windows_ask_summary">Zrzut ekranu chronionej aplikacji zostanie zapisany dopiero po podaniu kodu PIN, wzoru lub hasła.</string>
     <string name="proximity_wake_title">Zapobiega przypadkowemu wybudzeniu</string>
     <string name="proximity_wake_summary">Sprawdź czujnik zbliżeniowy przed wybudzeniem ekranu</string>
     <string name="touchscreen_hovering_title">Wskazywanie ekranu dotykowego</string>

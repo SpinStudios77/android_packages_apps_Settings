@@ -5,56 +5,30 @@
 
 package com.android.settings.privacy;
 
+import android.app.KeyguardManager;
 import android.content.Context;
 
 import com.android.settings.R;
-import com.android.settings.core.TogglePreferenceController;
 
 import lineageos.providers.LineageSettings;
 
 /** Switch that lets the user's own screenshots show windows that forbid them. */
-public class ScreenshotSecureWindowsPreferenceController extends TogglePreferenceController {
+public class ScreenshotSecureWindowsPreferenceController
+        extends ScreenLockTogglePreferenceController {
 
     /**
      * @param context context
      * @param key key of the switch
      */
     public ScreenshotSecureWindowsPreferenceController(Context context, String key) {
-        super(context, key);
+        super(context, key, LineageSettings.Secure.SCREENSHOT_SECURE_WINDOWS);
     }
 
-    /** @return whether it is switched on */
+    /** @return what the switch does, or that a screen lock is missing */
     @Override
-    public boolean isChecked() {
-        return LineageSettings.Secure.getInt(mContext.getContentResolver(),
-                LineageSettings.Secure.SCREENSHOT_SECURE_WINDOWS, 0) == 1;
-    }
-
-    /**
-     * @param isChecked on or off
-     * @return true if it was stored
-     */
-    @Override
-    public boolean setChecked(boolean isChecked) {
-        return LineageSettings.Secure.putInt(mContext.getContentResolver(),
-                LineageSettings.Secure.SCREENSHOT_SECURE_WINDOWS, isChecked ? 1 : 0);
-    }
-
-    /** @return always there */
-    @Override
-    public int getAvailabilityStatus() {
-        return AVAILABLE;
-    }
-
-    /** Not for other apps: a slice could switch it on. @return false */
-    @Override
-    public boolean isSliceable() {
-        return false;
-    }
-
-    /** @return the entry of the main page it belongs to */
-    @Override
-    public int getSliceHighlightMenuRes() {
-        return R.string.menu_key_privacy;
+    public CharSequence getSummary() {
+        return mContext.getText(mContext.getSystemService(KeyguardManager.class).isDeviceSecure()
+                ? R.string.screenshot_secure_windows_summary
+                : R.string.disabled_because_no_backup_security);
     }
 }

@@ -28,6 +28,8 @@
     <string name="unlock_pin_round_dots_summary">PIN ଲେଖିବା ସମୟରେ ଆକୃତି ବଦଳରେ ସରଳ ବିନ୍ଦୁ ଦେଖାନ୍ତୁ</string>
     <string name="screenshot_secure_windows_title">ସୁରକ୍ଷିତ ଆପର ସ୍କ୍ରିନସଟ୍</string>
     <string name="screenshot_secure_windows_summary">ଆପଣଙ୍କ ନିଜ ସ୍କ୍ରିନସଟରେ ସେଗୁଡ଼ିକୁ ବ୍ଲକ କରୁଥିବା ଆପ ମଧ୍ୟ ଦେଖାଯାଏ। ରେକର୍ଡିଂ ଏବଂ ଅନ୍ୟ ଆପକୁ ତଥାପି କଳା ଦେଖାଯାଏ।</string>
+    <string name="screenshot_secure_windows_ask_title">ସେଭ କରିବା ପୂର୍ବରୁ ପଚାରନ୍ତୁ</string>
+    <string name="screenshot_secure_windows_ask_summary">ଆପଣ PIN, ପାଟର୍ନ କିମ୍ବା ପାସୱାର୍ଡ ଲେଖିବା ପରେ ହିଁ ସୁରକ୍ଷିତ ଆପର ସ୍କ୍ରିନସଟ ସେଭ ହୁଏ।</string>
     <string name="proximity_wake_title">ର୍ଆକ୍ସିଡେଂଟାଲ୍‍ ୱେକ୍‍-ଅପ୍‍ ପ୍ରତିରୋଧ କରନ୍ତୁ</string>
     <string name="touchscreen_hovering_title">ଟଚ୍‍ସ୍କ୍ରିନ୍‍ ହୋଭରିଂ</string>
     <string name="touchscreen_hovering_summary">ୱେବ୍‍ ବ୍ରାଉଜର୍‍, ରିମୋ‍ ଡେସ୍କଟପ୍ ଇତ୍ୟା୍ଦି‍ରେ ମାଉସ୍‍ ଭଳି ଆପଣଙ୍କୁ ସ୍କ୍ରିନ୍‍ରେ ହୋଭର୍‍ ପାଇଁ ଅନୁମତି ଦିଅ</string>

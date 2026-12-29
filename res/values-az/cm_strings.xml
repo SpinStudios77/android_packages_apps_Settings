@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">PIN daxil edilərkən fiqurlar əvəzinə sadə nöqtələr göstərilsin</string>
     <string name="screenshot_secure_windows_title">Qorunan tətbiqlərin ekran şəkilləri</string>
     <string name="screenshot_secure_windows_summary">Çəkdiyiniz ekran şəkilləri onları bloklayan tətbiqləri də göstərir. Videoyazılar və digər tətbiqlər yenə qara görür.</string>
+    <string name="screenshot_secure_windows_ask_title">Saxlamazdan əvvəl soruşun</string>
+    <string name="screenshot_secure_windows_ask_summary">Qorunan tətbiqin skrinşotu yalnız PIN, model və ya parolunuzu daxil etdikdən sonra saxlanılır.</string>
     <string name="proximity_wake_title">Təsadüfi oyanmaların qarşısını al</string>
     <string name="proximity_wake_summary">Ekranı oyandırmamışdan qabaq yaxınlıq sensorunu yoxlayın</string>
     <string name="touchscreen_hovering_title">Toxunuşlu ekranda toxunmadan hərəkət</string>

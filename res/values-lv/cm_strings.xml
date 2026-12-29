@@ -24,6 +24,8 @@
     <string name="unlock_pin_round_dots_summary">Ievadot PIN, figūru vietā rādīt vienkāršus punktus</string>
     <string name="screenshot_secure_windows_title">Aizsargātu lietotņu ekrānuzņēmumi</string>
     <string name="screenshot_secure_windows_summary">Jūsu ekrānuzņēmumos ir redzamas arī lietotnes, kas tos bloķē. Ieraksti un citas lietotnes joprojām redz melnu.</string>
+    <string name="screenshot_secure_windows_ask_title">Jautāt pirms saglabāšanas</string>
+    <string name="screenshot_secure_windows_ask_summary">Aizsargātas lietotnes ekrānuzņēmums tiek saglabāts tikai pēc PIN koda, kombinācijas vai paroles ievadīšanas.</string>
     <string name="proximity_wake_title">Novērsiet nejaušu pamodināšanu</string>
     <string name="wake_when_plugged_or_unplugged_title">Pamodināt, iespraužot vadu</string>
     <string name="wake_when_plugged_or_unplugged_summary">Pievienojot, vai atvienojot no barošanas avota, ieslēgt ekrānu</string>

@@ -52,6 +52,8 @@
     <string name="unlock_pin_round_dots_summary">Näytä PIN-koodia syötettäessä tavalliset pisteet kuvioiden sijaan</string>
     <string name="screenshot_secure_windows_title">Kuvakaappaukset suojatuista sovelluksista</string>
     <string name="screenshot_secure_windows_summary">Omissa kuvakaappauksissasi näkyvät myös sovellukset, jotka estävät ne. Tallenteet ja muut sovellukset näkevät edelleen mustaa.</string>
+    <string name="screenshot_secure_windows_ask_title">Kysy ennen tallentamista</string>
+    <string name="screenshot_secure_windows_ask_summary">Suojatun sovelluksen kuvakaappaus tallennetaan vasta, kun olet antanut PIN-koodin, kuvion tai salasanan.</string>
     <string name="proximity_wake_title">Estä herätys vahingossa</string>
     <string name="proximity_wake_summary">Tarkista lähesyysanturi ennen laitteen herättämistä</string>
     <string name="touchscreen_hovering_title">Kosketusnäytön leijunta</string>

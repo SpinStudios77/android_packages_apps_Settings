@@ -79,6 +79,8 @@
     <string name="unlock_pin_round_dots_summary">Eenvoudige stippen in plaats van vormen tonen bij het invoeren van de pincode</string>
     <string name="screenshot_secure_windows_title">Screenshots van beveiligde apps</string>
     <string name="screenshot_secure_windows_summary">Je eigen screenshots tonen ook apps die ze blokkeren. Opnamen en andere apps zien nog steeds zwart.</string>
+    <string name="screenshot_secure_windows_ask_title">Vragen vóór opslaan</string>
+    <string name="screenshot_secure_windows_ask_summary">Een screenshot van een beschermde app wordt pas opgeslagen nadat je je pincode, patroon of wachtwoord hebt ingevoerd.</string>
     <string name="proximity_wake_title">Per ongeluk ontwaken voorkomen</string>
     <string name="proximity_wake_summary">Nabijheidssensor gebruiken voorafgaand aan ontwaken van scherm</string>
     <string name="touchscreen_hovering_title">Zweven boven scherm</string>

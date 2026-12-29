@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">Mostra semplici punti al posto delle forme quando inserisci il PIN</string>
     <string name="screenshot_secure_windows_title">Screenshot di app protette</string>
     <string name="screenshot_secure_windows_summary">I tuoi screenshot mostrano anche le app che li bloccano. Le registrazioni e le altre app continuano a vedere nero.</string>
+    <string name="screenshot_secure_windows_ask_title">Chiedi prima di salvare</string>
+    <string name="screenshot_secure_windows_ask_summary">Lo screenshot di un’app protetta viene salvato solo dopo l’inserimento di PIN, sequenza o password.</string>
     <string name="proximity_wake_title">Previeni risvegli accidentali</string>
     <string name="proximity_wake_summary">Controlla il sensore di prossimità prima di accendere lo schermo</string>
     <string name="touchscreen_hovering_title">Touch a puntamento</string>

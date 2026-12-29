@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">Vis enkle prikkar i staden for figurar når PIN-koden blir skriven inn</string>
     <string name="screenshot_secure_windows_title">Skjermbilete av verna appar</string>
     <string name="screenshot_secure_windows_summary">Dine eigne skjermbilete viser også appar som blokkerer dei. Opptak og andre appar ser framleis svart.</string>
+    <string name="screenshot_secure_windows_ask_title">Spør før lagring</string>
+    <string name="screenshot_secure_windows_ask_summary">Eit skjermbilete av ein verna app blir først lagra når du har skrive inn PIN-koden, mønsteret eller passordet.</string>
     <string name="proximity_wake_title">Hindra utilsikta oppvaking</string>
     <string name="proximity_wake_summary">Sjekk avstandssensoren før skjermen vert slått på</string>
     <string name="touchscreen_hovering_title">Sveving over skjermen</string>

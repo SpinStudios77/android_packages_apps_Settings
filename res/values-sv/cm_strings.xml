@@ -46,6 +46,8 @@
     <string name="unlock_pin_round_dots_summary">Visa enkla prickar i stället för former när pinkoden anges</string>
     <string name="screenshot_secure_windows_title">Skärmbilder av skyddade appar</string>
     <string name="screenshot_secure_windows_summary">Dina egna skärmbilder visar även appar som blockerar dem. Inspelningar och andra appar ser fortfarande svart.</string>
+    <string name="screenshot_secure_windows_ask_title">Fråga före sparning</string>
+    <string name="screenshot_secure_windows_ask_summary">En skärmbild av en skyddad app sparas först när du har angett din pinkod, ditt mönster eller ditt lösenord.</string>
     <string name="proximity_wake_title">Förhindra oavsiktlig väckning</string>
     <string name="touchscreen_hovering_title">Tryckskärm-hovring</string>
     <string name="touchscreen_hovering_summary">Låter dig hovra över skärmen som en mus i webbläsare, fjärrskrivbord, etc</string>

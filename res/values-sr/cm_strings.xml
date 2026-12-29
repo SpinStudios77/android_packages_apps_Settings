@@ -37,6 +37,8 @@
     <string name="unlock_pin_round_dots_summary">Приказуј једноставне тачке уместо облика при уносу PIN-а</string>
     <string name="screenshot_secure_windows_title">Снимци екрана заштићених апликација</string>
     <string name="screenshot_secure_windows_summary">Ваши снимци екрана приказују и апликације које их блокирају. Видео снимци и друге апликације и даље виде црно.</string>
+    <string name="screenshot_secure_windows_ask_title">Питај пре чувања</string>
+    <string name="screenshot_secure_windows_ask_summary">Снимак екрана заштићене апликације чува се тек када унесете PIN, шаблон или лозинку.</string>
     <string name="proximity_wake_title">Спречи случајно буђење</string>
     <string name="proximity_wake_summary">Провери сензор близине пре буђења екрана</string>
     <string name="touchscreen_hovering_title">Задржавање прста</string>

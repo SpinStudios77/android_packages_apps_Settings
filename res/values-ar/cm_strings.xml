@@ -53,6 +53,8 @@
     <string name="unlock_pin_round_dots_summary">عرض نقاط بسيطة بدلاً من الأشكال عند إدخال رقم التعريف الشخصي</string>
     <string name="screenshot_secure_windows_title">لقطات شاشة للتطبيقات المحمية</string>
     <string name="screenshot_secure_windows_summary">تُظهر لقطات الشاشة التي تلتقطها بنفسك أيضًا التطبيقات التي تمنعها. وتبقى الشاشة سوداء في التسجيلات وللتطبيقات الأخرى.</string>
+    <string name="screenshot_secure_windows_ask_title">السؤال قبل الحفظ</string>
+    <string name="screenshot_secure_windows_ask_summary">لا تُحفظ لقطة شاشة لتطبيق محمي إلا بعد إدخال رقم التعريف الشخصي أو النقش أو كلمة المرور.</string>
     <string name="proximity_wake_title">منع الاستيقاظ العشوائي</string>
     <string name="proximity_wake_summary">التحقق من مستشعر القرب قبل إيقاظ الشاشة</string>
     <string name="touchscreen_hovering_title">المرور فوق الشاشة اللمسية</string>

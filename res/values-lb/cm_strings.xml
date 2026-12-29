@@ -28,6 +28,8 @@
     <string name="unlock_pin_round_dots_summary">Einfach Punkten amplaz vu Formen weisen, wann de PIN aginn gëtt</string>
     <string name="screenshot_secure_windows_title">Screenshots vu geschützten Appen</string>
     <string name="screenshot_secure_windows_summary">Deng eege Screenshots weisen och Appen, déi se blockéieren. Opnamen an aner Appe gesinn ëmmer nach schwaarz.</string>
+    <string name="screenshot_secure_windows_ask_title">Virum Späichere froen</string>
+    <string name="screenshot_secure_windows_ask_summary">E Screenshot vun enger geschützter App gëtt eréischt gespäichert, wann s du deng PIN, däi Muster oder däi Passwuert aginn hues.</string>
     <string name="proximity_wake_title">Onbeofsiichtegt waakreg maache verhënneren</string>
     <string name="touchscreen_hovering_title">Iwwerschwiewe vum Touchscreen</string>
     <string name="touchscreen_hovering_summary">Erméiglecht et, mam Fanger iwwer dem Schierm ze schwieren an den Zeiger wéi mat enger Maus ze beweegen</string>

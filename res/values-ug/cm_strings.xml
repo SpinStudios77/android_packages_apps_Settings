@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">PIN كىرگۈزگەندە شەكىل ئورنىغا ئاددىي چېكىت كۆرسىتىدۇ</string>
     <string name="screenshot_secure_windows_title">قوغدالغان ئەپلەرنىڭ ئېكران كەسمىسى</string>
     <string name="screenshot_secure_windows_summary">ئۆزىڭىز ئالغان ئېكران كەسمىسىدە ئۇنى توسىدىغان ئەپلەرمۇ كۆرۈنىدۇ. خاتىرىلەش ۋە باشقا ئەپلەرگە يەنىلا قارا كۆرۈنىدۇ.</string>
+    <string name="screenshot_secure_windows_ask_title">ساقلاشتىن بۇرۇن سورا</string>
+    <string name="screenshot_secure_windows_ask_summary">قوغدالغان ئەپنىڭ ئېكران كەسمىسى پەقەت PIN، ئەندىزە ياكى پارولنى كىرگۈزگەندىن كېيىنلا ساقلىنىدۇ.</string>
     <string name="proximity_wake_title">تاسادىپىي ئويغىتىشنىڭ ئالدىنى ئېلىش</string>
     <string name="proximity_wake_summary">ئېكراننىڭ ئويغىتىشتىن ئىلگىرى ئارىلىق سەزگۈچنى تەكشۈرىدۇ</string>
     <string name="touchscreen_hovering_title">لەيلىتىش مەشغۇلاتى</string>

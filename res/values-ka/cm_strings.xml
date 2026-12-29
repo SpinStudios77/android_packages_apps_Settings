@@ -81,6 +81,8 @@
     <string name="unlock_pin_round_dots_summary">PIN-კოდის შეყვანისას ფიგურების ნაცვლად უბრალო წერტილების ჩვენება</string>
     <string name="screenshot_secure_windows_title">დაცული აპების ეკრანის ანაბეჭდები</string>
     <string name="screenshot_secure_windows_summary">თქვენი ანაბეჭდები იმ აპებსაც აჩვენებს, რომლებიც მათ ბლოკავს. ჩანაწერები და სხვა აპები კვლავ შავს ხედავს.</string>
+    <string name="screenshot_secure_windows_ask_title">შენახვამდე კითხვა</string>
+    <string name="screenshot_secure_windows_ask_summary">დაცული აპის ეკრანის ანაბეჭდი შეინახება მხოლოდ PIN-კოდის, ნიმუშის ან პაროლის შეყვანის შემდეგ.</string>
     <string name="proximity_wake_title">შემთხვევით გამოღვიძების არიდება</string>
     <string name="proximity_wake_summary">სიახლოვის აღმქმელის შემოწმება, ეკრანის გამოღვიძებამდე</string>
     <string name="touchscreen_hovering_title">ეკრანზე შეხებით გადაფარვა</string>
