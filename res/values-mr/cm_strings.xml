@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">पॉवर स्त्रोत कनेक्ट किंवा डिस्कनेक्ट करताना हा स्क्रीन चालू करा</string>
     <string name="three_finger_screenshot_title">तीन बोटांनी स्क्रीनशॉट</string>
     <string name="three_finger_screenshot_summary">स्क्रीनशॉट घेण्यासाठी तीन बोटांनी खाली स्वाइप करा</string>
+    <string name="performance_level_title">परफॉर्मन्स</string>
+    <string name="performance_level_0">सर्वात जास्त बॅटरी लाइफ, लक्षणीयरीत्या धीमे</string>
+    <string name="performance_level_1">बॅटरी वाचवते, थोडे धीमे</string>
+    <string name="performance_level_2">संतुलित</string>
+    <string name="performance_level_3">अधिक सुरळीत, जास्त बॅटरी वापरते</string>
+    <string name="performance_level_4">सर्वात जलद, सर्वात जास्त बॅटरी वापरते</string>
+    <string name="performance_level_battery_saver">%1$s सुरू असताना सर्वात खालची पायरी वापरली जाते</string>
 </resources>

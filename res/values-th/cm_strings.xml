@@ -55,4 +55,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">เปิดหน้าจอเมื่อเชื่อมต่อหรือตัดการเชื่อมต่อกับแหล่งจ่ายไฟ</string>
     <string name="three_finger_screenshot_title">ภาพหน้าจอด้วยสามนิ้ว</string>
     <string name="three_finger_screenshot_summary">ปัดลงด้วยสามนิ้วเพื่อถ่ายภาพหน้าจอ</string>
+    <string name="performance_level_title">ประสิทธิภาพ</string>
+    <string name="performance_level_0">ใช้แบตเตอรี่ได้นานที่สุด ช้าลงอย่างเห็นได้ชัด</string>
+    <string name="performance_level_1">ประหยัดแบตเตอรี่ ช้าลงเล็กน้อย</string>
+    <string name="performance_level_2">สมดุล</string>
+    <string name="performance_level_3">ลื่นไหลขึ้น ใช้แบตเตอรี่มากขึ้น</string>
+    <string name="performance_level_4">เร็วที่สุด ใช้แบตเตอรี่มากที่สุด</string>
+    <string name="performance_level_battery_saver">ขณะที่เปิด%1$s จะใช้ระดับต่ำสุด</string>
 </resources>

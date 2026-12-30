@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">De Schierm uschalte wann eng Stroumquell ugeschloss oder getrennt gëtt</string>
     <string name="three_finger_screenshot_title">Screenshot mat dräi Fanger</string>
     <string name="three_finger_screenshot_summary">Mat dräi Fanger erof wëschen, fir e Screenshot ze maachen</string>
+    <string name="performance_level_title">Leeschtung</string>
+    <string name="performance_level_0">Längst Batterielafzäit, däitlech méi lues</string>
+    <string name="performance_level_1">Spuert Batterie, e bësse méi lues</string>
+    <string name="performance_level_2">Ausgeglach</string>
+    <string name="performance_level_3">Méi flësseg, brauch méi Batterie</string>
+    <string name="performance_level_4">Am séiersten, brauch am meeschte Batterie</string>
+    <string name="performance_level_battery_saver">Soulaang %1$s un ass, gëtt déi niddregst Stuf benotzt</string>
 </resources>

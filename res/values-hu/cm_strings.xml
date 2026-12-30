@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Képernyőkép három ujjal</string>
     <string name="three_finger_screenshot_summary">Csúsztasson lefelé három ujjal képernyőkép készítéséhez</string>
+    <string name="performance_level_title">Teljesítmény</string>
+    <string name="performance_level_0">Leghosszabb üzemidő, érezhetően lassabb</string>
+    <string name="performance_level_1">Kíméli az akkumulátort, kissé lassabb</string>
+    <string name="performance_level_2">Kiegyensúlyozott</string>
+    <string name="performance_level_3">Folyamatosabb, több energiát használ</string>
+    <string name="performance_level_4">Leggyorsabb, a legtöbb energiát használja</string>
+    <string name="performance_level_battery_saver">Amíg az %1$s be van kapcsolva, a legalacsonyabb fokozat érvényes</string>
 </resources>

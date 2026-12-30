@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">ଏକ ପାୱାର୍‍ ଉତ୍ସ ସଂଯୋଗ ବା ବିଛିନ୍ନ କରିବା ସମୟରେ ସ୍କ୍ରିନ୍‍ ଅନ୍‍ କରନ୍ତୁ</string>
     <string name="three_finger_screenshot_title">ତିନି ଆଙ୍ଗୁଠି ସ୍କ୍ରିନସଟ୍</string>
     <string name="three_finger_screenshot_summary">ସ୍କ୍ରିନସଟ୍ ନେବା ପାଇଁ ତିନି ଆଙ୍ଗୁଠିରେ ତଳକୁ ସ୍ୱାଇପ୍ କରନ୍ତୁ</string>
+    <string name="performance_level_title">କାର୍ଯ୍ୟଦକ୍ଷତା</string>
+    <string name="performance_level_0">ସବୁଠାରୁ ଅଧିକ ବେଟେରୀ ଲାଇଫ, ଲକ୍ଷଣୀୟ ଭାବେ ଧୀର</string>
+    <string name="performance_level_1">ବେଟେରୀ ସେଭ କରେ, ସାମାନ୍ୟ ଧୀର</string>
+    <string name="performance_level_2">ସନ୍ତୁଳିତ</string>
+    <string name="performance_level_3">ଅଧିକ ସୁଗମ, ଅଧିକ ବେଟେରୀ ବ୍ୟବହାର କରେ</string>
+    <string name="performance_level_4">ସବୁଠାରୁ ଦ୍ରୁତ, ସବୁଠାରୁ ଅଧିକ ବେଟେରୀ ବ୍ୟବହାର କରେ</string>
+    <string name="performance_level_battery_saver">%1$s ଚାଲୁ ଥିବା ବେଳେ ସବୁଠାରୁ ନିମ୍ନ ସ୍ତର ବ୍ୟବହାର ହୁଏ</string>
 </resources>

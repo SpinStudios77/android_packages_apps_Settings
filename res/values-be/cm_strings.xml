@@ -40,4 +40,11 @@
     <string name="screenshot_secure_windows_summary">На вашых здымках экрана відаць і праграмы, якія іх блакіруюць. Запісы экрана і іншыя праграмы па-ранейшаму бачаць чорны экран.</string>
     <string name="screenshot_secure_windows_ask_title">Пытацца перад захаваннем</string>
     <string name="screenshot_secure_windows_ask_summary">Здымак экрана абароненай праграмы захоўваецца толькі пасля ўводу PIN-кода, узору разблакіроўкі або пароля.</string>
+    <string name="performance_level_title">Прадукцыйнасць</string>
+    <string name="performance_level_0">Найдаўжэйшая праца ад акумулятара, прыкметна павольней</string>
+    <string name="performance_level_1">Эканоміць зарад, крыху павольней</string>
+    <string name="performance_level_2">Збалансавана</string>
+    <string name="performance_level_3">Больш плаўна, расходуе больш зараду</string>
+    <string name="performance_level_4">Найхутчэй, расходуе найбольш зараду</string>
+    <string name="performance_level_battery_saver">Калі ўключаны %1$s, выкарыстоўваецца самы нізкі ўзровень</string>
 </resources>

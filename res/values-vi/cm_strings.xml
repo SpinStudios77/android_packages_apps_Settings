@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Chụp màn hình bằng ba ngón tay</string>
     <string name="three_finger_screenshot_summary">Vuốt xuống bằng ba ngón tay để chụp ảnh màn hình</string>
+    <string name="performance_level_title">Hiệu suất</string>
+    <string name="performance_level_0">Thời lượng pin lâu nhất, chậm hơn rõ rệt</string>
+    <string name="performance_level_1">Tiết kiệm pin, chậm hơn một chút</string>
+    <string name="performance_level_2">Cân bằng</string>
+    <string name="performance_level_3">Mượt hơn, tốn nhiều pin hơn</string>
+    <string name="performance_level_4">Nhanh nhất, tốn nhiều pin nhất</string>
+    <string name="performance_level_battery_saver">Khi %1$s đang bật, mức thấp nhất sẽ được dùng</string>
 </resources>

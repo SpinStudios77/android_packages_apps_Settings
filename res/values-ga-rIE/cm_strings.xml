@@ -113,4 +113,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Gabháil scáileáin le trí mhéar</string>
     <string name="three_finger_screenshot_summary">Svaidhpeáil síos le trí mhéar chun gabháil scáileáin a dhéanamh</string>
+    <string name="performance_level_title">Feidhmíocht</string>
+    <string name="performance_level_0">An saolré ceallraí is faide, níos moille go suntasach</string>
+    <string name="performance_level_1">Sábhálann ceallra, beagán níos moille</string>
+    <string name="performance_level_2">Cothromaithe</string>
+    <string name="performance_level_3">Níos réidhe, úsáideann níos mó ceallra</string>
+    <string name="performance_level_4">Is tapúla, úsáideann an méid is mó ceallra</string>
+    <string name="performance_level_battery_saver">Nuair atá %1$s ar siúl, úsáidtear an chéim is ísle</string>
 </resources>

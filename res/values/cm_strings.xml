@@ -197,4 +197,13 @@
     <!-- Gestures: three-finger swipe screenshot -->
     <string name="three_finger_screenshot_title">Three-finger screenshot</string>
     <string name="three_finger_screenshot_summary">Swipe down with three fingers to take a screenshot</string>
+
+    <!-- Battery: performance slider -->
+    <string name="performance_level_title">Performance</string>
+    <string name="performance_level_0">Longest battery life, noticeably slower</string>
+    <string name="performance_level_1">Saves battery, slightly slower</string>
+    <string name="performance_level_2">Balanced</string>
+    <string name="performance_level_3">Smoother, uses more battery</string>
+    <string name="performance_level_4">Fastest, uses the most battery</string>
+    <string name="performance_level_battery_saver">While %1$s is on, the lowest step is used</string>
 </resources>

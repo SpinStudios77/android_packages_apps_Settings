@@ -108,4 +108,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Pamje ekrani me tre gishta</string>
     <string name="three_finger_screenshot_summary">Rrëshqit poshtë me tre gishta për të bërë një pamje ekrani</string>
+    <string name="performance_level_title">Performanca</string>
+    <string name="performance_level_0">Jetëgjatësia më e madhe e baterisë, dukshëm më ngadalë</string>
+    <string name="performance_level_1">Kursen baterinë, pak më ngadalë</string>
+    <string name="performance_level_2">E balancuar</string>
+    <string name="performance_level_3">Më rrjedhshëm, përdor më shumë bateri</string>
+    <string name="performance_level_4">Më e shpejta, përdor më shumë bateri se të tjerat</string>
+    <string name="performance_level_battery_saver">Kur %1$s është aktiv, përdoret niveli më i ulët</string>
 </resources>

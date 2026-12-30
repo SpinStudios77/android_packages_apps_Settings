@@ -52,4 +52,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Encender la pantalla al conectar o desconectar el cargador</string>
     <string name="three_finger_screenshot_title">Captura de pantalla con tres dedos</string>
     <string name="three_finger_screenshot_summary">Desliza hacia abajo con tres dedos para tomar una captura de pantalla</string>
+    <string name="performance_level_title">Rendimiento</string>
+    <string name="performance_level_0">Mayor duración de la batería, notablemente más lento</string>
+    <string name="performance_level_1">Ahorra batería, un poco más lento</string>
+    <string name="performance_level_2">Equilibrado</string>
+    <string name="performance_level_3">Más fluido, usa más batería</string>
+    <string name="performance_level_4">El más rápido, usa la mayor cantidad de batería</string>
+    <string name="performance_level_battery_saver">Mientras %1$s está activado, se usa el nivel más bajo</string>
 </resources>

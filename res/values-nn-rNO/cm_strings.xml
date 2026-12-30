@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d %%)</string>
     <string name="three_finger_screenshot_title">Skjermbilete med tre fingrar</string>
     <string name="three_finger_screenshot_summary">Sveip ned med tre fingrar for å ta eit skjermbilete</string>
+    <string name="performance_level_title">Yting</string>
+    <string name="performance_level_0">Lengst batteritid, merkbart tregare</string>
+    <string name="performance_level_1">Sparer batteri, litt tregare</string>
+    <string name="performance_level_2">Balansert</string>
+    <string name="performance_level_3">Jamnare, brukar meir batteri</string>
+    <string name="performance_level_4">Raskast, brukar mest batteri</string>
+    <string name="performance_level_battery_saver">Når %1$s er på, blir det lågaste trinnet brukt</string>
 </resources>

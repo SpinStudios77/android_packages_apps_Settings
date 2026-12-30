@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">విద్యుత్ ఆధారాన్ని అనుసంధానం చేసేటప్పుడు లేదా తొలిగించేటప్పుడు స్క్రీనును ఆన్ చేయండి</string>
     <string name="three_finger_screenshot_title">మూడు వేళ్ల స్క్రీన్‌షాట్</string>
     <string name="three_finger_screenshot_summary">స్క్రీన్‌షాట్ తీయడానికి మూడు వేళ్లతో కిందికి స్వైప్ చేయండి</string>
+    <string name="performance_level_title">పనితీరు</string>
+    <string name="performance_level_0">అత్యధిక బ్యాటరీ లైఫ్, గమనించదగినంత నెమ్మది</string>
+    <string name="performance_level_1">బ్యాటరీని ఆదా చేస్తుంది, కొద్దిగా నెమ్మది</string>
+    <string name="performance_level_2">సమతుల్యం</string>
+    <string name="performance_level_3">మరింత సాఫీగా, ఎక్కువ బ్యాటరీని ఉపయోగిస్తుంది</string>
+    <string name="performance_level_4">అత్యంత వేగం, అత్యధిక బ్యాటరీని ఉపయోగిస్తుంది</string>
+    <string name="performance_level_battery_saver">%1$s ఆన్‌లో ఉన్నప్పుడు, అత్యల్ప దశ ఉపయోగించబడుతుంది</string>
 </resources>

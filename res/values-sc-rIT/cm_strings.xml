@@ -99,4 +99,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Cattura de ischermu cun tres pòddighes</string>
     <string name="three_finger_screenshot_summary">Iscurre a bàsciu cun tres pòddighes pro fàghere una cattura de ischermu</string>
+    <string name="performance_level_title">Prestatziones</string>
+    <string name="performance_level_0">Sa durada prus longa de sa bateria, prus a bellu in manera crara</string>
+    <string name="performance_level_1">Sparàgnat bateria, unu pagu prus a bellu</string>
+    <string name="performance_level_2">Echilibradu</string>
+    <string name="performance_level_3">Prus fluidu, impreat prus bateria</string>
+    <string name="performance_level_4">Su prus lestru, impreat prus bateria de totus</string>
+    <string name="performance_level_battery_saver">Cando %1$s est ativu, s\'impreat su livellu prus bassu</string>
 </resources>

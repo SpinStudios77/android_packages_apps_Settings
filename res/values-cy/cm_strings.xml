@@ -98,4 +98,11 @@
     <string name="battery_design_capacity">Capasiti dylunio</string>
     <string name="three_finger_screenshot_title">Sgrinlun tri bys</string>
     <string name="three_finger_screenshot_summary">Llusgwch i lawr gyda thri bys i dynnu sgrinlun</string>
+    <string name="performance_level_title">Perfformiad</string>
+    <string name="performance_level_0">Bywyd batri hiraf, yn amlwg yn arafach</string>
+    <string name="performance_level_1">Yn arbed batri, ychydig yn arafach</string>
+    <string name="performance_level_2">Cytbwys</string>
+    <string name="performance_level_3">Llyfnach, yn defnyddio mwy o fatri</string>
+    <string name="performance_level_4">Cyflymaf, yn defnyddio\'r mwyaf o fatri</string>
+    <string name="performance_level_battery_saver">Tra bo %1$s ymlaen, defnyddir y cam isaf</string>
 </resources>

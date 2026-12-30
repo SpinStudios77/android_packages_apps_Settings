@@ -63,4 +63,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">تشغيل الشاشة عند الاتصال أو قطع الاتصال بمصدر الطاقة</string>
     <string name="three_finger_screenshot_title">لقطة شاشة بثلاثة أصابع</string>
     <string name="three_finger_screenshot_summary">مرِّر لأسفل بثلاثة أصابع لالتقاط لقطة شاشة</string>
+    <string name="performance_level_title">الأداء</string>
+    <string name="performance_level_0">أطول عمر للبطارية، أبطأ بشكل ملحوظ</string>
+    <string name="performance_level_1">يوفّر البطارية، أبطأ قليلاً</string>
+    <string name="performance_level_2">متوازن</string>
+    <string name="performance_level_3">أكثر سلاسة، يستهلك بطارية أكثر</string>
+    <string name="performance_level_4">الأسرع، يستهلك أكبر قدر من البطارية</string>
+    <string name="performance_level_battery_saver">أثناء تفعيل \"%1$s\"، يتم استخدام أدنى مستوى</string>
 </resources>

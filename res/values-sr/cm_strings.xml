@@ -47,4 +47,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Укључује екран при повезивању или прекиду везе са извором напајања.</string>
     <string name="three_finger_screenshot_title">Снимак екрана са три прста</string>
     <string name="three_finger_screenshot_summary">Превуците надоле са три прста да бисте направили снимак екрана</string>
+    <string name="performance_level_title">Перформансе</string>
+    <string name="performance_level_0">Најдуже трајање батерије, приметно спорије</string>
+    <string name="performance_level_1">Штеди батерију, мало спорије</string>
+    <string name="performance_level_2">Уравнотежено</string>
+    <string name="performance_level_3">Глаткије, троши више батерије</string>
+    <string name="performance_level_4">Најбрже, троши највише батерије</string>
+    <string name="performance_level_battery_saver">Док је укључена %1$s, користи се најнижи степен</string>
 </resources>

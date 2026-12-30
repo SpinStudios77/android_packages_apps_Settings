@@ -40,4 +40,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Skakel die skerm aan met die koppeling of ontkoppeling van \'n kragbron</string>
     <string name="three_finger_screenshot_title">Drievinger-skermkiekie</string>
     <string name="three_finger_screenshot_summary">Swiep af met drie vingers om \'n skermkiekie te neem</string>
+    <string name="performance_level_title">Werkverrigting</string>
+    <string name="performance_level_0">Langste batterylewe, merkbaar stadiger</string>
+    <string name="performance_level_1">Spaar battery, effens stadiger</string>
+    <string name="performance_level_2">Gebalanseer</string>
+    <string name="performance_level_3">Gladder, gebruik meer battery</string>
+    <string name="performance_level_4">Vinnigste, gebruik die meeste battery</string>
+    <string name="performance_level_battery_saver">Terwyl %1$s aan is, word die laagste stap gebruik</string>
 </resources>

@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d میلی ئەمپێر کاتژمێر (mAh) (%2$d%%)</string>
     <string name="three_finger_screenshot_title">وێنەگرتنی شاشە بە سێ پەنجە</string>
     <string name="three_finger_screenshot_summary">بە سێ پەنجە بۆ خوارەوە ڕابکێشە بۆ گرتنی وێنەی شاشە</string>
+    <string name="performance_level_title">کارایی</string>
+    <string name="performance_level_0">درێژترین تەمەنی پاتری، بە ڕوونی خاوتر</string>
+    <string name="performance_level_1">پاتری دەپارێزێت، کەمێک خاوتر</string>
+    <string name="performance_level_2">هاوسەنگ</string>
+    <string name="performance_level_3">ڕەوانتر، پاتری زیاتر بەکاردەهێنێت</string>
+    <string name="performance_level_4">خێراترین، زۆرترین پاتری بەکاردەهێنێت</string>
+    <string name="performance_level_battery_saver">کاتێک %1$s کارا بێت، نزمترین پلە بەکاردێت</string>
 </resources>

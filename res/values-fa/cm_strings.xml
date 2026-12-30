@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d میلی آمپر (%2$d%%)</string>
     <string name="three_finger_screenshot_title">اسکرین‌شات با سه انگشت</string>
     <string name="three_finger_screenshot_summary">برای گرفتن اسکرین‌شات، با سه انگشت به پایین بکشید</string>
+    <string name="performance_level_title">عملکرد</string>
+    <string name="performance_level_0">بیشترین عمر باتری، به‌طور محسوس کندتر</string>
+    <string name="performance_level_1">باتری را ذخیره می‌کند، کمی کندتر</string>
+    <string name="performance_level_2">متعادل</string>
+    <string name="performance_level_3">روان‌تر، باتری بیشتری مصرف می‌کند</string>
+    <string name="performance_level_4">سریع‌ترین، بیشترین مصرف باتری</string>
+    <string name="performance_level_battery_saver">وقتی «%1$s» روشن است، پایین‌ترین سطح استفاده می‌شود</string>
 </resources>

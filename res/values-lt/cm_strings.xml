@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Įjungti ekraną, kai prijungiamas ar atjungiamas maitinimo šaltinis</string>
     <string name="three_finger_screenshot_title">Ekrano kopija trimis pirštais</string>
     <string name="three_finger_screenshot_summary">Perbraukite žemyn trimis pirštais, kad padarytumėte ekrano kopiją</string>
+    <string name="performance_level_title">Našumas</string>
+    <string name="performance_level_0">Ilgiausias akumuliatoriaus veikimas, pastebimai lėčiau</string>
+    <string name="performance_level_1">Taupo akumuliatorių, šiek tiek lėčiau</string>
+    <string name="performance_level_2">Subalansuota</string>
+    <string name="performance_level_3">Sklandžiau, naudoja daugiau energijos</string>
+    <string name="performance_level_4">Greičiausia, naudoja daugiausia energijos</string>
+    <string name="performance_level_battery_saver">Kol įjungta „%1$s“, naudojama žemiausia pakopa</string>
 </resources>

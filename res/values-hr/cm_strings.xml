@@ -48,4 +48,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Uključite zaslon prilikom spajanja ili odspajanja izvora napajanja</string>
     <string name="three_finger_screenshot_title">Snimka zaslona s tri prsta</string>
     <string name="three_finger_screenshot_summary">Prijeđite prema dolje s tri prsta za snimku zaslona</string>
+    <string name="performance_level_title">Performanse</string>
+    <string name="performance_level_0">Najdulje trajanje baterije, osjetno sporije</string>
+    <string name="performance_level_1">Štedi bateriju, malo sporije</string>
+    <string name="performance_level_2">Uravnoteženo</string>
+    <string name="performance_level_3">Glađe, troši više baterije</string>
+    <string name="performance_level_4">Najbrže, troši najviše baterije</string>
+    <string name="performance_level_battery_saver">Dok je uključena %1$s, koristi se najniži stupanj</string>
 </resources>

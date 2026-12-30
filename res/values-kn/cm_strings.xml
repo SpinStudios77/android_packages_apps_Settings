@@ -45,4 +45,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">ವಿದ್ಯುತ್ ಮೂಲವನ್ನು ಸಂಪರ್ಕಿಸಿದಾಗ ಅಥವಾ ಅಸಂಪರ್ಕಿಸಿದಾಗ ಪರದೆಯನ್ನು ಆನ್ ಮಾಡು</string>
     <string name="three_finger_screenshot_title">ಮೂರು ಬೆರಳುಗಳ ಸ್ಕ್ರೀನ್‌ಶಾಟ್</string>
     <string name="three_finger_screenshot_summary">ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ತೆಗೆದುಕೊಳ್ಳಲು ಮೂರು ಬೆರಳುಗಳಿಂದ ಕೆಳಗೆ ಸ್ವೈಪ್ ಮಾಡಿ</string>
+    <string name="performance_level_title">ಕಾರ್ಯಕ್ಷಮತೆ</string>
+    <string name="performance_level_0">ಅತಿ ಹೆಚ್ಚು ಬ್ಯಾಟರಿ ಬಾಳಿಕೆ, ಗಮನಾರ್ಹವಾಗಿ ನಿಧಾನ</string>
+    <string name="performance_level_1">ಬ್ಯಾಟರಿ ಉಳಿಸುತ್ತದೆ, ಸ್ವಲ್ಪ ನಿಧಾನ</string>
+    <string name="performance_level_2">ಸಮತೋಲಿತ</string>
+    <string name="performance_level_3">ಹೆಚ್ಚು ಸುಗಮ, ಹೆಚ್ಚು ಬ್ಯಾಟರಿ ಬಳಸುತ್ತದೆ</string>
+    <string name="performance_level_4">ಅತಿ ವೇಗ, ಅತಿ ಹೆಚ್ಚು ಬ್ಯಾಟರಿ ಬಳಸುತ್ತದೆ</string>
+    <string name="performance_level_battery_saver">%1$s ಆನ್ ಆಗಿರುವಾಗ, ಅತ್ಯಂತ ಕೆಳಗಿನ ಹಂತವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ</string>
 </resources>

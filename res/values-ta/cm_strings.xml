@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">மூன்று விரல் ஸ்கிரீன்ஷாட்</string>
     <string name="three_finger_screenshot_summary">ஸ்கிரீன்ஷாட் எடுக்க மூன்று விரல்களால் கீழே ஸ்வைப் செய்யவும்</string>
+    <string name="performance_level_title">செயல்திறன்</string>
+    <string name="performance_level_0">மிக நீண்ட பேட்டரி ஆயுள், குறிப்பிடத்தக்க அளவு மெதுவானது</string>
+    <string name="performance_level_1">பேட்டரியைச் சேமிக்கும், சற்று மெதுவானது</string>
+    <string name="performance_level_2">சமநிலை</string>
+    <string name="performance_level_3">மேலும் மென்மையானது, அதிக பேட்டரியைப் பயன்படுத்தும்</string>
+    <string name="performance_level_4">மிக வேகமானது, மிக அதிக பேட்டரியைப் பயன்படுத்தும்</string>
+    <string name="performance_level_battery_saver">%1$s இயக்கத்தில் இருக்கும்போது, மிகக் குறைந்த நிலை பயன்படுத்தப்படும்</string>
 </resources>

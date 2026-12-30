@@ -62,4 +62,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Käynnistä näyttö kun virtalähde liitetään tai irrotetaan</string>
     <string name="three_finger_screenshot_title">Kuvakaappaus kolmella sormella</string>
     <string name="three_finger_screenshot_summary">Ota kuvakaappaus pyyhkäisemällä alas kolmella sormella</string>
+    <string name="performance_level_title">Suorituskyky</string>
+    <string name="performance_level_0">Pisin akunkesto, selvästi hitaampi</string>
+    <string name="performance_level_1">Säästää akkua, hieman hitaampi</string>
+    <string name="performance_level_2">Tasapainoinen</string>
+    <string name="performance_level_3">Sulavampi, kuluttaa enemmän akkua</string>
+    <string name="performance_level_4">Nopein, kuluttaa eniten akkua</string>
+    <string name="performance_level_battery_saver">Kun %1$s on päällä, käytetään alinta tasoa</string>
 </resources>

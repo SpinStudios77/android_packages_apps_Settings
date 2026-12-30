@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Posnetek zaslona s tremi prsti</string>
     <string name="three_finger_screenshot_summary">Povlecite navzdol s tremi prsti, da naredite posnetek zaslona</string>
+    <string name="performance_level_title">Zmogljivost</string>
+    <string name="performance_level_0">Najdaljša življenjska doba baterije, opazno počasneje</string>
+    <string name="performance_level_1">Varčuje z baterijo, nekoliko počasneje</string>
+    <string name="performance_level_2">Uravnoteženo</string>
+    <string name="performance_level_3">Bolj tekoče, porabi več baterije</string>
+    <string name="performance_level_4">Najhitreje, porabi največ baterije</string>
+    <string name="performance_level_battery_saver">Ko je vklopljeno %1$s, se uporablja najnižja stopnja</string>
 </resources>

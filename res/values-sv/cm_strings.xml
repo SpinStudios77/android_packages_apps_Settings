@@ -56,4 +56,11 @@
     <string name="assisted_gps_summary">Ladda ner satellitdata från internet som avsevärt kan förbättra GPS:ens startprestanda. För nödsamtal är assisterad GPS alltid tillåten.</string>
     <string name="three_finger_screenshot_title">Skärmbild med tre fingrar</string>
     <string name="three_finger_screenshot_summary">Svep nedåt med tre fingrar för att ta en skärmbild</string>
+    <string name="performance_level_title">Prestanda</string>
+    <string name="performance_level_0">Längst batteritid, märkbart långsammare</string>
+    <string name="performance_level_1">Sparar batteri, lite långsammare</string>
+    <string name="performance_level_2">Balanserad</string>
+    <string name="performance_level_3">Smidigare, använder mer batteri</string>
+    <string name="performance_level_4">Snabbast, använder mest batteri</string>
+    <string name="performance_level_battery_saver">När %1$s är på används det lägsta steget</string>
 </resources>

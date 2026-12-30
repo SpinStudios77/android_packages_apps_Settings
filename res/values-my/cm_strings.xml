@@ -24,4 +24,11 @@
     <string name="screenshot_secure_windows_summary">သင်ကိုယ်တိုင်ရိုက်သော ဖန်သားပြင်ဓာတ်ပုံများတွင် ၎င်းတို့ကို ပိတ်ထားသည့် အက်ပ်များကိုလည်း မြင်ရမည်။ ရိုက်ကူးမှုများနှင့် အခြားအက်ပ်များသည် အမည်းရောင်သာ မြင်ရဆဲဖြစ်သည်။</string>
     <string name="screenshot_secure_windows_ask_title">မသိမ်းမီ မေးရန်</string>
     <string name="screenshot_secure_windows_ask_summary">ကာကွယ်ထားသော အက်ပ်၏ ဖန်သားပြင်ဓာတ်ပုံကို သင်၏ ပင်နံပါတ်၊ ပုံစံ သို့မဟုတ် စကားဝှက် ထည့်ပြီးမှသာ သိမ်းပါသည်။</string>
+    <string name="performance_level_title">စွမ်းဆောင်ရည်</string>
+    <string name="performance_level_0">ဘက်ထရီ အကြာဆုံးခံသည်၊ သိသိသာသာ ပိုနှေးသည်</string>
+    <string name="performance_level_1">ဘက်ထရီ ချွေတာသည်၊ အနည်းငယ် ပိုနှေးသည်</string>
+    <string name="performance_level_2">မျှတသည်</string>
+    <string name="performance_level_3">ပိုချောမွေ့သည်၊ ဘက်ထရီ ပိုသုံးသည်</string>
+    <string name="performance_level_4">အမြန်ဆုံး၊ ဘက်ထရီ အများဆုံးသုံးသည်</string>
+    <string name="performance_level_battery_saver">%1$s ဖွင့်ထားစဉ် အနိမ့်ဆုံးအဆင့်ကို သုံးသည်</string>
 </resources>

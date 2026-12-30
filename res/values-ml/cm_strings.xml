@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">ഒരു ഊര്‍ജ്ജ സ്രോതസ്സില്‍ ബന്ധിപ്പിക്കുമ്പോള്‍ അല്ലെങ്കില്‍ വിച്ഛേദിക്കുമ്പോൾ സ്ക്രീന്‍ ഓണ്‍ ചെയ്യുക</string>
     <string name="three_finger_screenshot_title">മൂന്ന് വിരൽ സ്ക്രീൻഷോട്ട്</string>
     <string name="three_finger_screenshot_summary">സ്ക്രീൻഷോട്ട് എടുക്കാൻ മൂന്ന് വിരലുകൾ കൊണ്ട് താഴേക്ക് സ്വൈപ്പ് ചെയ്യുക</string>
+    <string name="performance_level_title">പ്രകടനം</string>
+    <string name="performance_level_0">ഏറ്റവും കൂടുതൽ ബാറ്ററി ലൈഫ്, ശ്രദ്ധേയമായി വേഗത കുറവ്</string>
+    <string name="performance_level_1">ബാറ്ററി ലാഭിക്കുന്നു, അല്പം വേഗത കുറവ്</string>
+    <string name="performance_level_2">സന്തുലിതം</string>
+    <string name="performance_level_3">കൂടുതൽ സുഗമം, കൂടുതൽ ബാറ്ററി ഉപയോഗിക്കുന്നു</string>
+    <string name="performance_level_4">ഏറ്റവും വേഗത, ഏറ്റവും കൂടുതൽ ബാറ്ററി ഉപയോഗിക്കുന്നു</string>
+    <string name="performance_level_battery_saver">%1$s ഓണായിരിക്കുമ്പോൾ ഏറ്റവും താഴ്ന്ന ഘട്ടം ഉപയോഗിക്കുന്നു</string>
 </resources>

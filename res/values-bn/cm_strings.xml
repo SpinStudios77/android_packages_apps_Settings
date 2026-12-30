@@ -65,4 +65,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">শক্তির উৎস যখন যুক্ত অথবা বিচ্ছিন্ন করা হচ্ছে তখন পর্দা সচল করুন</string>
     <string name="three_finger_screenshot_title">তিন আঙুলে স্ক্রিনশট</string>
     <string name="three_finger_screenshot_summary">স্ক্রিনশট নিতে তিন আঙুল দিয়ে নিচের দিকে সোয়াইপ করুন</string>
+    <string name="performance_level_title">পারফর্ম্যান্স</string>
+    <string name="performance_level_0">সবচেয়ে বেশি ব্যাটারি লাইফ, লক্ষণীয়ভাবে ধীর</string>
+    <string name="performance_level_1">ব্যাটারি বাঁচায়, সামান্য ধীর</string>
+    <string name="performance_level_2">ভারসাম্যপূর্ণ</string>
+    <string name="performance_level_3">আরও মসৃণ, বেশি ব্যাটারি খরচ করে</string>
+    <string name="performance_level_4">দ্রুততম, সবচেয়ে বেশি ব্যাটারি খরচ করে</string>
+    <string name="performance_level_battery_saver">%1$s চালু থাকলে সর্বনিম্ন ধাপটি ব্যবহার করা হয়</string>
 </resources>

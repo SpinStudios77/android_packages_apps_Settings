@@ -111,4 +111,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Snímek obrazovky třemi prsty</string>
     <string name="three_finger_screenshot_summary">Přejetím třemi prsty dolů pořídíte snímek obrazovky</string>
+    <string name="performance_level_title">Výkon</string>
+    <string name="performance_level_0">Nejdelší výdrž baterie, znatelně pomalejší</string>
+    <string name="performance_level_1">Šetří baterii, o něco pomalejší</string>
+    <string name="performance_level_2">Vyvážený</string>
+    <string name="performance_level_3">Plynulejší, spotřebuje více baterie</string>
+    <string name="performance_level_4">Nejrychlejší, spotřebuje nejvíce baterie</string>
+    <string name="performance_level_battery_saver">Když je zapnutá funkce %1$s, používá se nejnižší stupeň</string>
 </resources>

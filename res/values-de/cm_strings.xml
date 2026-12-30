@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Screenshot mit drei Fingern</string>
     <string name="three_finger_screenshot_summary">Mit drei Fingern nach unten wischen, um einen Screenshot aufzunehmen</string>
+    <string name="performance_level_title">Leistung</string>
+    <string name="performance_level_0">Längste Akkulaufzeit, spürbar langsamer</string>
+    <string name="performance_level_1">Spart Akku, etwas langsamer</string>
+    <string name="performance_level_2">Ausgewogen</string>
+    <string name="performance_level_3">Flüssiger, verbraucht mehr Akku</string>
+    <string name="performance_level_4">Am schnellsten, verbraucht am meisten Akku</string>
+    <string name="performance_level_battery_saver">Solange „%1$s“ aktiv ist, wird die niedrigste Stufe verwendet</string>
 </resources>

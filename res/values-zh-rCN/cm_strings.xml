@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">三指截屏</string>
     <string name="three_finger_screenshot_summary">用三根手指向下滑动即可截屏</string>
+    <string name="performance_level_title">性能</string>
+    <string name="performance_level_0">续航最长，速度明显变慢</string>
+    <string name="performance_level_1">节省电量，速度略慢</string>
+    <string name="performance_level_2">均衡</string>
+    <string name="performance_level_3">更流畅，耗电更多</string>
+    <string name="performance_level_4">速度最快，耗电最多</string>
+    <string name="performance_level_battery_saver">“%1$s”开启时，使用最低档位</string>
 </resources>

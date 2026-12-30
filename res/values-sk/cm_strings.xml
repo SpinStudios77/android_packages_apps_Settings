@@ -62,4 +62,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Zapnúť obrazovku pri pripojení alebo odpojení zdroja nabíjania</string>
     <string name="three_finger_screenshot_title">Snímka obrazovky troma prstami</string>
     <string name="three_finger_screenshot_summary">Potiahnutím troma prstami nadol vytvoríte snímku obrazovky</string>
+    <string name="performance_level_title">Výkon</string>
+    <string name="performance_level_0">Najdlhšia výdrž batérie, citeľne pomalšie</string>
+    <string name="performance_level_1">Šetrí batériu, o niečo pomalšie</string>
+    <string name="performance_level_2">Vyvážený</string>
+    <string name="performance_level_3">Plynulejšie, spotrebuje viac batérie</string>
+    <string name="performance_level_4">Najrýchlejšie, spotrebuje najviac batérie</string>
+    <string name="performance_level_battery_saver">Keď je zapnutý %1$s, používa sa najnižší stupeň</string>
 </resources>

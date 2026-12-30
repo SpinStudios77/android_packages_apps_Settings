@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">ئۈچ بارماقلىق ئېكران رەسىمى</string>
     <string name="three_finger_screenshot_summary">ئېكران رەسىمى تارتىش ئۈچۈن ئۈچ بارماق بىلەن تۆۋەنگە سىيرىڭ</string>
+    <string name="performance_level_title">ئىقتىدار</string>
+    <string name="performance_level_0">باتارېيە ئەڭ ئۇزۇن چىدايدۇ، كۆرۈنەرلىك ئاستا</string>
+    <string name="performance_level_1">باتارېيە تېجەيدۇ، سەل ئاستا</string>
+    <string name="performance_level_2">تەڭپۇڭ</string>
+    <string name="performance_level_3">تېخىمۇ راۋان، باتارېيەنى كۆپرەك ئىشلىتىدۇ</string>
+    <string name="performance_level_4">ئەڭ تېز، باتارېيەنى ئەڭ كۆپ ئىشلىتىدۇ</string>
+    <string name="performance_level_battery_saver">%1$s ئوچۇق ۋاقىتتا ئەڭ تۆۋەن دەرىجە ئىشلىتىلىدۇ</string>
 </resources>

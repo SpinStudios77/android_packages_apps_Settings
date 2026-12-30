@@ -111,4 +111,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Captura de pantalla amb tres dits</string>
     <string name="three_finger_screenshot_summary">Llisca cap avall amb tres dits per fer una captura de pantalla</string>
+    <string name="performance_level_title">Rendiment</string>
+    <string name="performance_level_0">La durada més llarga de la bateria, notablement més lent</string>
+    <string name="performance_level_1">Estalvia bateria, una mica més lent</string>
+    <string name="performance_level_2">Equilibrat</string>
+    <string name="performance_level_3">Més fluid, consumeix més bateria</string>
+    <string name="performance_level_4">El més ràpid, consumeix més bateria que cap altre</string>
+    <string name="performance_level_battery_saver">Mentre %1$s està activat, s\'utilitza el nivell més baix</string>
 </resources>

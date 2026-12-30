@@ -49,4 +49,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Skerm oan by it oansluten of loskeppeljen fan in lader</string>
     <string name="three_finger_screenshot_title">Skermôfbylding mei trije fingers</string>
     <string name="three_finger_screenshot_summary">Fei mei trije fingers nei ûnderen om in skermôfbylding te meitsjen</string>
+    <string name="performance_level_title">Prestaasjes</string>
+    <string name="performance_level_0">Langste batterijlibben, dúdlik stadiger</string>
+    <string name="performance_level_1">Besparret batterij, wat stadiger</string>
+    <string name="performance_level_2">Yn balâns</string>
+    <string name="performance_level_3">Soepeler, brûkt mear batterij</string>
+    <string name="performance_level_4">Fluchst, brûkt de measte batterij</string>
+    <string name="performance_level_battery_saver">Wylst %1$s oan is, wurdt de leechste stap brûkt</string>
 </resources>

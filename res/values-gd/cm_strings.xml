@@ -65,4 +65,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Cuir an sgrìn air nuair a thèid tùs cumhachd a cheangal ris no a dhì-cheangal</string>
     <string name="three_finger_screenshot_title">Glacadh-sgrìn le trì corragan</string>
     <string name="three_finger_screenshot_summary">Grad-shlaighd sìos le trì corragan airson glacadh-sgrìn a dhèanamh</string>
+    <string name="performance_level_title">Dèanadas</string>
+    <string name="performance_level_0">Beatha bataraidh as fhaide, nas slaodaiche gu follaiseach</string>
+    <string name="performance_level_1">Caomhnaidh e bataraidh, beagan nas slaodaiche</string>
+    <string name="performance_level_2">Cothromaichte</string>
+    <string name="performance_level_3">Nas rèidhe, cleachdaidh e barrachd bataraidh</string>
+    <string name="performance_level_4">As luaithe, cleachdaidh e a’ chuid as motha dhen bhataraidh</string>
+    <string name="performance_level_battery_saver">Fhad ’s a tha %1$s air, thèid an ceum as ìsle a chleachdadh</string>
 </resources>

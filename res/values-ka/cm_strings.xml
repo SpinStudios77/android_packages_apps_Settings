@@ -94,4 +94,11 @@
     <string name="assisted_gps_summary">დამხმარე თანამგზავრული მონაცემების ინტერნეტიდან ჩამოტვირთვა, რომ მეტად გაუმჯობესდეს შედეგიანობა GPS-ის ამუშავებისთანავე. გადაუდებელი ზარებისას GPS-ის დამხმარე მონაცემები მუდამ ნებადართულია.</string>
     <string name="three_finger_screenshot_title">ეკრანის ანაბეჭდი სამი თითით</string>
     <string name="three_finger_screenshot_summary">ეკრანის ანაბეჭდის გადასაღებად სამი თითით ჩამოუსვით ქვემოთ</string>
+    <string name="performance_level_title">წარმადობა</string>
+    <string name="performance_level_0">ბატარეის ყველაზე დიდი ხანგრძლივობა, შესამჩნევად ნელი</string>
+    <string name="performance_level_1">ზოგავს ბატარეას, ოდნავ ნელი</string>
+    <string name="performance_level_2">დაბალანსებული</string>
+    <string name="performance_level_3">უფრო გლუვი, მეტ ბატარეას ხარჯავს</string>
+    <string name="performance_level_4">უსწრაფესი, ყველაზე მეტ ბატარეას ხარჯავს</string>
+    <string name="performance_level_battery_saver">სანამ „%1$s“ ჩართულია, გამოიყენება ყველაზე დაბალი საფეხური</string>
 </resources>

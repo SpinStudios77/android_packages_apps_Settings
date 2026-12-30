@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">पावर स्रोत से कनेक्ट करते समय या उससे डिसकनेक्ट करते समय स्क्रीन को चालू करें</string>
     <string name="three_finger_screenshot_title">तीन उंगलियों से स्क्रीनशॉट</string>
     <string name="three_finger_screenshot_summary">स्क्रीनशॉट लेने के लिए तीन उंगलियों से नीचे की ओर स्वाइप करें</string>
+    <string name="performance_level_title">परफ़ॉर्मेंस</string>
+    <string name="performance_level_0">सबसे लंबी बैटरी लाइफ़, काफ़ी धीमा</string>
+    <string name="performance_level_1">बैटरी बचाता है, थोड़ा धीमा</string>
+    <string name="performance_level_2">संतुलित</string>
+    <string name="performance_level_3">ज़्यादा स्मूद, ज़्यादा बैटरी खर्च करता है</string>
+    <string name="performance_level_4">सबसे तेज़, सबसे ज़्यादा बैटरी खर्च करता है</string>
+    <string name="performance_level_battery_saver">%1$s चालू रहने पर सबसे निचला स्तर इस्तेमाल होता है</string>
 </resources>

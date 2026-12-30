@@ -47,4 +47,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Piztu pantaila kargadorea konektatu edo deskonektatzean</string>
     <string name="three_finger_screenshot_title">Hiru hatzeko pantaila-argazkia</string>
     <string name="three_finger_screenshot_summary">Pasatu hiru hatz behera pantaila-argazki bat ateratzeko</string>
+    <string name="performance_level_title">Errendimendua</string>
+    <string name="performance_level_0">Bateriaren iraupen luzeena, nabarmen motelagoa</string>
+    <string name="performance_level_1">Bateria aurrezten du, pixka bat motelagoa</string>
+    <string name="performance_level_2">Orekatua</string>
+    <string name="performance_level_3">Arinagoa, bateria gehiago erabiltzen du</string>
+    <string name="performance_level_4">Azkarrena, bateria gehien erabiltzen duena</string>
+    <string name="performance_level_battery_saver">%1$s aktibatuta dagoen bitartean, mailarik baxuena erabiltzen da</string>
 </resources>

@@ -93,4 +93,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Captura de pantalla con trés deos</string>
     <string name="three_finger_screenshot_summary">Esliza abaxo con trés deos pa facer una captura de pantalla</string>
+    <string name="performance_level_title">Rindimientu</string>
+    <string name="performance_level_0">La mayor duración de la batería, muncho más lento</string>
+    <string name="performance_level_1">Aforra batería, daqué más lento</string>
+    <string name="performance_level_2">Equilibráu</string>
+    <string name="performance_level_3">Más fluyío, usa más batería</string>
+    <string name="performance_level_4">Lo más rápido, usa la mayor parte de la batería</string>
+    <string name="performance_level_battery_saver">Mentanto %1$s ta activáu, úsase\'l nivel más baxu</string>
 </resources>

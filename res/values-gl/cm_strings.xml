@@ -65,4 +65,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Acende a pantalla ao contectarse e desconectarse dunha fonte de enerxía</string>
     <string name="three_finger_screenshot_title">Captura de pantalla con tres dedos</string>
     <string name="three_finger_screenshot_summary">Pasa tres dedos cara abaixo para facer unha captura de pantalla</string>
+    <string name="performance_level_title">Rendemento</string>
+    <string name="performance_level_0">A maior duración da batería, notablemente máis lento</string>
+    <string name="performance_level_1">Aforra batería, algo máis lento</string>
+    <string name="performance_level_2">Equilibrado</string>
+    <string name="performance_level_3">Máis fluído, consome máis batería</string>
+    <string name="performance_level_4">O máis rápido, é o que máis batería consome</string>
+    <string name="performance_level_battery_saver">Mentres %1$s está activado, úsase o nivel máis baixo</string>
 </resources>

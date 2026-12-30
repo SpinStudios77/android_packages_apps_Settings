@@ -63,4 +63,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Екран прокидається при підключені до зарядного пристрою</string>
     <string name="three_finger_screenshot_title">Знімок екрана трьома пальцями</string>
     <string name="three_finger_screenshot_summary">Проведіть трьома пальцями вниз, щоб зробити знімок екрана</string>
+    <string name="performance_level_title">Продуктивність</string>
+    <string name="performance_level_0">Найдовша робота від акумулятора, помітно повільніше</string>
+    <string name="performance_level_1">Заощаджує заряд, трохи повільніше</string>
+    <string name="performance_level_2">Збалансована</string>
+    <string name="performance_level_3">Плавніше, витрачає більше заряду</string>
+    <string name="performance_level_4">Найшвидше, витрачає найбільше заряду</string>
+    <string name="performance_level_battery_saver">Коли ввімкнено %1$s, використовується найнижчий рівень</string>
 </resources>

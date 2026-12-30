@@ -31,4 +31,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Pievienojot, vai atvienojot no barošanas avota, ieslēgt ekrānu</string>
     <string name="three_finger_screenshot_title">Ekrānuzņēmums ar trim pirkstiem</string>
     <string name="three_finger_screenshot_summary">Velciet uz leju ar trim pirkstiem, lai uzņemtu ekrānuzņēmumu</string>
+    <string name="performance_level_title">Veiktspēja</string>
+    <string name="performance_level_0">Ilgākais akumulatora darbības laiks, manāmi lēnāk</string>
+    <string name="performance_level_1">Taupa akumulatoru, nedaudz lēnāk</string>
+    <string name="performance_level_2">Līdzsvarots</string>
+    <string name="performance_level_3">Plūdenāk, patērē vairāk enerģijas</string>
+    <string name="performance_level_4">Visātrāk, patērē visvairāk enerģijas</string>
+    <string name="performance_level_battery_saver">Kamēr ir ieslēgts %1$s, tiek izmantota zemākā pakāpe</string>
 </resources>

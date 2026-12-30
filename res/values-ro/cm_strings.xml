@@ -111,4 +111,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Captură de ecran cu trei degete</string>
     <string name="three_finger_screenshot_summary">Glisați în jos cu trei degete pentru a face o captură de ecran</string>
+    <string name="performance_level_title">Performanță</string>
+    <string name="performance_level_0">Cea mai mare autonomie, vizibil mai lent</string>
+    <string name="performance_level_1">Economisește bateria, puțin mai lent</string>
+    <string name="performance_level_2">Echilibrat</string>
+    <string name="performance_level_3">Mai fluid, consumă mai multă baterie</string>
+    <string name="performance_level_4">Cel mai rapid, consumă cea mai multă baterie</string>
+    <string name="performance_level_battery_saver">Cât timp %1$s este activată, se folosește treapta cea mai mică</string>
 </resources>

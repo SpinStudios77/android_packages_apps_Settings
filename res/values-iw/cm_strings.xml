@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d מיליאמפר/שעה  (%2$d%%)</string>
     <string name="three_finger_screenshot_title">צילום מסך בשלוש אצבעות</string>
     <string name="three_finger_screenshot_summary">החלקה למטה בשלוש אצבעות כדי לצלם את המסך</string>
+    <string name="performance_level_title">ביצועים</string>
+    <string name="performance_level_0">חיי הסוללה הארוכים ביותר, איטי יותר באופן מורגש</string>
+    <string name="performance_level_1">חוסך בסוללה, מעט איטי יותר</string>
+    <string name="performance_level_2">מאוזן</string>
+    <string name="performance_level_3">חלק יותר, צורך יותר סוללה</string>
+    <string name="performance_level_4">המהיר ביותר, צורך הכי הרבה סוללה</string>
+    <string name="performance_level_battery_saver">כאשר התכונה \"%1$s\" פועלת, נעשה שימוש ברמה הנמוכה ביותר</string>
 </resources>

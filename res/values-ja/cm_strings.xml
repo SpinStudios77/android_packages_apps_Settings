@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">3 本指でスクリーンショット</string>
     <string name="three_finger_screenshot_summary">3 本の指で下にスワイプしてスクリーンショットを撮影します</string>
+    <string name="performance_level_title">パフォーマンス</string>
+    <string name="performance_level_0">バッテリーが最も長持ち、動作は明らかに遅くなります</string>
+    <string name="performance_level_1">バッテリーを節約、動作は少し遅くなります</string>
+    <string name="performance_level_2">バランス</string>
+    <string name="performance_level_3">より滑らか、バッテリー使用量が増えます</string>
+    <string name="performance_level_4">最速、バッテリー使用量が最も多くなります</string>
+    <string name="performance_level_battery_saver">%1$sがオンの間は、最も低い段階が使用されます</string>
 </resources>

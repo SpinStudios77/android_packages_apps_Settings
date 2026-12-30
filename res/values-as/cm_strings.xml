@@ -37,4 +37,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">পাৱাৰ উৎসৰ সৈতে সংযোগ কৰিলে বা সংযোগহীন কৰিলে স্ক্ৰীণ অন কৰক</string>
     <string name="three_finger_screenshot_title">তিনিটা আঙুলিৰ স্ক্ৰীনশ্বট</string>
     <string name="three_finger_screenshot_summary">স্ক্ৰীনশ্বট ল\'বলৈ তিনিটা আঙুলিৰে তললৈ ছোৱাইপ কৰক</string>
+    <string name="performance_level_title">কাৰ্যক্ষমতা</string>
+    <string name="performance_level_0">আটাইতকৈ দীঘলীয়া বেটাৰী লাইফ, স্পষ্টভাৱে লেহেমীয়া</string>
+    <string name="performance_level_1">বেটাৰী ৰাহি কৰে, সামান্য লেহেমীয়া</string>
+    <string name="performance_level_2">সন্তুলিত</string>
+    <string name="performance_level_3">অধিক মসৃণ, বেছি বেটাৰী ব্যৱহাৰ কৰে</string>
+    <string name="performance_level_4">আটাইতকৈ দ্ৰুত, আটাইতকৈ বেছি বেটাৰী ব্যৱহাৰ কৰে</string>
+    <string name="performance_level_battery_saver">%1$s অন থাকিলে আটাইতকৈ তলৰ স্তৰটো ব্যৱহাৰ হয়</string>
 </resources>

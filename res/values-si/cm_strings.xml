@@ -31,4 +31,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">බල මූලාශ්‍රය සම්බන්ධ කිරීමේදී හෝ විසන්ධි කිරීමේදී තිරය ඇහැරවන්න</string>
     <string name="three_finger_screenshot_title">ඇඟිලි තුනේ තිර රුවක්</string>
     <string name="three_finger_screenshot_summary">තිර රුවක් ගැනීමට ඇඟිලි තුනකින් පහළට ස්වයිප් කරන්න</string>
+    <string name="performance_level_title">කාර්ය සාධනය</string>
+    <string name="performance_level_0">දිගම බැටරි ආයු කාලය, සැලකිය යුතු ලෙස මන්දගාමී</string>
+    <string name="performance_level_1">බැටරිය ඉතිරි කරයි, මඳක් මන්දගාමී</string>
+    <string name="performance_level_2">සමතුලිත</string>
+    <string name="performance_level_3">වඩා සුමට, වැඩි බැටරියක් භාවිත කරයි</string>
+    <string name="performance_level_4">වේගවත්ම, වැඩිම බැටරියක් භාවිත කරයි</string>
+    <string name="performance_level_battery_saver">%1$s ක්‍රියාත්මක විට පහළම පියවර භාවිත වේ</string>
 </resources>

@@ -84,4 +84,11 @@
     <string name="assisted_gps_summary">Download satellit-hjælpedata fra internettet, som i høj grad kan forbedre GPS opstartsfunktionen. Til nødopkald er assisteret GPS altid tilladt.</string>
     <string name="three_finger_screenshot_title">Skærmbillede med tre fingre</string>
     <string name="three_finger_screenshot_summary">Stryg nedad med tre fingre for at tage et skærmbillede</string>
+    <string name="performance_level_title">Ydeevne</string>
+    <string name="performance_level_0">Længste batteritid, mærkbart langsommere</string>
+    <string name="performance_level_1">Sparer batteri, lidt langsommere</string>
+    <string name="performance_level_2">Afbalanceret</string>
+    <string name="performance_level_3">Mere flydende, bruger mere batteri</string>
+    <string name="performance_level_4">Hurtigst, bruger mest batteri</string>
+    <string name="performance_level_battery_saver">Når %1$s er slået til, bruges det laveste trin</string>
 </resources>

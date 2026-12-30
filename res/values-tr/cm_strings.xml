@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Üç parmakla ekran görüntüsü</string>
     <string name="three_finger_screenshot_summary">Ekran görüntüsü almak için üç parmakla aşağı kaydırın</string>
+    <string name="performance_level_title">Performans</string>
+    <string name="performance_level_0">En uzun pil ömrü, belirgin şekilde daha yavaş</string>
+    <string name="performance_level_1">Pil tasarrufu sağlar, biraz daha yavaş</string>
+    <string name="performance_level_2">Dengeli</string>
+    <string name="performance_level_3">Daha akıcı, daha fazla pil kullanır</string>
+    <string name="performance_level_4">En hızlı, en fazla pil kullanır</string>
+    <string name="performance_level_battery_saver">%1$s açıkken en düşük kademe kullanılır</string>
 </resources>

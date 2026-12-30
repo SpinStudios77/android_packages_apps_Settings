@@ -110,4 +110,11 @@
     <string name="battery_maximum_capacity_summary">%1$d mAh (%2$d%%)</string>
     <string name="three_finger_screenshot_title">Στιγμιότυπο οθόνης με τρία δάχτυλα</string>
     <string name="three_finger_screenshot_summary">Σύρετε προς τα κάτω με τρία δάχτυλα για λήψη στιγμιότυπου οθόνης</string>
+    <string name="performance_level_title">Απόδοση</string>
+    <string name="performance_level_0">Μέγιστη διάρκεια μπαταρίας, αισθητά πιο αργά</string>
+    <string name="performance_level_1">Εξοικονομεί μπαταρία, λίγο πιο αργά</string>
+    <string name="performance_level_2">Ισορροπημένη</string>
+    <string name="performance_level_3">Πιο ομαλά, καταναλώνει περισσότερη μπαταρία</string>
+    <string name="performance_level_4">Ταχύτερα, καταναλώνει την περισσότερη μπαταρία</string>
+    <string name="performance_level_battery_saver">Όταν είναι ενεργή η λειτουργία «%1$s», χρησιμοποιείται το χαμηλότερο επίπεδο</string>
 </resources>

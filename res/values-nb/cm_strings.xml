@@ -40,4 +40,11 @@
     <string name="wake_when_plugged_or_unplugged_summary">Skjermen slås på når du kobler til eller kobler fra en strømkilde</string>
     <string name="three_finger_screenshot_title">Skjermdump med tre fingre</string>
     <string name="three_finger_screenshot_summary">Sveip ned med tre fingre for å ta en skjermdump</string>
+    <string name="performance_level_title">Ytelse</string>
+    <string name="performance_level_0">Lengst batteritid, merkbart tregere</string>
+    <string name="performance_level_1">Sparer batteri, litt tregere</string>
+    <string name="performance_level_2">Balansert</string>
+    <string name="performance_level_3">Jevnere, bruker mer batteri</string>
+    <string name="performance_level_4">Raskest, bruker mest batteri</string>
+    <string name="performance_level_battery_saver">Når %1$s er på, brukes det laveste trinnet</string>
 </resources>
