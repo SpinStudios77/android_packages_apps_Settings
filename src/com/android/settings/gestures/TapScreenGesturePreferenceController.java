@@ -16,6 +16,7 @@
 
 package com.android.settings.gestures;
 
+import static android.provider.Settings.Secure.DOUBLE_TAP_TO_WAKE;
 import static android.provider.Settings.Secure.DOZE_TAP_SCREEN_GESTURE;
 
 import android.annotation.UserIdInt;
@@ -70,13 +71,29 @@ public class TapScreenGesturePreferenceController extends GesturePreferenceContr
 
     @Override
     public boolean isChecked() {
-        return getAmbientConfig().tapGestureEnabled(mUserId);
+        return getAmbientConfig().tapGestureEnabled(mUserId)
+                && (!needsDoubleTapToWake() || Settings.Secure.getInt(
+                        mContext.getContentResolver(), DOUBLE_TAP_TO_WAKE, 0) != 0);
+    }
+
+    /**
+     * On devices with double tap to wake, the touchscreen is only on while the device sleeps if
+     * that is enabled.
+     *
+     * @return whether a tap is only noticed together with double tap to wake
+     */
+    private boolean needsDoubleTapToWake() {
+        return mContext.getResources().getBoolean(
+                com.android.internal.R.bool.config_supportDoubleTapWake);
     }
 
     @Override
     public boolean setChecked(boolean isChecked) {
         boolean success = Settings.Secure.putInt(mContext.getContentResolver(),
                 DOZE_TAP_SCREEN_GESTURE, isChecked ? 1 : 0);
+        if (isChecked && needsDoubleTapToWake()) {
+            Settings.Secure.putInt(mContext.getContentResolver(), DOUBLE_TAP_TO_WAKE, 1);
+        }
         SystemProperties.set("persist.sys.tap_gesture", isChecked ? "1" : "0");
         return success;
     }
